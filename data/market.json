@@ -1,0 +1,90 @@
+{
+ "updated": "2026-12-02",
+ "nextRefresh": "Weekly, Monday mornings",
+ "metro": {
+  "label": "Denver Metro",
+  "period": "October 2026",
+  "source": "Denver Metro Association of Realtors, Market Trends Report",
+  "url": "https://www.dmarealtors.com/news/market-trends/dmar-real-estate-market-trends-report-october-2026",
+  "stats": [
+   [
+    "Detached median",
+    "$645,000",
+    "+1.6% vs. Sept."
+   ],
+   [
+    "Condo & townhome median",
+    "$375,000",
+    "−3.3% vs. last Oct."
+   ],
+   [
+    "Active listings",
+    "12,987",
+    "+3.9% vs. last Oct."
+   ],
+   [
+    "Days on market, detached",
+    "26",
+    "4 days faster than last Oct."
+   ],
+   [
+    "Days on market, attached",
+    "48",
+    "+17% vs. last Oct."
+   ],
+   [
+    "Close to list price",
+    "98.6%",
+    "Detached"
+   ]
+  ],
+  "takeaway": "Detached homes are moving faster than a year ago while condos and townhomes sit longer, with more than seven months of supply."
+ },
+ "boulder": {
+  "label": "Boulder",
+  "period": "January–June 2026 average",
+  "source": "Redfin, via Stacker (Aug. 2026)",
+  "url": "https://stacker.com/stories/colorado/boulder/boulder-mid-year-housing-market-review",
+  "stats": [
+   [
+    "Median sale price",
+    "$734,522",
+    "Flat year over year"
+   ],
+   [
+    "Median days on market",
+    "59",
+    "+1.5 days"
+   ],
+   [
+    "Months of supply",
+    "3.9",
+    "−0.2"
+   ],
+   [
+    "Active listings",
+    "1,825",
+    "−5.1%"
+   ]
+  ]
+ },
+ "areas": {},
+ "news": [
+  {
+   "title": "Denver Metro October 2026: detached prices hold as sales slow",
+   "date": "2026-11-04",
+   "source": "DMAR",
+   "url": "https://www.dmarealtors.com/news/market-trends/dmar-real-estate-market-trends-report-october-2026"
+  },
+  {
+   "title": "Real estate stats mask deeper seller concessions in Denver area market",
+   "date": "2026-11-05",
+   "source": "Denver Gazette",
+   "url": "https://www.denvergazette.com/2026/11/05/real-estate-stats-mask-deeper-seller-concessions-in-denver-area-market/"
+  }
+ ],
+ "census": {
+  "vintage": "2020–2024 ACS",
+  "nextCheck": "Mid-December, when the Census Bureau publishes new 5-year estimates"
+ }
+}

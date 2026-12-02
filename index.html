@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2d4a6b">
+<meta name="description" content="Nick Bruce's guide to Denver neighborhoods, Front Range towns and Colorado mountain communities, with a weekly market update.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CO Guide">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta property="og:title" content="Colorado Neighborhood Guide by Nick Bruce">
+<meta property="og:description" content="Denver neighborhoods, Front Range towns and mountain communities, with a weekly market update.">
+<meta property="og:image" content="icons/icon-1024.png">
+
+<title>Colorado Neighborhood Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a private advisor's field guide, calm, discreet, confident
+   IDEA: a printed neighborhood portfolio you page through with your agent
+   PICTURE: layered Front Range ridgelines at dusk over a low Denver skyline
+   COLOUR and TYPE: snow white or night slate, ink, alpine slate blue, alpenglow coral; Instrument Serif titles, Inter Tight text
+   LAYOUT: sticky top bar, full-width hero scene, then bands; profiles read like a brochure spread */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbfbf9,#12161c);--panel:light-dark(#ffffff,#1a2029);--ink:light-dark(#16181b,#eef0f2);--soft:light-dark(#5a6068,#a3abb5);
+--line:light-dark(#e3e4e1,#2a323d);--blue:light-dark(#2d4a6b,#8fb2d8);--blue2:light-dark(#e8eef5,#1f2b3a);--coral:light-dark(#d4573a,#f08463);--coral2:light-dark(#fbe9e3,#3a2520)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(38px,6vw,64px)}h2{font-size:clamp(30px,4vw,44px)}h3{font-size:24px}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--blue)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.muted{color:var(--soft)}.small{font-size:13px}
+header{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:16px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px)}
+.brand{font-family:"Instrument Serif",serif;font-size:24px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.brand span{font-family:"Inter Tight";font-size:13px;color:var(--soft);margin-left:8px}
+nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center}
+nav a:hover,nav a.on{color:var(--ink);background:var(--blue2)}
+nav a.adv{color:var(--coral)}
+.hero{position:relative;background:linear-gradient(180deg,light-dark(#dfe8f1,#0f1824) 0%,light-dark(#f6ddd2,#2b2230) 100%);overflow:hidden}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:20px;padding:clamp(40px,7vw,96px) max(5vw,16px) clamp(150px,22vw,260px)}
+.hero p{font-size:18px;color:light-dark(#2b3138,#d6dbe1)}
+.hero svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(170px,26vw,320px)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.sm{min-height:36px;padding:0 14px;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.stat{background:var(--panel);padding:16px 18px}
+.stat b{display:block;font-family:"Instrument Serif",serif;font-size:clamp(28px,3vw,36px);font-weight:400;white-space:nowrap}
+.stat small{display:block;color:var(--soft);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:var(--ink);position:relative;transition:border-color .15s}
+.card:hover{border-color:var(--blue)}
+.card h3{padding-right:40px}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--soft);margin-top:auto}
+.heart{position:absolute;top:10px;right:10px;width:44px;height:44px;border:0;background:none;border-radius:50%;display:grid;place-items:center;color:var(--soft)}
+.heart.on{color:var(--coral)}.heart svg{width:22px;height:22px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.search{min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:16px;width:min(100%,320px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:-6px 0 18px}
+.chip{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);font-size:14px}
+.chip.on{background:var(--blue);border-color:var(--blue);color:var(--bg)}
+.explore{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.explore a{display:block;padding:22px;border-radius:14px;text-decoration:none;color:var(--ink);background:var(--blue2);min-height:150px}
+.explore a:nth-child(2){background:var(--coral2)}
+.explore a strong{display:block;font-family:"Instrument Serif",serif;font-size:28px;font-weight:400;margin-bottom:6px}
+.shortlists{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px}
+.shortlists h3{margin-bottom:6px}
+.pill{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;margin:6px 6px 0 0;border-radius:999px;border:1px solid var(--line);background:var(--panel);text-decoration:none;color:var(--ink);font-size:14px}
+.pill:hover{border-color:var(--blue)}
+.split{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.crumb{font-size:14px;color:var(--soft);margin-bottom:10px}.crumb a{color:var(--soft)}
+.lede{font-size:clamp(19px,2vw,22px);line-height:1.45;margin:16px 0 26px;max-width:60ch}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;border-top:1px solid var(--ink);padding-top:16px}
+@media(max-width:700px){.cols{grid-template-columns:1fr}}
+.cols h4{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--coral)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.panel+.panel{margin-top:16px}
+.panel h4{margin:0 0 12px;font-size:13px;font-weight:600;color:var(--soft)}
+.big2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.big2 b{display:block;font-family:"Instrument Serif",serif;font-size:34px;font-weight:400;white-space:nowrap}
+.big2 small{color:var(--soft);font-size:13px}
+.rows{display:grid;gap:7px;margin-bottom:16px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.4em;gap:10px;align-items:center;font-size:14px}
+.row .track{height:10px;border-radius:5px;background:var(--blue2);overflow:hidden}
+.row .fill{height:100%;background:var(--blue);border-radius:5px}
+.row.c .fill{background:var(--coral)}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:28px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);margin-bottom:24px;scrollbar-width:none}
+.tabs button{flex:none;min-height:44px;padding:0 14px;border:0;background:none;color:var(--soft);border-bottom:2px solid transparent}
+.tabs button.on{color:var(--ink);border-color:var(--coral)}
+.lists{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:20px 28px}
+.lists h4{margin:0 0 6px;font-size:13px;color:var(--coral);font-weight:600}
+.lists ul{margin:0;padding:0;list-style:none}.lists li{padding:4px 0;border-bottom:1px solid var(--line);font-size:15px}
+.rank{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin:18px 0}
+.rank div{border-top:2px solid var(--coral);padding-top:10px}
+.rank b{font-family:"Instrument Serif",serif;font-size:44px;font-weight:400;display:block;line-height:1}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--soft);font-weight:600}
+.scroll{overflow-x:auto}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+select{min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:0 10px;font-size:16px;width:100%}
+textarea{width:100%;min-height:110px;border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:10px 12px;font-size:16px;resize:vertical}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:700px){.three{grid-template-columns:1fr}}
+.news a{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.news small{color:var(--soft)}
+.adv-box{border:1px dashed var(--coral);background:var(--coral2);border-radius:14px;padding:18px}
+.adv-box h4{color:var(--coral)}
+.install{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 30px rgba(0,0,0,.15)}
+.install img{width:44px;height:44px;border-radius:10px;flex:none;object-fit:cover}.install p{margin:0;font-size:14px}.install button{margin-left:auto;flex:none}
+.paywall{border:1px solid var(--line);background:linear-gradient(180deg,var(--blue2),var(--panel));border-radius:18px;padding:clamp(20px,3vw,32px);margin-top:24px}
+.paywall h3{font-size:30px;margin-bottom:8px}.paywall ul{margin:10px 0 18px;padding-left:20px}.paywall li{margin:4px 0}
+.paywall .gift{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+.lock{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.free{display:inline-flex;font-size:12px;color:var(--coral);border:1px solid var(--coral);border-radius:999px;padding:2px 8px}
+.fade{position:relative;max-height:220px;overflow:hidden}.fade::after{content:"";position:absolute;inset:auto 0 0 0;height:120px;background:linear-gradient(transparent,var(--bg))}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:50}
+.toast.on{opacity:1}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:13px;color:var(--soft)}
+.empty{padding:28px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--soft)}
+.loading{padding:80px 16px;text-align:center;color:var(--soft)}
+@media(max-width:900px){.bar{flex-wrap:wrap;gap:4px;padding-bottom:4px}nav{margin-left:0;flex-basis:100%}html{scroll-padding-top:110px}}
+@media(max-width:600px){table{font-size:13px}.brand span{display:none}.row{grid-template-columns:7.5em minmax(0,1fr) 3em}}
+@media(prefers-reduced-motion:no-preference){main>section{animation:rise .35s ease both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="#home">Nick Bruce<span>Colorado Neighborhood Guide</span></a>
+<nav id="nav">
+<a href="#home">Guide</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">My shortlist</a><a href="#contact">Contact</a>
+</nav></div></header>
+<main id="app"><div class="loading">Loading your Colorado guide…</div></main>
+<footer class="band"><div class="wrap">
+<div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a></div>
+<div id="stamp"></div>
+<div style="flex-basis:100%">Nick Bruce is a real estate salesperson affiliated with Compass. Compass Colorado, LLC d/b/a Compass is a licensed real estate broker and abides by equal housing opportunity laws. All material presented herein is intended for informational purposes only and is compiled from sources deemed reliable but is subject to errors, omissions and changes without notice. Census figures are estimates. No financial or legal advice provided.</div>
+</div></footer>
+<div class="toast" id="toast"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const app=$('#app');
+let G=null,R=null,M=null,edits={},notes={},isOwner=false,db=null;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let saved=store.get('ng-saved',[]);
+const FREE=['cherry-creek','washington-park','highland-lohi','boulder','golden','vail'];
+const PRICE=()=>window.GUIDE_PRICE||'$1.99';
+let unlocked=store.get('ng-unlocked',false);
+const native=()=>!!window.Capacitor?.isNativePlatform?.();
+const isOpen=id=>unlocked||FREE.includes(id);
+const lockIcon='<svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17 9V7a5 5 0 0 0-10 0v2H5v13h14V9zM9 7a3 3 0 0 1 6 0v2H9z"/></svg>';
+function paywall(what){
+  const nat=native();
+  return `<div class="paywall"><h3>Unlock the full guide</h3>
+  <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} One time, ${PRICE()}.</p>
+  <ul><li>All 50 neighborhoods, Front Range towns and mountain towns</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
+  <div class="btns">${nat?`<button class="btn" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<a class="btn" href="#get-app">Get the app</a>`}</div>
+  <div class="gift"><strong>Working with Nick?</strong> Your full guide is on me. Reach out and I’ll send you a free code.<div class="btns" style="margin-top:10px"><a class="btn ghost sm" href="#contact">Get my free code</a></div></div></div>`;
+}
+const SEC={denver:['Denver Neighborhoods','Thirty profiles inside the city, from historic blocks to downtown condos.'],metro:['Denver Metro & Front Range','Ten surrounding communities, with downtown and the airport as reference points.'],mountains:['Colorado Mountain Towns','Ten destinations for ski weekends, summer visits and second home searches.']};
+const heartSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
+const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
+const P=id=>G.profiles.find(p=>p.id===id);
+const intro=p=>edits[p.id]?.intro||p.intro;
+const money=s=>s||'—';
+const fmt=n=>n==null?'—':Number(n).toLocaleString('en-US');
+
+const scene=`<svg viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="light-dark(#9fb3c9,#3a4b63)"/><stop offset="1" stop-color="light-dark(#b9c7d6,#2a3747)"/></linearGradient>
+<linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="light-dark(#5f7a99,#26364b)"/><stop offset="1" stop-color="light-dark(#4a6585,#1d2a3a)"/></linearGradient>
+<linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="light-dark(#2d4a6b,#17222f)"/><stop offset="1" stop-color="light-dark(#233c58,#121a24)"/></linearGradient></defs>
+<path fill="url(#m1)" d="M0 170 L90 130 L170 150 L260 88 L330 120 L410 70 L470 104 L560 60 L640 112 L720 84 L800 126 L900 72 L980 110 L1060 66 L1150 118 L1230 92 L1320 130 L1440 100 L1440 320 L0 320Z"/>
+<path fill="#fff" opacity=".75" d="M410 70 L432 82 L422 84 L440 94 L470 104 L452 92 L460 92 Z M560 60 L584 74 L572 76 L598 88 L612 92 L590 76 Z M1060 66 L1082 78 L1072 80 L1094 92 L1110 96 L1090 80Z"/>
+<path fill="url(#m2)" d="M0 214 L120 168 L200 190 L300 140 L380 178 L470 136 L560 182 L660 150 L760 196 L860 146 L960 186 L1070 150 L1170 194 L1280 160 L1440 190 L1440 320 L0 320Z"/>
+<path fill="url(#m3)" d="M0 262 L180 228 L340 248 L520 220 L700 250 L860 226 L1040 252 L1220 228 L1440 250 L1440 320 L0 320Z"/>
+<g fill="light-dark(#162536,#0b1118)">
+<rect x="930" y="214" width="22" height="70"/><rect x="956" y="190" width="18" height="94"/><rect x="978" y="166" width="26" height="118"/><rect x="1008" y="200" width="16" height="84"/><rect x="1028" y="150" width="24" height="134"/><path d="M1028 150 L1040 132 L1052 150Z"/><rect x="1056" y="182" width="20" height="102"/><rect x="1080" y="206" width="26" height="78"/><rect x="1110" y="226" width="18" height="58"/>
+<rect x="0" y="282" width="1440" height="40"/></g>
+<g fill="light-dark(#f6c27a,#f0b35a)" opacity=".9"><rect x="984" y="180" width="3" height="3"/><rect x="992" y="196" width="3" height="3"/><rect x="1034" y="168" width="3" height="3"/><rect x="1042" y="190" width="3" height="3"/><rect x="1062" y="200" width="3" height="3"/><rect x="962" y="210" width="3" height="3"/></g>
+<circle cx="1250" cy="78" r="26" fill="light-dark(#f2a185,#f08463)" opacity=".55"/>
+</svg>`;
+
+function card(p){
+  const c=p.census, m=M.areas[p.id];
+  const meta=[];
+  if(m?.median)meta.push('Median '+esc(m.median));
+  if(c)meta.push(fmt(c.residents)+' residents','Income '+esc(c.income));
+  if(!c)meta.push(esc(p.columns[2].text.split('.')[0]));
+  const on=saved.includes(p.id);
+  const badge=unlocked?'':(FREE.includes(p.id)?'<span class="free">Free preview</span>':`<span class="lock">${lockIcon} Full guide</span>`);
+  return `<a class="card" href="#p-${p.id}"><h3>${esc(p.name)}</h3>${badge?`<div>${badge}</div>`:''}<p class="muted" style="font-size:15px">${esc(intro(p))}</p><div class="meta">${meta.map(x=>`<span>${x}</span>`).join('')}</div>
+  <button class="heart${on?' on':''}" data-save="${p.id}" aria-label="${on?'Remove from':'Add to'} shortlist" aria-pressed="${on}">${heartSvg}</button></a>`;
+}
+
+function home(){
+  const ms=M.metro;
+  return `<section class="hero"><div class="wrap">
+  <h1>Your Colorado<br>neighborhood guide</h1>
+  <p style="max-width:52ch">${esc(G.note[0])}</p>
+  <div class="btns"><a class="btn" href="#denver">Explore Denver</a><a class="btn ghost" href="#saved">Build your shortlist</a></div>
+  </div>${scene}</section>
+  <section class="band"><div class="wrap">
+  <div class="sec-head"><div><h2>The market right now</h2><p class="muted" style="margin:8px 0 0">${esc(ms.label)}, ${esc(ms.period)}. ${esc(ms.takeaway)}</p></div><a class="btn ghost sm" href="#market">Full market update</a></div>
+  <div class="stats">${ms.stats.slice(0,4).map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
+  </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap">
+  <h2 style="margin-bottom:20px">Explore the guide</h2>
+  <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
+  <a href="#living" style="background:var(--panel);border:1px solid var(--line)"><strong>Living in Colorado</strong><span class="muted">Denver and Boulder: climate, schools, food, music, shopping and the year’s events.</span></a></div>
+  </div></section>
+  <section class="band" style="background:var(--panel);border-block:1px solid var(--line)"><div class="wrap">
+  <h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px">Pick two or three places for a first visit.</p>
+  <div class="shortlists">${G.shortlists.map(s=>`<div><h3>${esc(s[0])}</h3><p class="muted" style="font-size:15px">${esc(s[1])}</p>${s[2].map(id=>`<a class="pill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div>`).join('')}</div>
+  </div></section>
+  <section class="band"><div class="wrap split"><div><h2>A note from Nick</h2><div style="margin-top:16px">${G.note.map(t=>`<p>${esc(t)}</p>`).join('')}</div><a class="btn sm" href="#contact" style="margin-top:8px">Talk with Nick</a></div>
+  <div class="panel"><h4>How this guide stays current</h4><p>Market figures refresh every week, the Census snapshots refresh when new estimates are published, and Nick updates the profiles as neighborhoods change.</p><p class="small muted" style="margin:0">Last updated ${esc(nice(M.updated))}</p></div></div></section>`;
+}
+
+function section(k){
+  const list=G.profiles.filter(p=>p.section===k);
+  const sorts=k==='mountains'?[]:[['az','A to Z'],['income','Highest income'],['pop','Most residents']];
+  return `<section class="band"><div class="wrap">
+  <div class="crumb"><a href="#home">Guide</a> / ${SEC[k][0]}</div>
+  <div class="sec-head"><div><h1>${SEC[k][0]}</h1><p class="muted" style="margin:10px 0 0">${SEC[k][1]}</p></div>
+  <input class="search" id="q" type="search" placeholder="Search ${list.length} places" aria-label="Search"></div>
+  ${sorts.length?`<div class="chips" id="sorts">${sorts.map((s,i)=>`<button class="chip${i?'':' on'}" data-sort="${s[0]}">${s[1]}</button>`).join('')}</div>`:''}
+  <div class="grid" id="list"></div></div></section>`;
+}
+function renderList(k){
+  const q=($('#q')?.value||'').toLowerCase();
+  const s=$('#sorts .on')?.dataset.sort||'az';
+  const inc=p=>parseInt((p.census?.income||'0').replace(/\D/g,''))||0;
+  let list=G.profiles.filter(p=>p.section===k&&(p.name+' '+intro(p)+' '+p.columns.map(c=>c.text).join(' ')).toLowerCase().includes(q));
+  if(s==='income')list.sort((a,b)=>inc(b)-inc(a));
+  if(s==='pop')list.sort((a,b)=>(b.census?.residents||0)-(a.census?.residents||0));
+  $('#list').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No matches. Try another word.</div>';
+}
+
+function bars(obj,cls=''){
+  return `<div class="rows">${Object.entries(obj).map(([k,v])=>`<div class="row ${cls}"><span>${esc(k)}</span><div class="track"><div class="fill" style="width:${Math.min(100,v*1.6)}%"></div></div><span>${v}%</span></div>`).join('')}</div>`;
+}
+function profile(id){
+  const p=P(id);if(!p)return `<section class="band"><div class="wrap empty">That profile isn’t in the guide. <a href="#home">Back to the guide</a></div></section>`;
+  const sib=G.profiles.filter(x=>x.section===p.section),i=sib.indexOf(p),prev=sib[(i-1+sib.length)%sib.length],next=sib[(i+1)%sib.length];
+  const c=p.census,m=M.areas[p.id],e=edits[p.id],on=saved.includes(p.id);
+  if(!isOpen(p.id))return `<section class="band"><div class="wrap" style="max-width:860px">
+  <div class="crumb"><a href="#home">Guide</a> / <a href="#${p.section}">${SEC[p.section][0]}</a></div>
+  <h1>${esc(p.name)}</h1><div class="fade"><p class="lede">${esc(intro(p))}</p><div class="cols">${p.columns.map(c=>`<div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p></div>`).join('')}</div></div>
+  ${paywall('The full '+p.name+' profile')}
+  <p class="muted small" style="margin-top:18px">Free to explore now: ${FREE.map(i=>`<a href="#p-${i}">${esc(P(i).name)}</a>`).join(', ')}.</p></div></section>`;
+  return `<section class="band"><div class="wrap">
+  <div class="crumb"><a href="#home">Guide</a> / <a href="#${p.section}">${SEC[p.section][0]}</a></div>
+  <div class="split"><div>
+  <h1>${esc(p.name)}</h1>
+  <p class="lede">${esc(intro(p))}</p>
+  <div class="cols">${p.columns.map(c=>`<div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p></div>`).join('')}</div>
+  ${(e?.tip||p.tip)?`<div class="panel" style="margin-top:22px;border-color:var(--coral)"><h4 style="color:var(--coral)">Nick’s latest take</h4><p style="margin:0">${esc(e?.tip||p.tip)}</p></div>`:''}
+  <div class="btns" style="margin-top:24px"><button class="btn sm${on?' ghost':''}" data-save="${p.id}">${on?'Saved to your shortlist':'Add to my shortlist'}</button><a class="btn ghost sm" href="#contact">Tour ${esc(p.name)} with Nick</a></div>
+  <div id="advp"></div>
+  </div><aside>
+  ${m?`<div class="panel"><h4>Market · ${esc(m.period)}</h4><div class="big2"><div><b>${esc(m.median)}</b><small>${esc(m.label||'Typical home value')}</small></div>${m.change?`<div><b>${esc(m.change)}</b><small>Change over 12 months</small></div>`:''}</div><p class="small muted" style="margin:0">Source: ${m.url&&m.url.startsWith('https://')?`<a href="${esc(m.url)}">${esc(m.source)}</a>`:esc(m.source)}</p></div>`:
+   (p.section!=='mountains'?`<div class="panel"><h4>Market</h4><p style="margin:0" class="muted">Current figures for ${esc(p.name)} arrive with the weekly market refresh. Ask Nick for today’s comps.</p></div>`:'')}
+  ${c?`<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4>
+  <div class="big2"><div><b>${fmt(c.residents)}</b><small>Estimated residents</small></div><div><b>${esc(c.income)}</b><small>Median household income</small></div></div>
+  <h4>Age</h4>${bars(c.age)}<h4>Education, age 25+</h4>${bars(c.education,'c')}
+  <p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. <a href="#sources">About these estimates</a></p></div>`:
+  `<div class="panel"><h4>Planning a visit?</h4><p>Check current conditions and seasonal closures before choosing your route.</p><a href="https://www.cotrip.org">Colorado road conditions · COtrip</a></div>`}
+  </aside></div>
+  <div class="pager"><a class="btn ghost sm" href="#p-${prev.id}">← ${esc(prev.name)}</a><a class="btn ghost sm" href="#p-${next.id}">${esc(next.name)} →</a></div>
+  </div></section>`;
+}
+
+function living(){
+  return `<section class="band"><div class="wrap">
+  <div class="crumb"><a href="#home">Guide</a> / Living in Colorado</div>
+  <h1>Living in Colorado</h1><p class="muted" style="margin:10px 0 22px">A relocation guide to Denver and Boulder, the two places most people start.</p>
+  <div class="chips" id="city"><button class="chip on" data-city="denver">Denver</button><button class="chip" data-city="boulder">Boulder</button></div>
+  <div class="tabs" id="ltabs">${['Overview','Economy','Getting around','Schools','Food','Music','Things to do','Shopping','Events','Fun facts'].map((t,i)=>`<button class="${i?'':'on'}" data-tab="${i}">${t}</button>`).join('')}</div>
+  <div id="lbody"></div></div></section>`;
+}
+function renderLiving(){
+  const C=R[$('#city .on').dataset.city],t=+$('#ltabs .on').dataset.tab;
+  const L=(o)=>`<div class="lists">${Object.entries(o).map(([k,v])=>`<div><h4>${esc(k)}</h4><ul>${v.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>`;
+  const pop=C.population;
+  const body=[
+   ()=>`<div class="split"><div><h2>${esc(C.city)}</h2>${C.intro.map(x=>`<p>${esc(x)}</p>`).join('')}</div><div><div class="rank">${C.rankings.map(r=>`<div><b>${esc(r[0])}</b>${esc(r[1])}<br><small class="muted">${esc(r[2])}</small></div>`).join('')}</div>
+     <div class="panel"><h4>In the news</h4><p>${esc(C.news)}</p><ul style="margin:0;padding-left:18px">${C.accolades.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></div></div></div>
+     <h3 style="margin:28px 0 12px">Climate</h3>${C.climateNote?`<p class="muted">${esc(C.climateNote)}</p>`:''}<div class="grid">${C.climate.map(c=>`<div class="panel"><h4>${esc(c[0])}</h4><p style="margin:0">${esc(c[1])}</p></div>`).join('')}</div>`,
+   ()=>`<div class="stats" style="margin-bottom:12px"><div class="stat"><small>${esc(pop.label)}</small><b>${esc(pop.value)}</b><small>${esc(pop.note)}</small></div>${pop.facts.map(f=>`<div class="stat"><small>${esc(f[0])}</small><b>${esc(f[1])}</b></div>`).join('')}</div>
+     <p class="small muted">${pop.source?'Source: '+esc(pop.source)+'. ':''}Figures from the original relocation guide. The Census snapshots in each profile are newer.</p>
+     <p style="margin-top:20px">${esc(C.economy)}</p><div class="lists" style="margin-top:20px"><div><h4>Key industries</h4><ul>${C.industries.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Major employers</h4><ul>${C.employers.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`,
+   ()=>`<p>${esc(C.transport)}</p><div class="split" style="margin-top:20px"><table><thead><tr><th>Nearby city</th><th>Distance</th></tr></thead><tbody>${C.nearby.map(n=>`<tr><td>${esc(n[0])}</td><td>${esc(n[1])}</td></tr>`).join('')}</tbody></table>
+     <div class="panel"><h4>Denver International Airport</h4><ul style="margin:0;padding-left:18px">${C.airport.map(a=>`<li style="margin-bottom:6px">${esc(a)}</li>`).join('')}</ul></div></div>`,
+   ()=>`<p>${esc(C.schools.k12)}</p><div class="panel" style="margin:20px 0"><h4>${esc(C.schools.university[0])}</h4><p style="margin:0">${esc(C.schools.university[1])}</p></div>${L({'Higher education nearby':C.schools.higherEd})}`,
+   ()=>L(C.food),
+   ()=>`<p>${esc(C.music.text)}</p>${L({'Popular venues':C.music.venues})}`,
+   ()=>L(C.attractions),
+   ()=>`<div class="grid">${C.shopping.map(s=>`<div class="panel"><h3 style="margin-bottom:8px">${esc(s[0])}</h3><p style="margin:0">${esc(s[1])}</p></div>`).join('')}</div>`,
+   ()=>`${C.eventsNote?`<p><strong>${esc(C.eventsNote)}</strong></p>`:''}${L(C.events)}`,
+   ()=>`<div class="grid">${C.funFacts.filter(f=>!f[2]).map(f=>`<div class="panel"><h4>${esc(f[0])}</h4><p style="margin:0">${esc(f[1])}</p></div>`).join('')}</div>`
+  ][t]();
+  $('#lbody').innerHTML=body;
+}
+
+function compare(){
+  const opts=G.profiles.filter(p=>p.census);
+  const pick=store.get('ng-cmp',['cherry-creek','washington-park','hilltop']);
+  const sel=i=>`<select data-cmp="${i}" aria-label="Place ${i+1}"><option value="">Choose a place</option>${['denver','metro'].map(k=>`<optgroup label="${SEC[k][0]}">${opts.filter(p=>p.section===k).map(p=>`<option value="${p.id}"${pick[i]===p.id?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>`;
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Compare</div>
+  <h1>Compare places side by side</h1><p class="muted" style="margin:10px 0 22px">Choose up to three neighborhoods or towns.</p>
+  <div class="three" style="margin-bottom:24px">${[0,1,2].map(sel).join('')}</div><div class="scroll" id="cmp"></div></div></section>`;
+}
+function renderCompare(){
+  const ids=[...document.querySelectorAll('[data-cmp]')].map(s=>s.value);store.set('ng-cmp',ids);
+  const ps=ids.map(P).filter(Boolean);
+  if(!ps.length){$('#cmp').innerHTML='<div class="empty">Choose a place to start.</div>';return}
+  const row=(l,f,n)=>`<tr><th scope="row">${l}</th>${ps.map(p=>`<td class="${n?'n':''}">${f(p)}</td>`).join('')}</tr>`;
+  const c=p=>p.census;
+  $('#cmp').innerHTML=`<table><thead><tr><th></th>${ps.map(p=>`<th><a href="#p-${p.id}">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>
+  ${row('Market',p=>esc(M.areas[p.id]?.median||'Weekly refresh'),1)}
+  ${row('Residents',p=>fmt(c(p).residents),1)}${row('Median income',p=>esc(c(p).income),1)}
+  ${Object.keys(ps[0].census.age).map(k=>row('Age '+k,p=>c(p).age[k]+'%',1)).join('')}
+  ${row('Bachelor’s or higher',p=>(c(p).education['Bachelor’s']+c(p).education['Master’s']+c(p).education['Professional / doctorate']).toFixed(1)+'%',1)}
+  ${row('Homes',p=>esc(p.columns[0].text))}${row('Daily life',p=>esc(p.columns[1].text))}${row('Tradeoffs',p=>esc(p.columns[2].text))}
+  </tbody></table>`;
+}
+
+function market(){
+  const block=b=>`<div class="sec-head" style="margin:0 0 14px"><h2>${esc(b.label)}</h2><span class="muted small">${esc(b.period)}</span></div>
+  <div class="stats">${b.stats.map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
+  <p class="small muted" style="margin:10px 0 0">Source: ${b.url?.startsWith('https://')?`<a href="${esc(b.url)}">${esc(b.source)}</a>`:esc(b.source)}</p>`;
+  const areas=Object.entries(M.areas);
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Market</div>
+  <h1>Market update</h1><p class="muted" style="margin:10px 0 28px">Refreshed ${esc(M.nextRefresh.toLowerCase())}. Last updated ${esc(nice(M.updated))}.</p>
+  ${block(M.metro)}${M.metro.takeaway?`<p style="margin-top:14px">${esc(M.metro.takeaway)}</p>`:''}
+  <div style="margin-top:40px">${block(M.boulder)}</div>
+  <h2 style="margin:40px 0 14px">By neighborhood</h2>
+  ${areas.length?`<div class="scroll"><table><thead><tr><th>Place</th><th class="n">Value</th><th class="n">12-mo change</th><th>Period</th></tr></thead><tbody>${areas.map(([id,a])=>P(id)?`<tr><td><a href="#p-${id}">${esc(P(id).name)}</a></td><td class="n">${esc(a.median)}</td><td class="n">${esc(a.change||'—')}</td><td>${esc(a.period)}</td></tr>`:'').join('')}</tbody></table></div>`:'<div class="empty">Neighborhood figures arrive with the next weekly refresh.</div>'}
+  <div id="alerts"></div>
+  <h2 style="margin:40px 0 6px">Recent news</h2><div class="news">${M.news.map(n=>`<a href="${n.url?.startsWith('https://')?esc(n.url):'#market'}">${esc(n.title)}<br><small>${esc(n.source)} · ${esc(nice(n.date))}</small></a>`).join('')}</div>
+  </div></section>`;
+}
+
+function savedView(){
+  const ps=saved.map(P).filter(Boolean);const v=store.get('ng-visit',{});
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / My shortlist</div>
+  <h1>My shortlist</h1><p class="muted" style="margin:10px 0 22px">Tap the heart on any place to save it here. Your shortlist stays on this device.</p>
+  ${ps.length?`<div class="grid">${ps.map(card).join('')}</div>`:'<div class="empty">Nothing saved yet. Start with <a href="#denver">Denver neighborhoods</a>.</div>'}
+  <h2 style="margin:44px 0 6px">Notes for your visits</h2><p class="muted">Capture what you noticed and what you want to see next.</p>
+  <div class="three">${[['revisit','Places to revisit','Which blocks, parks or commercial streets would you visit again?'],['questions','Questions to bring','What would you like to know about access, parking or a specific home?'],['homes','Homes to compare','Which details mattered most once you saw the homes in person?']].map(f=>`<label><strong>${f[1]}</strong><br><span class="small muted">${f[2]}</span><textarea data-visit="${f[0]}">${esc(v[f[0]]||'')}</textarea></label>`).join('')}</div>
+  <div class="btns" style="margin-top:16px"><button class="btn sm" id="copyList">Copy my shortlist and notes for Nick</button></div>
+  </div></section>`;
+}
+
+function contact(){
+  const c=G.contact;
+  return `<section class="band"><div class="wrap split"><div>
+  <h1>Let’s find your part of Colorado</h1><p class="muted" style="margin:10px 0 0">Clients get the full guide free. Ask me for your code.</p><p class="lede">Tell me how you want to live in Colorado. I’ll help you narrow down where to look.</p>
+  <div class="panel"><h3>${esc(c.name)}</h3><p class="muted">${esc(c.title)}</p>
+  <p style="font-size:20px;margin:0">${esc(c.phone)}<br>${esc(c.email)}</p>
+  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div></div>
+  </div><div><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div></div></div></section>`;
+}
+
+function sources(){
+  return `<section class="band"><div class="wrap" style="max-width:780px"><div class="crumb"><a href="#home">Guide</a> / Sources</div><h1>About the Census estimates</h1>
+  <p class="lede">The demographic panels use the ${esc(G.census.vintage)}.</p>${G.census.notes.map(n=>`<p>${esc(n)}</p>`).join('')}
+  <p class="muted">Next refresh: ${esc(M.census.nextCheck)}.</p></div></section>`;
+}
+
+function advisor(){
+  if(!isOwner)return `<section class="band"><div class="wrap empty">This page is for Nick. <a href="#home">Back to the guide</a></div></section>`;
+  const ed=Object.entries(edits),nt=Object.entries(notes).filter(([,v])=>v.text);
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Advisor</div>
+  <h1>Advisor view</h1><p class="muted" style="margin:10px 0 24px">Only you see this. Clients see the guide without these tools.</p>
+  <div class="split"><div>
+  <div class="adv-box"><h4>How updates work</h4><p><strong>Weekly:</strong> market figures and news refresh every Monday.</p><p><strong>Yearly:</strong> Census snapshots refresh in December when new estimates are published.</p><p style="margin:0"><strong>Your edits:</strong> open any profile and use the advisor panel to rewrite the intro or add a “Nick’s latest take” note. Signed-in viewers see it right away, and the weekly refresh folds it into the guide for everyone else.</p></div>
+  <h2 style="margin:32px 0 12px">Flagged in your original guides</h2><ul>${R.review.map(r=>`<li style="margin-bottom:8px">${esc(r)}</li>`).join('')}</ul>
+  </div><div>
+  <div class="panel"><h4>Live client-facing edits</h4>${ed.length?ed.map(([id,e])=>`<p><a href="#p-${id}">${esc(P(id)?.name||id)}</a><br><span class="small muted">${esc(e.tip||e.intro||'')}</span></p>`).join(''):'<p class="muted" style="margin:0">None yet.</p>'}</div>
+  <div class="panel"><h4>Your private notes</h4>${nt.length?nt.map(([id,n])=>`<p><a href="#p-${id}">${esc(P(id)?.name||id)}</a><br><span class="small muted">${esc(n.text)}</span></p>`).join(''):'<p class="muted" style="margin:0">None yet.</p>'}</div>
+  </div></div></div></section>`;
+}
+function advPanel(id){
+  const box=$('#advp');if(!box||!isOwner||!db)return;
+  const p=P(id),e=edits[id]||{},n=notes[id]||{};
+  box.innerHTML=`<div class="adv-box" style="margin-top:28px"><h4>Advisor panel · only you see this</h4>
+  <label><strong>Intro clients see</strong><textarea id="eIntro">${esc(e.intro||p.intro)}</textarea></label>
+  <label><strong>Nick’s latest take</strong> <span class="small muted">optional, shown to clients</span><textarea id="eTip" placeholder="What’s happening here right now">${esc(e.tip||'')}</textarea></label>
+  <label><strong>Private notes</strong> <span class="small muted">never shown to clients</span><textarea id="eNote" placeholder="Pocket listings, builders, buyer fit, who to call">${esc(n.text||'')}</textarea></label>
+  <div class="btns" style="margin-top:12px"><button class="btn sm" id="eSave">Save</button><button class="btn ghost sm" id="eReset">Restore original intro</button></div></div>`;
+  $('#eSave').onclick=async()=>{
+    const intro=$('#eIntro').value.trim(),tip=$('#eTip').value.trim(),text=$('#eNote').value.trim();
+    try{
+      const pub={intro:intro&&intro!==p.intro?intro:'',tip,at:new Date().toISOString()};
+      if(pub.intro||pub.tip){await db.doc('edits/'+id).set(pub);edits[id]=pub}else if(edits[id]){await db.doc('edits/'+id).delete();delete edits[id]}
+      await db.doc('notes/'+id).set({text,at:new Date().toISOString()});notes[id]={text};
+      toast('Saved');route();
+    }catch(err){toast('Couldn’t save. Try again.')}
+  };
+  $('#eReset').onclick=()=>{$('#eIntro').value=p.intro};
+}
+
+async function alerts(){
+  const LN=window.Capacitor?.Plugins?.LocalNotifications;const box=$('#alerts');if(!LN||!box)return;
+  let on=store.get('ng-alerts',false);
+  const draw=()=>{box.innerHTML=`<div class="panel" style="margin-top:32px"><h4>Monday market alerts</h4><p>${on?'You’ll get a note every Monday morning when the new market numbers are in.':'Get a note every Monday morning when the new market numbers are in.'}</p><button class="btn sm${on?' ghost':''}" id="alertBtn">${on?'Turn off alerts':'Turn on alerts'}</button></div>`;$('#alertBtn').onclick=toggle};
+  const toggle=async()=>{try{
+    if(on){await LN.cancel({notifications:[{id:1}]});on=false}
+    else{const p=await LN.requestPermissions();if(p.display!=='granted'){toast('Notifications are off in Settings');return}
+      await LN.schedule({notifications:[{id:1,title:'Your Colorado market update is in',body:'See this week’s Denver numbers from Nick Bruce.',schedule:{on:{weekday:2,hour:9,minute:0},allowWhileIdle:true},extra:{hash:'#market'}}]});on=true}
+    store.set('ng-alerts',on);draw();toast(on?'Monday alerts on':'Alerts off')}catch(e){toast('Couldn’t change alerts. Try again.')}};
+  draw();
+}
+function nice(d){if(!d)return '';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
+
+function route(){
+  const h=(location.hash||'#home').slice(1);
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h||(h.startsWith('p-')&&a.getAttribute('href')==='#'+P(h.slice(2))?.section)));
+  if(h.startsWith('p-')){app.innerHTML=profile(h.slice(2));advPanel(h.slice(2))}
+  else if(SEC[h]){app.innerHTML=section(h);renderList(h);$('#q').oninput=()=>renderList(h);$('#sorts')?.addEventListener('click',e=>{const b=e.target.closest('[data-sort]');if(!b)return;$('#sorts .on').classList.remove('on');b.classList.add('on');renderList(h)})}
+  else if(h==='living'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Living in Colorado</h1><p class="lede">Climate, schools, food, music, shopping and the year’s events for Denver and Boulder.</p>${paywall('Living in Colorado')}</div></section>`}
+  else if(h==='living'){app.innerHTML=living();renderLiving();
+    $('#city').onclick=e=>{const b=e.target.closest('[data-city]');if(!b)return;$('#city .on').classList.remove('on');b.classList.add('on');renderLiving()};
+    $('#ltabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;$('#ltabs .on').classList.remove('on');b.classList.add('on');renderLiving()}}
+  else if(h==='compare'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Compare places side by side</h1><p class="lede">Put up to three neighborhoods next to each other: residents, income, age, education, homes and tradeoffs.</p>${paywall('Compare')}</div></section>`}
+  else if(h==='compare'){app.innerHTML=compare();renderCompare();app.querySelectorAll('[data-cmp]').forEach(s=>s.onchange=renderCompare)}
+  else if(h==='market'){app.innerHTML=market();alerts()}
+  else if(h==='saved'){app.innerHTML=savedView();
+    app.querySelectorAll('[data-visit]').forEach(t=>t.oninput=()=>{const v=store.get('ng-visit',{});v[t.dataset.visit]=t.value;store.set('ng-visit',v)});
+    $('#copyList').onclick=async()=>{const v=store.get('ng-visit',{});const txt=`My Colorado shortlist\n${saved.map(i=>'• '+P(i).name).join('\n')||'(none yet)'}\n\nPlaces to revisit: ${v.revisit||''}\nQuestions to bring: ${v.questions||''}\nHomes to compare: ${v.homes||''}`;
+      try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email to Nick.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
+  else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Colorado Neighborhood Guide app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
+  else if(h==='contact')app.innerHTML=contact();
+  else if(h==='sources')app.innerHTML=sources();
+  else if(h==='advisor')app.innerHTML=advisor();
+  else app.innerHTML=home();
+  if(!h.startsWith('p-')||!window._keepScroll)window.scrollTo(0,0);
+}
+
+document.addEventListener('click',async e=>{
+  const pb=e.target.closest('[data-buy],[data-restore],[data-redeem]');
+  if(pb){e.preventDefault();const S=window.GuideStore;if(!S){toast('Purchases open in the app');return}
+    try{let ok=false;
+      if(pb.matches('[data-buy]'))ok=await S.buy();
+      else if(pb.matches('[data-restore]'))ok=await S.restore();
+      else {await S.redeem();ok=await S.restore()}
+      if(ok){unlocked=true;store.set('ng-unlocked',true);toast('Full guide unlocked. Enjoy!');route()}
+      else if(!pb.matches('[data-redeem]'))toast(pb.matches('[data-restore]')?'No purchase found on this Apple ID':'Purchase not completed')
+    }catch(err){toast('Something went wrong. Try again.')}
+    return}
+  const b=e.target.closest('[data-save]');if(!b)return;
+  e.preventDefault();e.stopPropagation();
+  const id=b.dataset.save;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];store.set('ng-saved',saved);
+  toast(saved.includes(id)?'Added to your shortlist':'Removed from your shortlist');
+  const y=window.scrollY;route();window.scrollTo(0,y);
+  if(location.hash.slice(1)in SEC){const q=$('#q');}
+});
+window.addEventListener('hashchange',route);
+
+async function boot(){
+  try{
+    const native=!!window.Capacitor?.isNativePlatform?.();
+    const LIVE='https://guide.nicksellsdenver.com/';
+    const get=u=>(native?fetch(LIVE+u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}).catch(()=>fetch(u).then(x=>x.json())):fetch(u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw new Error(u);return x.json()}));
+    const [g,r,m]=await Promise.all(['data/guide.json','data/relocation.json','data/market.json'].map(get));
+    G=g;R=r;M=m;
+  }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}
+  $('#stamp').textContent='Market data updated '+nice(M.updated);
+  try{if(window.GuideStore&&!unlocked){const own=await window.GuideStore.owned();if(own){unlocked=true;store.set('ng-unlocked',true)}}}catch(e){}
+  route();
+  try{
+    const user=await window.claude?.use?.('user');
+    isOwner=(await user?.isOwner())??false;
+    db=await window.claude?.use?.('db');
+    if(db){
+      const within=(pr)=>Promise.race([pr.catch(()=>null),new Promise(r=>setTimeout(()=>r(null),10000))]);
+      const es=await within(db.collection('edits').get());
+      es?.docs?.forEach(d=>{if(d.exists)edits[d.id]=d.data()});
+      if(isOwner){const ns=await within(db.collection('notes').get());ns?.docs?.forEach(d=>{if(d.exists)notes[d.id]=d.data()})}
+    }
+    if(isOwner){const a=document.createElement('a');a.href='#advisor';a.textContent='Advisor';a.className='adv';$('#nav').appendChild(a)}
+    if(isOwner||Object.keys(edits).length)route();
+  }catch(e){}
+}
+boot();
+
+/* Home screen install + offline */
+if('serviceWorker' in navigator&&!window.Capacitor){addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))}
+(()=>{
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone||!!window.Capacitor;
+  let dismissed=false;try{dismissed=localStorage.getItem('ng-install')==='no'}catch(e){}
+  if(standalone||dismissed)return;
+  const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+  let deferred=null;
+  const show=(msg,btn)=>{const d=document.createElement('div');d.className='install';d.innerHTML='<img src="icons/icon-180.png" alt=""><p>'+msg+'</p>'+(btn?'<button class="btn sm" id="instGo">Install</button>':'')+'<button class="btn ghost sm" id="instNo" aria-label="Dismiss">Not now</button>';document.body.appendChild(d);
+    document.getElementById('instNo').onclick=()=>{d.remove();try{localStorage.setItem('ng-install','no')}catch(e){}};
+    const g=document.getElementById('instGo');if(g)g.onclick=async()=>{d.remove();if(deferred){deferred.prompt();deferred=null}}};
+  addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e;show('<strong>Add the guide to your phone.</strong> It opens like an app and works offline.',true)});
+  if(ios)setTimeout(()=>show('<strong>Add the guide to your home screen.</strong> Tap the Share button, then “Add to Home Screen.”',false),2500);
+})();
+}
+</script>
+</body>
+</html>
