@@ -154,6 +154,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .av{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
 .byline{display:flex;align-items:center;gap:16px}
 .headshot{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;margin-bottom:22px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:14px}
+.gal button{padding:0;border:0;background:var(--line);border-radius:12px;overflow:hidden;aspect-ratio:4/5;cursor:zoom-in;position:relative}
+.gal img{width:100%;height:100%;object-fit:cover;display:block}
+.lb{position:fixed;inset:0;background:rgba(10,14,20,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:99;padding:20px;gap:12px;cursor:zoom-out}
+.lb img{max-width:100%;max-height:82vh;border-radius:10px}
+.lb p{color:#fff;margin:0;font-size:15px}
 </style>
 </head>
 <body>
@@ -195,6 +201,9 @@ const SEC={denver:['Denver Neighborhoods','Thirty profiles inside the city, from
 const heartSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
 const P=id=>G.profiles.find(p=>p.id===id);
+let GAL={photos:[]},IMGBASE='';
+window.galFallback=el=>{if(el.dataset.f)return;el.dataset.f=1;el.src=el.dataset.local};
+const galSrc=x=>(x.src.startsWith('http')?x.src:IMGBASE+x.src);
 const intro=p=>edits[p.id]?.intro||p.intro;
 const money=s=>s||'—';
 const fmt=n=>n==null?'—':Number(n).toLocaleString('en-US');
@@ -413,7 +422,7 @@ function contact(){
   <div class="panel"><h3>${esc(c.name)}</h3><p class="muted">${esc(c.title)}</p>
   <p style="font-size:20px;margin:0">${esc(c.phone)}<br>${esc(c.email)}</p>
   <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div></div>
-  </div><div><img class="headshot" src="img/nick.jpg" alt="Nick Bruce" loading="lazy"><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div></div></div></section>`;
+  </div><div><img class="headshot" src="img/nick.jpg" alt="Nick Bruce" loading="lazy"><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div>${GAL.photos.length?`<h3 style="margin-top:28px">Out and about with Nick</h3><div class="gal">${GAL.photos.map((x,i)=>`<button data-gal="${i}" aria-label="${esc(x.caption||'Photo of Nick')}"><img src="${esc(galSrc(x))}" alt="${esc(x.caption||'Nick Bruce')}" loading="lazy" data-local="${esc(x.src)}" onerror="galFallback(this)"></button>`).join('')}</div>`:''}</div></div></section>`;
 }
 
 function sources(){
@@ -503,6 +512,7 @@ document.addEventListener('click',async e=>{
       else if(!pb.matches('[data-redeem]'))toast(pb.matches('[data-restore]')?'No purchase found on this Apple ID':'Purchase not completed')
     }catch(err){toast('Something went wrong. Try again.')}
     return}
+  const gb=e.target.closest('[data-gal]');if(gb){const x=GAL.photos[+gb.dataset.gal];const o=document.createElement('div');o.className='lb';o.innerHTML=`<img src="${esc(galSrc(x))}" alt="">${x.caption?`<p>${esc(x.caption)}</p>`:''}`;o.onclick=()=>o.remove();document.body.appendChild(o);return}
   const b=e.target.closest('[data-save]');if(!b)return;
   e.preventDefault();e.stopPropagation();
   const id=b.dataset.save;saved=saved.includes(id)?saved.filter(x=>x!==id):[...saved,id];store.set('ng-saved',saved);
@@ -520,6 +530,8 @@ async function boot(){
     const get=u=>(native?fetch(LIVE+u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}).catch(()=>fetch(u).then(x=>x.json())):fetch(u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw new Error(u);return x.json()}));
     const [g,r,m]=await Promise.all(['data/guide.json','data/relocation.json','data/market.json'].map(get));
     G=g;R=r;M=m;
+    if(native)IMGBASE=LIVE;
+    try{GAL=await get('data/gallery.json')}catch(e){}
   }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}
   $('#stamp').textContent='Market data updated '+nice(M.updated);
   try{if(window.GuideStore&&!unlocked){const own=await window.GuideStore.owned();if(own){unlocked=true;store.set('ng-unlocked',true)}}}catch(e){}

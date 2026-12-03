@@ -1,0 +1,30 @@
+{
+ "album": "Nick Curates App",
+ "updated": "2026-12-03",
+ "photos": [
+  {
+   "src": "img/me/doorway.jpg",
+   "caption": "",
+   "source": "C5418DC6-F841-4957-A55D-735CC4E7565B",
+   "pinned": true,
+   "w": 725,
+   "h": 1086
+  },
+  {
+   "src": "img/me/golf.jpg",
+   "caption": "On the course",
+   "source": "3E1DD771-FEEE-402F-B845-615DEF6E8632",
+   "pinned": true,
+   "w": 1086,
+   "h": 724
+  },
+  {
+   "src": "img/me/city-park.jpg",
+   "caption": "City Park, with the skyline behind me",
+   "source": "DAFF4B10-734A-48E9-96AB-D5F319617D26",
+   "pinned": true,
+   "w": 1024,
+   "h": 768
+  }
+ ]
+}
