@@ -172,6 +172,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .lbox input,.lbox select,.lbox textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-weight:400;background:var(--panel);color:var(--ink);box-sizing:border-box}
 .lx{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--soft);cursor:pointer;width:44px;height:44px}
 .lerr{color:#b42318;min-height:1em;margin:8px 0 0}
+.iconpick{display:flex;gap:16px}.iconpick button{border:2px solid var(--line);background:var(--panel);border-radius:18px;padding:12px 12px 10px;display:flex;flex-direction:column;align-items:center;gap:8px;font:inherit;color:var(--ink);cursor:pointer;min-width:120px}
+.iconpick button.on{border-color:var(--coral)}.iconpick img{width:76px;height:76px;border-radius:17px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 </style>
 </head>
 <body>
@@ -597,6 +599,20 @@ function loadAnalytics(){
   s.onload=()=>track('/'+((location.hash||'#home').slice(1)));document.head.appendChild(s);
 }
 
+/* ===== Settings: app icon choice (iOS app only) ===== */
+const AppIconP=()=>window.Capacitor?.Plugins?.AppIcon||(window.Capacitor?.registerPlugin?window.Capacitor.registerPlugin('AppIcon'):null);
+function settingsView(){
+  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><h1>Settings</h1>
+  ${native()?`<div class="panel" style="margin-top:22px"><h4>App icon</h4><p class="muted" style="margin:0 0 14px">Choose the look you like on your home screen.</p>
+  <div class="iconpick" id="iconpick"><button data-icon="" aria-pressed="false"><img src="icons/icon-180.png" alt=""><span>Ivory</span></button><button data-icon="AppIcon-Navy" aria-pressed="false"><img src="icons/icon-navy-180.png" alt=""><span>Navy</span></button></div></div>`:'<p class="muted">Settings for the app live here. On the website there’s nothing to change.</p>'}
+  <div id="alerts"></div></div></section>`;
+}
+async function markIcon(){
+  const P=AppIconP(),box=$('#iconpick');if(!P||!box)return;
+  try{const r=await P.get();if(r.supported===false){box.parentElement.remove();return}
+    box.querySelectorAll('[data-icon]').forEach(b=>{const on=b.dataset.icon===(r.name||'');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}catch(e){}
+}
+
 function route(){
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
@@ -616,6 +632,7 @@ function route(){
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email to Nick.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
   else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Colorado Neighborhood Guide app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
+  else if(h==='settings'){app.innerHTML=settingsView();markIcon();alerts()}
   else if(h==='contact')app.innerHTML=contact();
   else if(h==='sources')app.innerHTML=sources();
   else if(h==='advisor')app.innerHTML=advisor();
@@ -625,6 +642,8 @@ function route(){
 }
 
 document.addEventListener('click',async e=>{
+  const ib=e.target.closest('[data-icon]');if(ib){const P=AppIconP();if(!P){toast('Icon choice is in the app');return}
+    try{await P.set({name:ib.dataset.icon});store.set('ng-icon',ib.dataset.icon);markIcon();track('icon-'+(ib.dataset.icon||'ivory'),1)}catch(err){toast('Couldn’t change the icon. Try again.')}return}
   const qo=e.target.closest('[data-qopt]');if(qo){const q=QS[quiz.step],v=qo.dataset.qopt;
     if(q.multi){let a=quiz.a[q.k]||[];a=a.includes(v)?a.filter(x=>x!==v):(a.length<q.multi?[...a,v]:a);quiz.a[q.k]=a;store.set('ng-quiz',quiz);app.innerHTML=quizView();return}
     quiz.a[q.k]=v;quiz.step++;if(quiz.step===1)track('quiz-start',1);if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
@@ -670,6 +689,7 @@ async function boot(){
   }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}
   $('#stamp').textContent='Market data updated '+nice(M.updated);
   try{if(window.GuideStore&&!unlocked){const own=await window.GuideStore.owned();if(own){unlocked=true;store.set('ng-unlocked',true)}}}catch(e){}
+  if(native()){const st=$('#stamp');if(st){const l=document.createElement('a');l.href='#settings';l.textContent='App settings';l.style.marginLeft='12px';st.appendChild(document.createTextNode(' · '));st.appendChild(l)}}
   route();
   try{
     const user=await window.claude?.use?.('user');
