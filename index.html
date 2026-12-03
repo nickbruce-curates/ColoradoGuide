@@ -51,6 +51,7 @@ nav a.adv{color:var(--coral)}
 .hero{position:relative;background:linear-gradient(180deg,light-dark(#dfe8f1,#0f1824) 0%,light-dark(#f6ddd2,#2b2230) 100%);overflow:hidden}
 .hero .wrap{position:relative;z-index:1;display:grid;gap:20px;padding:clamp(40px,7vw,96px) max(4vw,20px) clamp(150px,22vw,260px)}
 .hero p{font-size:18px}
+.hero .sig{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-size:30px;line-height:1;margin:-8px 0 4px}
 .hero h1{color:#16181b}.hero p{color:#2b3138}
 .hero .btn{background:#16181b;color:#fff;border-color:#16181b}.hero .btn.ghost{background:transparent;color:#16181b}
 .hero.night h1{color:#f3f5f8}.hero.night p{color:#d9dee6}
@@ -236,8 +237,9 @@ function card(p){
 function home(){
   const ms=M.metro,S=sky();window._phase=S.k;
   return `<section class="hero ${S.cls}" style="background:${S.bg}"><div class="wrap">
-  <h1>Your Colorado<br>neighborhood guide</h1>
-  <p style="max-width:52ch">${esc(G.note[0])}</p>
+  <h1>Welcome to my Colorado</h1>
+  <p style="max-width:52ch">${esc(G.welcome||G.note[0])}</p>
+  <p class="sig">Nick</p>
   <div class="btns"><a class="btn" href="#denver">Explore Denver</a><a class="btn ghost" href="#saved">Build your shortlist</a></div>
   </div>${scene(S)}</section>
   <section class="band"><div class="wrap">
