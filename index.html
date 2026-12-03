@@ -146,6 +146,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 @media(max-width:900px){.bar{flex-wrap:wrap;gap:4px;padding-bottom:4px}nav{margin-left:0;flex-basis:100%}html{scroll-padding-top:110px}}
 @media(max-width:600px){table{font-size:13px}.brand span{display:none}.row{grid-template-columns:7.5em minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:no-preference){main>section{animation:rise .35s ease both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
+.card .ph{margin:-18px -18px 6px;aspect-ratio:16/9;border-radius:13px 13px 0 0;overflow:hidden;background:var(--line)}
+.card .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.card .heart{background:rgba(255,255,255,.92);box-shadow:0 1px 4px rgba(0,0,0,.15)}
+.hero-ph{width:100%;aspect-ratio:16/7;max-height:460px;object-fit:cover;border-radius:16px;margin:6px 0 26px;display:block;background:var(--line)}
+@media(max-width:700px){.hero-ph{aspect-ratio:16/10}}
+.av{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
+.byline{display:flex;align-items:center;gap:16px}
+.headshot{width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;border-radius:14px;display:block;margin-bottom:22px}
 </style>
 </head>
 <body>
@@ -181,7 +189,7 @@ function paywall(what){
   <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} One time, ${PRICE()}.</p>
   <ul><li>All 50 neighborhoods, Front Range towns and mountain towns</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Active Life: pickleball, golf, running clubs, cycling and skiing, with Nick’s picks</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
   <div class="btns">${nat?`<button class="btn" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<a class="btn" href="#get-app">Get the app</a>`}</div>
-  <div class="gift"><strong>Working with Nick?</strong> Your full guide is on me. Reach out and I’ll send you a free code.<div class="btns" style="margin-top:10px"><a class="btn ghost sm" href="#contact">Get my free code</a></div></div></div>`;
+  <div class="gift"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-door-sq.jpg" alt="Nick Bruce" loading="lazy" style="width:56px;height:56px"><div><strong>Working with Nick?</strong> Your full guide is on me. Reach out and I’ll send you a free code.<div class="btns" style="margin-top:10px"><a class="btn ghost sm" href="#contact">Get my free code</a></div></div></div></div></div>`;
 }
 const SEC={denver:['Denver Neighborhoods','Thirty profiles inside the city, from historic blocks to downtown condos.'],metro:['Denver Metro & Front Range','Ten surrounding communities, with downtown and the airport as reference points.'],mountains:['Colorado Mountain Towns','Ten destinations for ski weekends, summer visits and second home searches.']};
 const heartSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
@@ -230,7 +238,7 @@ function card(p){
   if(!c)meta.push(esc(p.columns[2].text.split('.')[0]));
   const on=saved.includes(p.id);
   const badge=unlocked?'':(FREE.includes(p.id)?'<span class="free">Free preview</span>':`<span class="lock">${lockIcon} Full guide</span>`);
-  return `<a class="card" href="#p-${p.id}"><h3>${esc(p.name)}</h3>${badge?`<div>${badge}</div>`:''}<p class="muted" style="font-size:15px">${esc(intro(p))}</p><div class="meta">${meta.map(x=>`<span>${x}</span>`).join('')}</div>
+  return `<a class="card" href="#p-${p.id}"><div class="ph"><img src="img/n/${p.id}-s.jpg" alt="" loading="lazy" decoding="async"></div><h3>${esc(p.name)}</h3>${badge?`<div>${badge}</div>`:''}<p class="muted" style="font-size:15px">${esc(intro(p))}</p><div class="meta">${meta.map(x=>`<span>${x}</span>`).join('')}</div>
   <button class="heart${on?' on':''}" data-save="${p.id}" aria-label="${on?'Remove from':'Add to'} shortlist" aria-pressed="${on}">${heartSvg}</button></a>`;
 }
 
@@ -255,7 +263,7 @@ function home(){
   <h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px">Pick two or three places for a first visit.</p>
   <div class="shortlists">${G.shortlists.map(s=>`<div><h3>${esc(s[0])}</h3><p class="muted" style="font-size:15px">${esc(s[1])}</p>${s[2].map(id=>`<a class="pill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div>`).join('')}</div>
   </div></section>
-  <section class="band"><div class="wrap split"><div><h2>A note from Nick</h2><div style="margin-top:16px">${G.note.map(t=>`<p>${esc(t)}</p>`).join('')}</div><a class="btn sm" href="#contact" style="margin-top:8px">Talk with Nick</a></div>
+  <section class="band"><div class="wrap split"><div><div class="byline"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce" loading="lazy"><h2>A note from Nick</h2></div><div style="margin-top:16px">${G.note.map(t=>`<p>${esc(t)}</p>`).join('')}</div><a class="btn sm" href="#contact" style="margin-top:8px">Talk with Nick</a></div>
   <div class="panel"><h4>How this guide stays current</h4><p>Market figures refresh every week, the Census snapshots refresh when new estimates are published, and Nick updates the profiles as neighborhoods change.</p><p class="small muted" style="margin:0">Last updated ${esc(nice(M.updated))}</p></div></div></section>`;
 }
 
@@ -288,11 +296,12 @@ function profile(id){
   const c=p.census,m=M.areas[p.id],e=edits[p.id],on=saved.includes(p.id);
   if(!isOpen(p.id))return `<section class="band"><div class="wrap" style="max-width:860px">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#${p.section}">${SEC[p.section][0]}</a></div>
-  <h1>${esc(p.name)}</h1><div class="fade"><p class="lede">${esc(intro(p))}</p><div class="cols">${p.columns.map(c=>`<div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p></div>`).join('')}</div></div>
+  <img class="hero-ph" src="img/n/${p.id}.jpg" alt="${esc(p.name)}"><h1>${esc(p.name)}</h1><div class="fade"><p class="lede">${esc(intro(p))}</p><div class="cols">${p.columns.map(c=>`<div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p></div>`).join('')}</div></div>
   ${paywall('The full '+p.name+' profile')}
   <p class="muted small" style="margin-top:18px">Free to explore now: ${FREE.map(i=>`<a href="#p-${i}">${esc(P(i).name)}</a>`).join(', ')}.</p></div></section>`;
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#${p.section}">${SEC[p.section][0]}</a></div>
+  <img class="hero-ph" src="img/n/${p.id}.jpg" alt="${esc(p.name)}">
   <div class="split"><div>
   <h1>${esc(p.name)}</h1>
   <p class="lede">${esc(intro(p))}</p>
@@ -404,7 +413,7 @@ function contact(){
   <div class="panel"><h3>${esc(c.name)}</h3><p class="muted">${esc(c.title)}</p>
   <p style="font-size:20px;margin:0">${esc(c.phone)}<br>${esc(c.email)}</p>
   <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div></div>
-  </div><div><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div></div></div></section>`;
+  </div><div><img class="headshot" src="img/nick.jpg" alt="Nick Bruce" loading="lazy"><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div></div></div></section>`;
 }
 
 function sources(){
