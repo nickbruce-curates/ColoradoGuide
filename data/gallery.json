@@ -1,30 +1,186 @@
 {
- "album": "Nick Curates App",
  "updated": "2026-12-03",
  "photos": [
   {
    "src": "img/me/doorway.jpg",
    "caption": "",
-   "source": "C5418DC6-F841-4957-A55D-735CC4E7565B",
+   "source": "C5418DC6",
    "pinned": true,
    "w": 725,
-   "h": 1086
+   "h": 1086,
+   "category": "me"
   },
   {
    "src": "img/me/golf.jpg",
    "caption": "On the course",
-   "source": "3E1DD771-FEEE-402F-B845-615DEF6E8632",
+   "source": "3E1DD771",
    "pinned": true,
    "w": 1086,
-   "h": 724
+   "h": 724,
+   "category": "me"
   },
   {
    "src": "img/me/city-park.jpg",
    "caption": "City Park, with the skyline behind me",
-   "source": "DAFF4B10-734A-48E9-96AB-D5F319617D26",
+   "source": "DAFF4B10",
    "pinned": true,
    "w": 1024,
+   "h": 768,
+   "category": "me"
+  },
+  {
+   "src": "img/me/7d379124.jpg",
+   "caption": "City Park",
+   "source": "7D379124",
+   "category": "me",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/c5952799.jpg",
+   "caption": "",
+   "source": "C5952799",
+   "category": "me",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/329ade50.jpg",
+   "caption": "A night out downtown",
+   "source": "329ADE50",
+   "category": "me",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/caefc7c3.jpg",
+   "caption": "",
+   "source": "CAEFC7C3",
+   "category": "me",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/b484094c.jpg",
+   "caption": "Hong Kong",
+   "source": "B484094C",
+   "category": "me",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/f4c252b2.jpg",
+   "caption": "Hong Kong harbor",
+   "source": "F4C252B2",
+   "category": "me",
+   "pinned": false,
+   "w": 1024,
    "h": 768
+  },
+  {
+   "src": "img/me/31de2188.jpg",
+   "caption": "Palm Springs",
+   "source": "31DE2188",
+   "category": "me",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/b3f922cf.jpg",
+   "caption": "",
+   "source": "B3F922CF",
+   "category": "me",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/ba451263.jpg",
+   "caption": "Heading up I-70",
+   "source": "BA451263",
+   "category": "landscape",
+   "pinned": false,
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "src": "img/me/880e70ea.jpg",
+   "caption": "I-70 toward the mountains",
+   "source": "880E70EA",
+   "category": "landscape",
+   "pinned": false,
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "src": "img/me/a28a135c.jpg",
+   "caption": "Winter Park",
+   "source": "A28A135C",
+   "category": "landscape",
+   "pinned": false,
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "src": "img/me/18cab8bc.jpg",
+   "caption": "On the mountain at Winter Park",
+   "source": "18CAB8BC",
+   "category": "landscape",
+   "pinned": false,
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "src": "img/me/650a6dff.jpg",
+   "caption": "Summer near Vail",
+   "source": "650A6DFF",
+   "category": "landscape",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/a8d24d4b.jpg",
+   "caption": "City Park at sunset",
+   "source": "A8D24D4B",
+   "category": "neighborhood",
+   "pinned": false,
+   "w": 1024,
+   "h": 768
+  },
+  {
+   "src": "img/me/e47316b3.jpg",
+   "caption": "Dinner in LoDo",
+   "source": "E47316B3",
+   "category": "food",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/f57dee96.jpg",
+   "caption": "South Pearl Street",
+   "source": "F57DEE96",
+   "category": "food",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
+  },
+  {
+   "src": "img/me/b98ef053.jpg",
+   "caption": "Cocktails in LoDo",
+   "source": "B98EF053",
+   "category": "food",
+   "pinned": false,
+   "w": 768,
+   "h": 1024
   }
- ]
+ ],
+ "folder": "Nick Curates Photos App"
 }
