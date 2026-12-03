@@ -172,7 +172,7 @@ function paywall(what){
   const nat=native();
   return `<div class="paywall"><h3>Unlock the full guide</h3>
   <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} One time, ${PRICE()}.</p>
-  <ul><li>All 50 neighborhoods, Front Range towns and mountain towns</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
+  <ul><li>All 50 neighborhoods, Front Range towns and mountain towns</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Active Life: pickleball, golf, running clubs, cycling and skiing, with Nick’s picks</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
   <div class="btns">${nat?`<button class="btn" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<a class="btn" href="#get-app">Get the app</a>`}</div>
   <div class="gift"><strong>Working with Nick?</strong> Your full guide is on me. Reach out and I’ll send you a free code.<div class="btns" style="margin-top:10px"><a class="btn ghost sm" href="#contact">Get my free code</a></div></div></div>`;
 }
@@ -440,7 +440,7 @@ function route(){
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h||(h.startsWith('p-')&&a.getAttribute('href')==='#'+P(h.slice(2))?.section)));
   if(h.startsWith('p-')){app.innerHTML=profile(h.slice(2));advPanel(h.slice(2))}
   else if(SEC[h]){app.innerHTML=section(h);renderList(h);$('#q').oninput=()=>renderList(h);$('#sorts')?.addEventListener('click',e=>{const b=e.target.closest('[data-sort]');if(!b)return;$('#sorts .on').classList.remove('on');b.classList.add('on');renderList(h)})}
-  else if(h==='living'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Living in Colorado</h1><p class="lede">Climate, schools, food, music, shopping and the year’s events for Denver and Boulder.</p>${paywall('Living in Colorado')}</div></section>`}
+  else if(h==='living'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Living in Colorado</h1><p class="lede">Pickleball, golf, running clubs and ski days, plus climate, schools, food, music, shopping and the year’s events for Denver and Boulder.</p>${paywall('Living in Colorado')}</div></section>`}
   else if(h==='living'){app.innerHTML=living();renderLiving();
     $('#city').onclick=e=>{const b=e.target.closest('[data-city]');if(!b)return;$('#city .on').classList.remove('on');b.classList.add('on');renderLiving()};
     $('#ltabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;$('#ltabs .on').classList.remove('on');b.classList.add('on');renderLiving()}}
