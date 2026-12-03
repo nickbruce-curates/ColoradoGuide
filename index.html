@@ -294,7 +294,7 @@ function living(){
   <div class="crumb"><a href="#home">Guide</a> / Living in Colorado</div>
   <h1>Living in Colorado</h1><p class="muted" style="margin:10px 0 22px">A relocation guide to Denver and Boulder, the two places most people start.</p>
   <div class="chips" id="city"><button class="chip on" data-city="denver">Denver</button><button class="chip" data-city="boulder">Boulder</button></div>
-  <div class="tabs" id="ltabs">${['Overview','Economy','Getting around','Schools','Food','Music','Things to do','Shopping','Events','Fun facts'].map((t,i)=>`<button class="${i?'':'on'}" data-tab="${i}">${t}</button>`).join('')}</div>
+  <div class="tabs" id="ltabs">${['Overview','Economy','Getting around','Schools','Food','Music','Things to do','Active life','Shopping','Events','Fun facts'].map((t,i)=>`<button class="${i?'':'on'}" data-tab="${i}">${t}</button>`).join('')}</div>
   <div id="lbody"></div></div></section>`;
 }
 function renderLiving(){
@@ -314,6 +314,8 @@ function renderLiving(){
    ()=>L(C.food),
    ()=>`<p>${esc(C.music.text)}</p>${L({'Popular venues':C.music.venues})}`,
    ()=>L(C.attractions),
+   ()=>{const A=C.active;const ig=R.instagram;return `<div class="panel" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px;border-color:var(--coral)"><div><strong>Nick’s picks on Instagram</strong><br><span class="muted small">Courts, courses and runs I love, in real life.</span></div>${ig&&ig.startsWith('https://')?`<a class="btn sm" href="${esc(ig)}">Follow @nick_curates</a>`:''}</div>
+     <p>${esc(A.intro)}</p><div class="grid" style="margin-top:18px">${A.categories.map(c=>`<div class="panel"><h4 style="color:var(--coral)">${esc(c.name)}</h4>${c.items.map(i=>`<p style="margin:0 0 12px"><strong>${i[2]&&i[2].startsWith('https://')?`<a href="${esc(i[2])}">${esc(i[0])}</a>`:esc(i[0])}</strong><br><span class="small muted">${esc(i[1])}</span>${i[3]&&i[3].startsWith('https://')?` <a class="small" href="${esc(i[3])}">See it on @nick_curates</a>`:''}</p>`).join('')}</div>`).join('')}</div>`},
    ()=>`<div class="grid">${C.shopping.map(s=>`<div class="panel"><h3 style="margin-bottom:8px">${esc(s[0])}</h3><p style="margin:0">${esc(s[1])}</p></div>`).join('')}</div>`,
    ()=>`${C.eventsNote?`<p><strong>${esc(C.eventsNote)}</strong></p>`:''}${L(C.events)}`,
    ()=>`<div class="grid">${C.funFacts.filter(f=>!f[2]).map(f=>`<div class="panel"><h4>${esc(f[0])}</h4><p style="margin:0">${esc(f[1])}</p></div>`).join('')}</div>`
