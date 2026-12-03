@@ -163,7 +163,7 @@ let G=null,R=null,M=null,edits={},notes={},isOwner=false,db=null;
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 let saved=store.get('ng-saved',[]);
 const FREE=['cherry-creek','washington-park','highland-lohi','boulder','golden','vail'];
-const PRICE=()=>window.GUIDE_PRICE||'$1.99';
+const PRICE=()=>window.GUIDE_PRICE||'$4.99';
 let unlocked=store.get('ng-unlocked',false);
 const native=()=>!!window.Capacitor?.isNativePlatform?.();
 const isOpen=id=>unlocked||FREE.includes(id);
