@@ -43,7 +43,7 @@ button{cursor:pointer}
 header{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:16px;max-width:1360px;margin:0 auto;padding:10px max(4vw,20px);padding-left:max(4vw,20px,env(safe-area-inset-left))}
 .brand{font-family:"Instrument Serif",serif;font-size:24px;text-decoration:none;color:var(--ink);white-space:nowrap}
-.brand span{font-family:"Inter Tight";font-size:13px;color:var(--soft);margin-left:8px}
+.brand span{font-family:"Inter Tight",system-ui,sans-serif;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-left:10px;padding-left:10px;border-left:1px solid var(--line);vertical-align:4px}
 nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center}
 nav a:hover,nav a.on{color:var(--ink);background:var(--blue2)}
@@ -176,7 +176,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 </head>
 <body>
 <header><div class="bar">
-<a class="brand" href="#home">Nick Bruce<span>Colorado Neighborhood Guide</span></a>
+<a class="brand" href="#home">Nick Bruce<span>Colorado Guide</span></a>
 <nav id="nav">
 <a href="#home">Guide</a><a href="#quiz">Find my match</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">Shortlist</a><a href="#contact">Contact</a>
 </nav></div></header>
