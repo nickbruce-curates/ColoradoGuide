@@ -160,17 +160,29 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .lb{position:fixed;inset:0;background:rgba(10,14,20,.92);display:flex;flex-direction:column;align-items:center;justify-content:center;z-index:99;padding:20px;gap:12px;cursor:zoom-out}
 .lb img{max-width:100%;max-height:82vh;border-radius:10px}
 .lb p{color:#fff;margin:0;font-size:15px}
+.qprog{height:6px;background:var(--line);border-radius:99px;overflow:hidden;margin-top:6px}.qprog span{display:block;height:100%;background:var(--coral);transition:width .3s}
+.qopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:24px}
+.qopt{text-align:left;padding:18px 20px;border:1.5px solid var(--line);border-radius:14px;background:var(--panel);font:inherit;font-size:17px;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.qopt:hover{border-color:var(--ink)}.qopt.on{border-color:var(--coral);background:color-mix(in srgb,var(--coral) 9%,var(--panel))}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.quizband{display:flex;gap:28px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,36px)}
+.lmodal{position:fixed;inset:0;background:rgba(10,14,20,.55);display:flex;align-items:center;justify-content:center;z-index:100;padding:16px}
+.lbox{background:var(--bg,#fff);color:var(--ink);border-radius:18px;max-width:460px;width:100%;max-height:92vh;overflow:auto;padding:24px;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.lbox label{display:block;font-weight:600;font-size:14px;margin-top:12px}
+.lbox input,.lbox select,.lbox textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid var(--line);border-radius:10px;font:inherit;font-weight:400;background:var(--panel);color:var(--ink);box-sizing:border-box}
+.lx{position:absolute;top:10px;right:12px;border:0;background:none;font-size:28px;line-height:1;color:var(--soft);cursor:pointer;width:44px;height:44px}
+.lerr{color:#b42318;min-height:1em;margin:8px 0 0}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="#home">Nick Bruce<span>Colorado Neighborhood Guide</span></a>
 <nav id="nav">
-<a href="#home">Guide</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">My shortlist</a><a href="#contact">Contact</a>
+<a href="#home">Guide</a><a href="#quiz">Find my match</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">Shortlist</a><a href="#contact">Contact</a>
 </nav></div></header>
 <main id="app"><div class="loading">Loading your Colorado guide…</div></main>
 <footer class="band"><div class="wrap">
-<div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a></div>
+<div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a> · <a href="n/">All 50 neighborhood pages</a> · <a href="privacy.html">Privacy</a></div>
 <div id="stamp"></div>
 <div style="flex-basis:100%">Nick Bruce is a real estate salesperson affiliated with Compass. Compass Colorado, LLC d/b/a Compass is a licensed real estate broker and abides by equal housing opportunity laws. All material presented herein is intended for informational purposes only and is compiled from sources deemed reliable but is subject to errors, omissions and changes without notice. Census figures are estimates. No financial or legal advice provided.</div>
 </div></footer>
@@ -192,10 +204,10 @@ const lockIcon='<svg width="11" height="11" viewBox="0 0 24 24" fill="currentCol
 function paywall(what){
   const nat=native();
   return `<div class="paywall"><h3>Unlock the full guide</h3>
-  <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} One time, ${PRICE()}.</p>
+  <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} ${nat?'One time, '+PRICE()+'.':'Free on the web with your email, or '+PRICE()+' in the app.'}</p>
   <ul><li>All 50 neighborhoods, Front Range towns and mountain towns</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Active Life: pickleball, golf, running clubs, cycling and skiing, with Nick’s picks</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
-  <div class="btns">${nat?`<button class="btn" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<a class="btn" href="#get-app">Get the app</a>`}</div>
-  <div class="gift"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-door-sq.jpg" alt="Nick Bruce" loading="lazy" style="width:56px;height:56px"><div><strong>Working with Nick?</strong> Your full guide is on me. Reach out and I’ll send you a free code.<div class="btns" style="margin-top:10px"><a class="btn ghost sm" href="#contact">Get my free code</a></div></div></div></div></div>`;
+  <div class="btns">${nat?`<button class="btn" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<button class="btn" data-lead="unlock">Unlock free with your email</button><a class="btn ghost sm" href="#get-app">Get the app</a>`}</div>
+  <div class="gift"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-door-sq.jpg" alt="Nick Bruce" loading="lazy" style="width:56px;height:56px"><div><strong>Working with Nick?</strong> Your full guide is on me. Reach out and I’ll send you a free code.<div class="btns" style="margin-top:10px"><button class="btn ghost sm" data-lead="code">Get my free code</button></div></div></div></div></div>`;
 }
 const SEC={denver:['Denver Neighborhoods','Thirty profiles inside the city, from historic blocks to downtown condos.'],metro:['Denver Metro & Front Range','Ten surrounding communities, with downtown and the airport as reference points.'],mountains:['Colorado Mountain Towns','Ten destinations for ski weekends, summer visits and second home searches.']};
 const heartSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
@@ -257,12 +269,13 @@ function home(){
   <h1>Welcome to my Colorado</h1>
   <p style="max-width:52ch">${esc(G.welcome||G.note[0])}</p>
   <p class="sig">Nick Bruce</p>
-  <div class="btns"><a class="btn" href="#denver">Explore Denver</a><a class="btn ghost" href="#saved">Build your shortlist</a></div>
+  <div class="btns"><a class="btn" href="#denver">Explore Denver</a><a class="btn ghost" href="#quiz">Find my neighborhood match</a></div>
   </div>${scene(S)}</section>
   <section class="band"><div class="wrap">
   <div class="sec-head"><div><h2>The market right now</h2><p class="muted" style="margin:8px 0 0">${esc(ms.label)}, ${esc(ms.period)}. ${esc(ms.takeaway)}</p></div><a class="btn ghost sm" href="#market">Full market update</a></div>
   <div class="stats">${ms.stats.slice(0,4).map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
   </div></section>
+  <section class="band" style="padding-top:0"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to start?</h2><p class="muted" style="margin:0">Answer five quick questions and I’ll match you with the three Colorado neighborhoods I’d show you first. It takes about a minute.</p></div><a class="btn" href="#quiz">Find my match</a></div></div></section>
   <section class="band" style="padding-top:0"><div class="wrap">
   <h2 style="margin-bottom:20px">Explore the guide</h2>
   <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
@@ -411,7 +424,7 @@ function savedView(){
   ${ps.length?`<div class="grid">${ps.map(card).join('')}</div>`:'<div class="empty">Nothing saved yet. Start with <a href="#denver">Denver neighborhoods</a>.</div>'}
   <h2 style="margin:44px 0 6px">Notes for your visits</h2><p class="muted">Capture what you noticed and what you want to see next.</p>
   <div class="three">${[['revisit','Places to revisit','Which blocks, parks or commercial streets would you visit again?'],['questions','Questions to bring','What would you like to know about access, parking or a specific home?'],['homes','Homes to compare','Which details mattered most once you saw the homes in person?']].map(f=>`<label><strong>${f[1]}</strong><br><span class="small muted">${f[2]}</span><textarea data-visit="${f[0]}">${esc(v[f[0]]||'')}</textarea></label>`).join('')}</div>
-  <div class="btns" style="margin-top:16px"><button class="btn sm" id="copyList">Copy my shortlist and notes for Nick</button></div>
+  <div class="btns" style="margin-top:16px"><button class="btn sm" data-lead="shortlist"${ps.length?'':' disabled'}>Send my shortlist to Nick</button><button class="btn ghost sm" data-share>Share my shortlist</button><button class="btn ghost sm" id="copyList">Copy shortlist and notes</button></div>
   </div></section>`;
 }
 
@@ -421,7 +434,7 @@ function contact(){
   <h1>Let’s find your part of Colorado</h1><p class="muted" style="margin:10px 0 0">Clients get the full guide free. Ask me for your code.</p><p class="lede">Tell me how you want to live in Colorado. I’ll help you narrow down where to look.</p>
   <div class="panel"><h3>${esc(c.name)}</h3><p class="muted">${esc(c.title)}</p>
   <p style="font-size:20px;margin:0">${esc(c.phone)}<br>${esc(c.email)}</p>
-  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div></div>
+  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div><div class="btns" style="margin-top:10px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#quiz">Find my neighborhood match</a></div></div>
   </div><div><img class="headshot" src="img/nick.jpg" alt="Nick Bruce" loading="lazy"><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div>${GAL.photos.length?`<h3 style="margin-top:28px">Out and about with Nick</h3><div class="gal">${GAL.photos.map((x,i)=>`<button data-gal="${i}" aria-label="${esc(x.caption||'Photo of Nick')}"><img src="${esc(galSrc(x))}" alt="${esc(x.caption||'Nick Bruce')}" loading="lazy" data-local="${esc(x.src)}" onerror="galFallback(this)"></button>`).join('')}</div>`:''}</div></div></section>`;
 }
 
@@ -477,7 +490,115 @@ async function alerts(){
 }
 function nice(d){if(!d)return '';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
 
+/* ===== Quiz, lead form, sharing, analytics ===== */
+let QZ={places:{}},CFG={};
+const QS=[
+ {k:'move',t:'What brings you to Colorado?',o:[['relocate','I’m moving here from out of state'],['local','I live here and want a new neighborhood'],['second','A second home or ski place'],['explore','Just exploring for now']]},
+ {k:'budget',t:'What price range feels right?',o:[['1','Under $600K'],['2','$600K to $1M'],['3','$1M to $2M'],['4','$2M and up']]},
+ {k:'home',t:'What kind of home are you picturing?',o:[['condo','A condo or loft'],['town','A townhome'],['sfh','A house with a yard'],['mtn','A mountain place']]},
+ {k:'life',t:'What matters most day to day?',sub:'Pick up to three.',multi:3,o:[['walk','Walking to restaurants and bars'],['parks','Parks and trails out the door'],['quiet','Quiet, established streets'],['new','Newer construction'],['downtown','A quick trip downtown'],['ski','Ski and mountain access'],['golf','Golf nearby'],['arts','Arts, music and nightlife'],['space','More space for the money']]},
+ {k:'when',t:'When are you hoping to move?',o:[['0-3','In the next 3 months'],['3-6','3 to 6 months'],['6-12','6 to 12 months'],['research','Just researching']]}
+];
+const QLAB=Object.fromEntries(QS.flatMap(q=>q.o.map(o=>[q.k+':'+o[0],o[1]])));
+const TAGTXT={walk:'Walkable dining',parks:'Parks and trails',quiet:'Quiet streets',new:'Newer homes',downtown:'Close to downtown',ski:'Ski access',golf:'Golf nearby',arts:'Arts and nightlife',space:'More space',condo:'Condos and lofts',town:'Townhomes',sfh:'Houses with yards',mtn:'Mountain living'};
+let quiz=store.get('ng-quiz',{step:0,a:{}});
+const track=(path,ev)=>{try{if(window.goatcounter?.count)window.goatcounter.count({path:path,title:path,event:!!ev})}catch(e){}};
+function scorePlaces(a){
+  const b=+a.budget||0,life=a.life||[];
+  return G.profiles.map(p=>{
+    const z=QZ.places[p.id];if(!z)return null;let s=0;const why=[];
+    if(b){const [lo,hi]=z.price;if(b>=lo&&b<=hi){s+=3;why.push('Fits your price range')}else if(b===lo-1||b===hi+1)s+=1;else s-=3}
+    if(a.home==='mtn'){s+=p.section==='mountains'?5:-4}
+    else if(a.home&&z.tags.includes(a.home)){s+=2;why.push(TAGTXT[a.home])}
+    if(a.home&&a.home!=='mtn'&&p.section==='mountains')s-=2;
+    if(a.move==='second'){s+=p.section==='mountains'?3:-1}
+    life.forEach(t=>{if(z.tags.includes(t)){s+=2;why.push(TAGTXT[t])}});
+    return {p,s,why:[...new Set(why)].slice(0,3)};
+  }).filter(Boolean).sort((x,y)=>y.s-x.s||x.p.name.localeCompare(y.p.name));
+}
+function quizView(){
+  if(quiz.step>=QS.length)return quizResults();
+  const q=QS[quiz.step],cur=quiz.a[q.k],sel=q.multi?(cur||[]):[cur];
+  return `<section class="band"><div class="wrap" style="max-width:760px">
+  <div class="crumb"><a href="#home">Guide</a> / Find my match</div>
+  <div class="qprog" aria-hidden="true"><span style="width:${Math.round(quiz.step/QS.length*100)}%"></span></div>
+  <p class="small muted" style="margin:14px 0 4px">Question ${quiz.step+1} of ${QS.length}</p>
+  <h1 style="font-size:clamp(32px,5vw,48px)">${esc(q.t)}</h1>${q.sub?`<p class="muted" style="margin:8px 0 0">${esc(q.sub)}</p>`:''}
+  <div class="qopts" role="group" aria-label="${esc(q.t)}">${q.o.map(o=>`<button class="qopt${sel.includes(o[0])?' on':''}" data-qopt="${o[0]}" aria-pressed="${sel.includes(o[0])}">${esc(o[1])}</button>`).join('')}</div>
+  <div class="btns" style="margin-top:22px">${quiz.step?'<button class="btn ghost sm" data-qback>Back</button>':''}${q.multi?`<button class="btn sm" data-qnext${(cur||[]).length?'':' disabled'}>${quiz.step===QS.length-1?'See my matches':'Next'}</button>`:''}</div>
+  </div></section>`;
+}
+function quizResults(){
+  const top=scorePlaces(quiz.a).slice(0,3);
+  const ans=QS.map(q=>q.multi?(quiz.a.life||[]).map(v=>QLAB['life:'+v]).join(', '):QLAB[q.k+':'+quiz.a[q.k]]).filter(Boolean);
+  return `<section class="band"><div class="wrap">
+  <div class="crumb"><a href="#home">Guide</a> / Find my match</div>
+  <h1>Your top Colorado matches</h1><p class="lede">Based on what you told me, these are the three places I’d show you first.</p>
+  <div class="grid">${top.map((r,i)=>`<a class="card" href="#p-${r.p.id}"><div class="ph"><img src="img/n/${r.p.id}-s.jpg" alt="" loading="lazy"></div><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.p.name)}</h3><p class="muted" style="font-size:15px">${esc(intro(r.p))}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div></a>`).join('')}</div>
+  <div class="panel" style="margin-top:28px;border-color:var(--coral)"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><h3 style="margin:0 0 6px">Want me to take it from here?</h3><p style="margin:0">Send me your matches and I’ll reply with homes in these areas, today’s prices and the blocks I’d walk first.</p>
+  <div class="btns" style="margin-top:14px"><button class="btn sm" data-lead="quiz">Send my matches to Nick</button><button class="btn ghost sm" data-qsave>Save all three to my shortlist</button><button class="btn ghost sm" data-qagain>Start over</button></div></div></div></div>
+  <p class="small muted" style="margin-top:18px">Your answers: ${ans.map(esc).join(' · ')}. ${esc(QZ.note||'')}</p>
+  </div></section>`;
+}
+function leadModal(source){
+  const ctx={quiz:['Send my matches to Nick','I’ll reply with homes in your top areas and today’s prices.'],shortlist:['Send my shortlist to Nick','I’ll reply with homes in these places and what to see first.'],code:['Get your free code','Working with me? I’ll send your free code for the full guide.'],unlock:['Unlock the full guide free','Enter your name and email and the full guide opens right away. I’ll send a short welcome note, never spam.'],contact:['Send Nick a note','Tell me what you’re looking for and I’ll get back to you personally.']}[source]||['Send Nick a note',''];
+  const me=store.get('ng-me',{});
+  const o=document.createElement('div');o.className='lmodal';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',ctx[0]);
+  o.innerHTML=`<form class="lbox" novalidate><button type="button" class="lx" aria-label="Close">×</button>
+  <div class="byline"><img class="av" src="img/nick-sq.jpg" alt="" style="width:52px;height:52px"><h3 style="margin:0">${esc(ctx[0])}</h3></div>
+  <p class="muted" style="margin:10px 0 16px">${esc(ctx[1])}</p>
+  <label>Name<input name="name" autocomplete="name" required value="${esc(me.name||'')}"></label>
+  <label>Email<input name="email" type="email" autocomplete="email" required value="${esc(me.email||'')}"></label>
+  ${source==='unlock'?'':`<label>Phone <span class="small muted">optional</span><input name="phone" type="tel" autocomplete="tel" value="${esc(me.phone||'')}"></label>
+  <label>When are you hoping to move?<select name="when">${[['','Choose one'],...QS[4].o].map(x=>`<option value="${x[0]}"${(me.when||quiz.a.when)===x[0]?' selected':''}>${esc(x[1])}</option>`).join('')}</select></label>
+  <label>Anything I should know? <span class="small muted">optional</span><textarea name="msg" rows="3"></textarea></label>`}
+  <p class="small muted" style="margin:10px 0 0">By sending, you agree Nick Bruce may contact you by email${source==='unlock'?'':', phone or text'} about Colorado real estate. Unsubscribe anytime. <a href="privacy.html" target="_blank" rel="noopener">Privacy</a></p>
+  <p class="lerr small" role="alert"></p>
+  <button class="btn" type="submit" style="width:100%;margin-top:6px">${source==='unlock'?'Unlock the full guide':'Send to Nick'}</button></form>`;
+  const close=()=>{o.remove();document.removeEventListener('keydown',k)};const k=e=>{if(e.key==='Escape')close()};
+  document.addEventListener('keydown',k);o.addEventListener('click',e=>{if(e.target===o||e.target.closest('.lx'))close()});
+  o.querySelector('form').onsubmit=async e=>{
+    e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));const err=o.querySelector('.lerr');
+    if(!d.name?.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email||'')){err.textContent='Please add your name and a valid email.';return}
+    const btn=f.querySelector('[type=submit]');btn.disabled=true;btn.textContent='Sending…';
+    store.set('ng-me',{name:d.name,email:d.email,phone:d.phone||me.phone||'',when:d.when||me.when||''});
+    const ok=await sendLead(source,d);
+    if(source==='unlock'){unlocked=true;store.set('ng-unlocked',true);track('lead-unlock',1);close();toast('Full guide unlocked. Enjoy!');route();return}
+    if(ok){track('lead-'+source,1);o.querySelector('form').innerHTML=`<div style="text-align:center;padding:18px 6px"><img class="av" src="img/nick-sq.jpg" alt="" style="width:72px;height:72px"><h3 style="margin:14px 0 6px">Got it, thank you!</h3><p class="muted" style="margin:0 0 18px">I’ll be in touch soon, usually the same day. Talk soon!</p><p class="sig" style="margin:0 0 16px">Nick Bruce</p><button type="button" class="btn sm lx2">Back to the guide</button></div>`;o.querySelector('.lx2').onclick=close}
+    else{btn.disabled=false;btn.textContent='Send to Nick';err.textContent='That didn’t go through. Check your connection and try again, or call 720.829.8938.'}
+  };
+  document.body.appendChild(o);setTimeout(()=>o.querySelector('input')?.focus(),50);
+}
+async function sendLead(source,d){
+  const list=saved.map(i=>P(i)?.name).filter(Boolean);
+  const matches=quiz.step>=QS.length?scorePlaces(quiz.a).slice(0,3).map(r=>r.p.name):[];
+  const ans=Object.entries(quiz.a).map(([k,v])=>Array.isArray(v)?v.map(x=>QLAB[k+':'+x]).join(', '):QLAB[k+':'+v]).join(' | ');
+  const label={quiz:'Quiz matches',shortlist:'Shortlist',code:'Free code request',unlock:'Website guide unlock',contact:'Note'}[source]||source;
+  const body={subject:`New guide lead: ${d.name} (${label})`,from_name:'Nick Curates Colorado Guide',name:d.name,email:d.email,phone:d.phone||'',move_timeline:QLAB['when:'+(d.when||'')]||'',message:d.msg||'',source:label,device:native()?'iPhone/iPad app':'Website',top_matches:matches.join(', '),shortlist:list.join(', '),quiz_answers:ans,botcheck:''};
+  if(CFG.leadEndpoint&&CFG.leadKey){
+    try{const r=await fetch(CFG.leadEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CFG.leadKey,...body})});const j=await r.json().catch(()=>({}));if(r.ok&&j.success!==false)return true}catch(e){}
+    return false;
+  }
+  const txt=Object.entries(body).filter(([k,v])=>v&&!['subject','from_name','botcheck'].includes(k)).map(([k,v])=>`${k.replace(/_/g,' ')}: ${v}`).join('\n');
+  location.href=`mailto:${encodeURIComponent(CFG.leadEmail||G.contact.email)}?subject=${encodeURIComponent(body.subject)}&body=${encodeURIComponent(txt)}`;
+  return true;
+}
+async function shareList(){
+  const v=store.get('ng-visit',{});const names=saved.map(i=>P(i)?.name).filter(Boolean);
+  const text=`My Colorado shortlist from Nick Bruce’s guide:\n${names.map(n=>'• '+n).join('\n')||'(none yet)'}${v.revisit?`\n\nPlaces to revisit: ${v.revisit}`:''}${v.questions?`\nQuestions: ${v.questions}`:''}`;
+  const url='https://guide.nicksellsdenver.com/';
+  try{if(navigator.share){await navigator.share({title:'My Colorado shortlist',text,url});track('share-shortlist',1);return}}catch(e){if(e?.name==='AbortError')return}
+  try{await navigator.clipboard.writeText(text+'\n'+url);toast('Copied. Paste it anywhere to share.')}catch(e){toast('Sharing isn’t available here.')}
+}
+function loadAnalytics(){
+  if(!CFG.goatcounter||window.goatcounter||document.getElementById('gcjs'))return;
+  window.goatcounter={no_onload:true,allow_local:true};
+  const s=document.createElement('script');s.id='gcjs';s.async=true;s.src='https://gc.zgo.at/count.js';s.dataset.goatcounter=`https://${CFG.goatcounter}.goatcounter.com/count`;
+  s.onload=()=>track('/'+((location.hash||'#home').slice(1)));document.head.appendChild(s);
+}
+
 function route(){
+  document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
   document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h||(h.startsWith('p-')&&a.getAttribute('href')==='#'+P(h.slice(2))?.section)));
   if(h.startsWith('p-')){app.innerHTML=profile(h.slice(2));advPanel(h.slice(2))}
@@ -494,14 +615,25 @@ function route(){
     $('#copyList').onclick=async()=>{const v=store.get('ng-visit',{});const txt=`My Colorado shortlist\n${saved.map(i=>'• '+P(i).name).join('\n')||'(none yet)'}\n\nPlaces to revisit: ${v.revisit||''}\nQuestions to bring: ${v.questions||''}\nHomes to compare: ${v.homes||''}`;
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email to Nick.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
   else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Colorado Neighborhood Guide app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
+  else if(h==='quiz'){app.innerHTML=quizView()}
   else if(h==='contact')app.innerHTML=contact();
   else if(h==='sources')app.innerHTML=sources();
   else if(h==='advisor')app.innerHTML=advisor();
   else app.innerHTML=home();
   if(!h.startsWith('p-')||!window._keepScroll)window.scrollTo(0,0);
+  track('/'+h);
 }
 
 document.addEventListener('click',async e=>{
+  const qo=e.target.closest('[data-qopt]');if(qo){const q=QS[quiz.step],v=qo.dataset.qopt;
+    if(q.multi){let a=quiz.a[q.k]||[];a=a.includes(v)?a.filter(x=>x!==v):(a.length<q.multi?[...a,v]:a);quiz.a[q.k]=a;store.set('ng-quiz',quiz);app.innerHTML=quizView();return}
+    quiz.a[q.k]=v;quiz.step++;if(quiz.step===1)track('quiz-start',1);if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-qnext]')){quiz.step++;if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-qback]')){quiz.step=Math.max(0,quiz.step-1);store.set('ng-quiz',quiz);app.innerHTML=quizView();return}
+  if(e.target.closest('[data-qagain]')){quiz={step:0,a:{}};store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-qsave]')){scorePlaces(quiz.a).slice(0,3).forEach(r=>{if(!saved.includes(r.p.id))saved.push(r.p.id)});store.set('ng-saved',saved);toast('Saved to your shortlist');return}
+  const ld=e.target.closest('[data-lead]');if(ld){e.preventDefault();leadModal(ld.dataset.lead);return}
+  if(e.target.closest('[data-share]')){e.preventDefault();shareList();return}
   const pb=e.target.closest('[data-buy],[data-restore],[data-redeem]');
   if(pb){e.preventDefault();const S=window.GuideStore;if(!S){toast('Purchases open in the app');return}
     try{let ok=false;
@@ -532,6 +664,9 @@ async function boot(){
     G=g;R=r;M=m;
     if(native)IMGBASE=LIVE;
     try{GAL=await get('data/gallery.json')}catch(e){}
+    try{QZ=await get('data/quiz.json')}catch(e){}
+    try{CFG=await get('data/settings.json')}catch(e){}
+    loadAnalytics();
   }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}
   $('#stamp').textContent='Market data updated '+nice(M.updated);
   try{if(window.GuideStore&&!unlocked){const own=await window.GuideStore.owned();if(own){unlocked=true;store.set('ng-unlocked',true)}}}catch(e){}
