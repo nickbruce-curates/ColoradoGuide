@@ -38,10 +38,10 @@ p{margin:0 0 12px;max-width:68ch}a{color:var(--blue)}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:2px solid var(--coral);outline-offset:2px}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(28px,4vw,64px) max(4vw,20px)}.wrap{max-width:1360px;margin:0 auto}
 .muted{color:var(--soft)}.small{font-size:13px}
 header{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:16px;max-width:1240px;margin:0 auto;padding:10px max(5vw,16px)}
+.bar{display:flex;align-items:center;gap:16px;max-width:1360px;margin:0 auto;padding:10px max(4vw,20px);padding-left:max(4vw,20px,env(safe-area-inset-left))}
 .brand{font-family:"Instrument Serif",serif;font-size:24px;text-decoration:none;color:var(--ink);white-space:nowrap}
 .brand span{font-family:"Inter Tight";font-size:13px;color:var(--soft);margin-left:8px}
 nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
@@ -49,8 +49,14 @@ nav a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-
 nav a:hover,nav a.on{color:var(--ink);background:var(--blue2)}
 nav a.adv{color:var(--coral)}
 .hero{position:relative;background:linear-gradient(180deg,light-dark(#dfe8f1,#0f1824) 0%,light-dark(#f6ddd2,#2b2230) 100%);overflow:hidden}
-.hero .wrap{position:relative;z-index:1;display:grid;gap:20px;padding:clamp(40px,7vw,96px) max(5vw,16px) clamp(150px,22vw,260px)}
-.hero p{font-size:18px;color:light-dark(#2b3138,#d6dbe1)}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:20px;padding:clamp(40px,7vw,96px) max(4vw,20px) clamp(150px,22vw,260px)}
+.hero p{font-size:18px}
+.hero h1{color:#16181b}.hero p{color:#2b3138}
+.hero .btn{background:#16181b;color:#fff;border-color:#16181b}.hero .btn.ghost{background:transparent;color:#16181b}
+.hero.night h1{color:#f3f5f8}.hero.night p{color:#d9dee6}
+.hero.night .btn{background:#f3f5f8;color:#16181b;border-color:#f3f5f8}.hero.night .btn.ghost{background:transparent;color:#f3f5f8}
+.hero{transition:background .6s ease}
+
 .hero svg{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(170px,26vw,320px)}
 .btns{display:flex;flex-wrap:wrap;gap:10px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}
@@ -184,20 +190,36 @@ const intro=p=>edits[p.id]?.intro||p.intro;
 const money=s=>s||'—';
 const fmt=n=>n==null?'—':Number(n).toLocaleString('en-US');
 
-const scene=`<svg viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="m1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="light-dark(#9fb3c9,#3a4b63)"/><stop offset="1" stop-color="light-dark(#b9c7d6,#2a3747)"/></linearGradient>
-<linearGradient id="m2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="light-dark(#5f7a99,#26364b)"/><stop offset="1" stop-color="light-dark(#4a6585,#1d2a3a)"/></linearGradient>
-<linearGradient id="m3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="light-dark(#2d4a6b,#17222f)"/><stop offset="1" stop-color="light-dark(#233c58,#121a24)"/></linearGradient></defs>
-<path fill="url(#m1)" d="M0 170 L90 130 L170 150 L260 88 L330 120 L410 70 L470 104 L560 60 L640 112 L720 84 L800 126 L900 72 L980 110 L1060 66 L1150 118 L1230 92 L1320 130 L1440 100 L1440 320 L0 320Z"/>
-<path fill="#fff" opacity=".75" d="M410 70 L432 82 L422 84 L440 94 L470 104 L452 92 L460 92 Z M560 60 L584 74 L572 76 L598 88 L612 92 L590 76 Z M1060 66 L1082 78 L1072 80 L1094 92 L1110 96 L1090 80Z"/>
-<path fill="url(#m2)" d="M0 214 L120 168 L200 190 L300 140 L380 178 L470 136 L560 182 L660 150 L760 196 L860 146 L960 186 L1070 150 L1170 194 L1280 160 L1440 190 L1440 320 L0 320Z"/>
-<path fill="url(#m3)" d="M0 262 L180 228 L340 248 L520 220 L700 250 L860 226 L1040 252 L1220 228 L1440 250 L1440 320 L0 320Z"/>
-<g fill="light-dark(#162536,#0b1118)">
-<rect x="930" y="214" width="22" height="70"/><rect x="956" y="190" width="18" height="94"/><rect x="978" y="166" width="26" height="118"/><rect x="1008" y="200" width="16" height="84"/><rect x="1028" y="150" width="24" height="134"/><path d="M1028 150 L1040 132 L1052 150Z"/><rect x="1056" y="182" width="20" height="102"/><rect x="1080" y="206" width="26" height="78"/><rect x="1110" y="226" width="18" height="58"/>
-<rect x="0" y="282" width="1440" height="40"/></g>
-<g fill="light-dark(#f6c27a,#f0b35a)" opacity=".9"><rect x="984" y="180" width="3" height="3"/><rect x="992" y="196" width="3" height="3"/><rect x="1034" y="168" width="3" height="3"/><rect x="1042" y="190" width="3" height="3"/><rect x="1062" y="200" width="3" height="3"/><rect x="962" y="210" width="3" height="3"/></g>
-<circle cx="1250" cy="78" r="26" fill="light-dark(#f2a185,#f08463)" opacity=".55"/>
-</svg>`;
+const sky=()=>{
+  const now=new Date();let P={};
+  try{for(const x of new Intl.DateTimeFormat('en-US',{timeZone:'America/Denver',hour:'numeric',minute:'numeric',hourCycle:'h23',month:'numeric',day:'numeric',timeZoneName:'short'}).formatToParts(now))P[x.type]=x.value}catch(e){P={hour:String(now.getHours()),minute:String(now.getMinutes()),month:String(now.getMonth()+1),day:String(now.getDate()),timeZoneName:'MST'}}
+  const t=Number(P.hour)+Number(P.minute)/60,mo=Number(P.month),dd=Number(P.day);
+  const doy=Math.round((mo-1)*30.44+dd),dec=23.44*Math.sin(2*Math.PI*(284+doy)/365)*Math.PI/180,lat=39.74*Math.PI/180;
+  const half=Math.acos(Math.max(-1,Math.min(1,-Math.tan(lat)*Math.tan(dec))))*180/Math.PI/15;
+  const noon=12+(/DT/.test(P.timeZoneName||'')?1:0),rise=noon-half,set=noon+half;
+  let k='day';
+  if(t<rise-0.6||t>set+0.6)k='night';else if(Math.abs(t-rise)<=0.6||Math.abs(t-set)<=0.6)k='dusk';else if(t-rise<1.2||set-t<1.2)k='golden';
+  const p=Math.max(0,Math.min(1,(t-rise)/(set-rise)));
+  const pal={
+   day:{bg:'linear-gradient(180deg,#7fb6ea 0%,#cfe5f8 62%,#eef5fb 100%)',far:'#a9bdd3',mid:'#6f8bab',near:'#3f5c7d',city:'#1d2f44',sun:'#ffd76a',lit:0,stars:0,snow:.85},
+   golden:{bg:'linear-gradient(180deg,#9db8d9 0%,#f3d2ad 68%,#f7b88a 100%)',far:'#b6a3b6',mid:'#7e7699',near:'#4a4d71',city:'#252a45',sun:'#ffad55',lit:.45,stars:0,snow:.8},
+   dusk:{bg:'linear-gradient(180deg,#2c3763 0%,#8a6a90 55%,#ec9d7e 100%)',far:'#6f668a',mid:'#4a496e',near:'#2b2f4f',city:'#141a2c',sun:'#ff9150',lit:1,stars:.35,snow:.55},
+   night:{bg:'linear-gradient(180deg,#060c1b 0%,#13203a 60%,#22304e 100%)',far:'#2c3955',mid:'#1f2a44',near:'#131b2f',city:'#0a1020',sun:'#f3efe2',lit:1,stars:1,snow:.3}}[k];
+  return {k,cls:(k==='night'||k==='dusk')?'night':'day',bg:pal.bg,pal,p,set:t>noon};
+};
+const scene=S=>{const c=S.pal,sx=S.k==='night'?1180:Math.round(140+S.p*1160),sy=S.k==='night'?70:Math.round(225-Math.sin(Math.PI*S.p)*165);
+  const stars=[[80,40],[160,90],[250,30],[330,70],[420,22],[510,60],[600,35],[690,85],[770,28],[860,64],[950,30],[1040,78],[1110,40],[1270,50],[1350,88],[1400,30],[60,120],[300,115],[560,110],[820,120],[1010,118]];
+  const win=[[984,180],[992,196],[1034,168],[1042,190],[1062,200],[962,210],[1012,214],[1086,222],[1114,238],[938,230],[984,212],[1034,206],[1068,230],[996,240],[1044,248]];
+  return `<svg viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<g fill="#ffffff" opacity="${c.stars}">${stars.map(s=>`<circle cx="${s[0]}" cy="${s[1]}" r="1.6"/>`).join('')}</g>
+${S.k==='night'?`<circle cx="${sx}" cy="${sy}" r="24" fill="${c.sun}"/><circle cx="${sx+10}" cy="${sy-6}" r="22" fill="#13203a" opacity=".9"/>`:`<circle cx="${sx}" cy="${sy}" r="${S.k==='day'?30:36}" fill="${c.sun}" opacity="${S.k==='dusk'?.8:.95}"/><circle cx="${sx}" cy="${sy}" r="${S.k==='day'?60:80}" fill="${c.sun}" opacity=".18"/>`}
+<path fill="${c.far}" d="M0 170 L90 130 L170 150 L260 88 L330 120 L410 70 L470 104 L560 60 L640 112 L720 84 L800 126 L900 72 L980 110 L1060 66 L1150 118 L1230 92 L1320 130 L1440 100 L1440 320 L0 320Z"/>
+<path fill="#fff" opacity="${c.snow}" d="M410 70 L432 82 L422 84 L440 94 L470 104 L452 92 L460 92 Z M560 60 L584 74 L572 76 L598 88 L612 92 L590 76 Z M1060 66 L1082 78 L1072 80 L1094 92 L1110 96 L1090 80Z"/>
+<path fill="${c.mid}" d="M0 214 L120 168 L200 190 L300 140 L380 178 L470 136 L560 182 L660 150 L760 196 L860 146 L960 186 L1070 150 L1170 194 L1280 160 L1440 190 L1440 320 L0 320Z"/>
+<path fill="${c.near}" d="M0 262 L180 228 L340 248 L520 220 L700 250 L860 226 L1040 252 L1220 228 L1440 250 L1440 320 L0 320Z"/>
+<g fill="${c.city}"><rect x="930" y="214" width="22" height="70"/><rect x="956" y="190" width="18" height="94"/><rect x="978" y="166" width="26" height="118"/><rect x="1008" y="200" width="16" height="84"/><rect x="1028" y="150" width="24" height="134"/><path d="M1028 150 L1040 132 L1052 150Z"/><rect x="1056" y="182" width="20" height="102"/><rect x="1080" y="206" width="26" height="78"/><rect x="1110" y="226" width="18" height="58"/><rect x="0" y="282" width="1440" height="40"/></g>
+<g fill="#f6c27a" opacity="${c.lit}">${win.map(w=>`<rect x="${w[0]}" y="${w[1]}" width="3" height="3"/>`).join('')}</g>
+</svg>`};
 
 function card(p){
   const c=p.census, m=M.areas[p.id];
@@ -212,12 +234,12 @@ function card(p){
 }
 
 function home(){
-  const ms=M.metro;
-  return `<section class="hero"><div class="wrap">
+  const ms=M.metro,S=sky();window._phase=S.k;
+  return `<section class="hero ${S.cls}" style="background:${S.bg}"><div class="wrap">
   <h1>Your Colorado<br>neighborhood guide</h1>
   <p style="max-width:52ch">${esc(G.note[0])}</p>
   <div class="btns"><a class="btn" href="#denver">Explore Denver</a><a class="btn ghost" href="#saved">Build your shortlist</a></div>
-  </div>${scene}</section>
+  </div>${scene(S)}</section>
   <section class="band"><div class="wrap">
   <div class="sec-head"><div><h2>The market right now</h2><p class="muted" style="margin:8px 0 0">${esc(ms.label)}, ${esc(ms.period)}. ${esc(ms.takeaway)}</p></div><a class="btn ghost sm" href="#market">Full market update</a></div>
   <div class="stats">${ms.stats.slice(0,4).map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
@@ -478,6 +500,7 @@ document.addEventListener('click',async e=>{
   if(location.hash.slice(1)in SEC){const q=$('#q');}
 });
 window.addEventListener('hashchange',route);
+setInterval(()=>{try{if(((location.hash||'#home')==='#home')&&sky().k!==window._phase){const y=window.scrollY;route();window.scrollTo(0,y)}}catch(e){}},300000);
 
 async function boot(){
   try{
