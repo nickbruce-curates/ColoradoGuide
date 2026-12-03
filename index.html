@@ -42,8 +42,8 @@ button{cursor:pointer}
 .muted{color:var(--soft)}.small{font-size:13px}
 header{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:16px;max-width:1360px;margin:0 auto;padding:10px max(4vw,20px);padding-left:max(4vw,20px,env(safe-area-inset-left))}
-.brand{font-family:"Instrument Serif",serif;font-size:26px;text-decoration:none;color:var(--ink);white-space:nowrap;flex:none}
-.brand span{font-family:"Inter Tight",system-ui,sans-serif;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-left:10px;padding-left:10px;border-left:1px solid var(--line);vertical-align:4px}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Instrument Serif",serif;font-size:25px;text-decoration:none;color:var(--ink);white-space:nowrap;flex:none}.brand .nb{height:24px;width:auto;fill:currentColor;display:block}
+.brand span{padding-left:12px;border-left:1px solid var(--line);line-height:1.1}
 nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center}
 nav a:hover,nav a.on{color:var(--ink);background:var(--blue2)}
@@ -144,7 +144,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .empty{padding:28px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--soft)}
 .loading{padding:80px 16px;text-align:center;color:var(--soft)}
 @media(max-width:1100px){.bar{flex-wrap:wrap;gap:4px;padding-bottom:4px}nav{margin-left:0;flex-basis:100%}html{scroll-padding-top:110px}}
-@media(max-width:600px){table{font-size:13px}.brand span{display:none}.row{grid-template-columns:7.5em minmax(0,1fr) 3em}}
+@media(max-width:600px){table{font-size:13px}.row{grid-template-columns:7.5em minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:no-preference){main>section{animation:rise .35s ease both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 .card .ph{margin:-18px -18px 6px;aspect-ratio:16/9;border-radius:13px 13px 0 0;overflow:hidden;background:var(--line)}
 .card .ph img{width:100%;height:100%;object-fit:cover;display:block}
@@ -176,7 +176,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 </head>
 <body>
 <header><div class="bar">
-<a class="brand" href="#home">Colorado Guide</a>
+<a class="brand" href="#home" aria-label="Nick Bruce Colorado Guide, home"><svg class="nb" viewBox="0 0 526.76 342.98" aria-hidden="true"><path d="M439.54,164.14c43.11-11.27,67.61-38.71,67.61-78.89C507.15,31.36,463.55,0,390.05,0h-125.46v246.96l49.03,54.61v-126.66h75.45c52.92,0,87.22,27.44,87.22,74.96s-33.81,73.99-87.22,73.99h-78.51L19.59,0H0v342.98h19.59V70.06l244.99,272.91h140.65c75.45,0,121.52-34.3,121.52-90.65,0-47.04-32.83-78.88-87.22-88.19ZM374.86,155.81h-61.25V19.11h60.76c51.94,0,84.76,24.01,84.76,68.59s-32.82,68.11-84.27,68.11Z"/></svg><span>Colorado Guide</span></a>
 <nav id="nav">
 <a href="#home">Guide</a><a href="#quiz">Find my match</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">Shortlist</a><a href="#contact">Contact</a>
 </nav></div></header>
