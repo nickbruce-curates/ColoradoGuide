@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="nav-b">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -212,6 +212,21 @@ nav .ddmenu a{display:flex;flex-direction:column;align-items:flex-start;gap:1px;
 .exgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:20px}
 .excard{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none;color:var(--ink)}
 .excard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--line)}.excard div{padding:16px 18px}.excard h3{margin:0 0 4px}.excard p{margin:0;font-size:15px}
+.hfm,.mbtn{display:none}
+html.nav-b header nav#nav{display:none}
+html.nav-b .hfm{display:flex;align-items:center;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;min-height:44px;font-size:15px}
+html.nav-b .hfm:hover,html.nav-b .hfm.on{color:var(--ink);background:var(--blue2)}
+html.nav-b .mbtn{display:flex;align-items:center;gap:6px;border:0;background:none;color:var(--ink);font:inherit;font-size:15px;padding:10px 12px;border-radius:8px;min-height:44px;cursor:pointer}
+html.nav-b .mbtn:hover{background:var(--blue2)}
+.mpanel[hidden]{display:none}.mpanel{position:fixed;inset:0;z-index:60}
+.mpanel .scrim{position:absolute;inset:0;background:rgba(10,14,20,.38)}
+.mpanel .sheet{position:absolute;top:0;right:0;bottom:0;width:min(380px,88vw);background:var(--bg);padding:calc(26px + env(safe-area-inset-top)) 28px 28px;overflow:auto;box-shadow:-10px 0 40px rgba(0,0,0,.18);display:flex;flex-direction:column;animation:msl .22s ease}
+@keyframes msl{from{transform:translateX(40px);opacity:0}to{transform:none;opacity:1}}
+.mpanel .sheet a{font-family:"Instrument Serif",serif;font-size:26px;line-height:1.2;color:var(--ink);text-decoration:none;padding:7px 0}
+.mpanel .sheet a:hover{color:var(--coral)}
+.mpanel .mh{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:22px 0 4px;font-weight:600}
+.mpanel .mx{position:absolute;top:calc(14px + env(safe-area-inset-top));right:16px;border:0;background:none;color:var(--soft);width:44px;height:44px;cursor:pointer}
+@media(max-width:760px){html.nav-b .hfm,html.nav-b .mbtn{display:none}}
 </style>
 </head>
 <body>
@@ -222,8 +237,12 @@ nav .ddmenu a{display:flex;flex-direction:column;align-items:flex-start;gap:1px;
 <div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>30 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>10 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>10 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
 <a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a>
 </nav>
-<div class="hact"><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><a href="#contact" class="btn sm htalk">Talk to Nick</a></div></div></header>
+<div class="hact"><a href="#match" class="hfm">Find my match</a><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><a href="#contact" class="btn sm htalk">Talk to Nick</a><button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ml">Menu</span></button></div></div></header>
 <nav class="tabbar" id="tabbar" aria-label="App"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg><span>Home</span></a><a href="#explore"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span></a><a href="#match"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.3 5 5.2.6-3.9 3.6 1.1 5.3L12 15.4 7.3 18l1.1-5.3L4.5 9.1l5.2-.6z"/></svg><span>Match</span></a><a href="#saved" class="tsave"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span>Shortlist</span><i class="cnt" hidden></i></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg><span>Nick</span></a></nav>
+<div class="mpanel" id="mpanel" hidden><div class="scrim" data-mclose></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="Menu"><button class="mx" data-mclose aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+<p class="mh">Explore</p><a href="#denver">Denver neighborhoods</a><a href="#metro">Metro &amp; Front Range</a><a href="#mountains">Mountain towns</a><a href="#compare">Compare places</a>
+<p class="mh">Plan</p><a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a><a href="#saved">My shortlist</a>
+<p class="mh">Nick</p><a href="#contact">Talk to Nick</a><a href="tel:+17208298938">Call 720.829.8938</a></aside></div>
 <main id="app"><div class="loading">Loading your Colorado guide…</div></main>
 <footer class="band"><div class="wrap">
 <div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a> · <a href="n/">All 50 neighborhood pages</a> · <a href="privacy.html">Privacy</a></div>
@@ -718,7 +737,7 @@ function route(){
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
   const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match');
-  document.querySelectorAll('#nav>a,.hsave').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
+  document.querySelectorAll('#nav>a,.hsave,.hfm').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
   document.querySelectorAll('.ddmenu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec));
   const db=document.getElementById('ddbtn');if(db)db.classList.toggle('on',exp);
   document.querySelectorAll('#tabbar a').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='explore'&&exp)||(t==='match'&&mt))});
@@ -750,8 +769,10 @@ function route(){
   track('/'+h);
 }
 
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){const dd=document.getElementById('dd');if(dd?.classList.contains('open')){dd.classList.remove('open');document.getElementById('ddbtn').setAttribute('aria-expanded','false');document.getElementById('ddbtn').focus()}}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const mp=document.getElementById('mpanel');if(mp&&!mp.hidden){mp.hidden=true;document.getElementById('mbtn')?.focus();return}const dd=document.getElementById('dd');if(dd?.classList.contains('open')){dd.classList.remove('open');document.getElementById('ddbtn').setAttribute('aria-expanded','false');document.getElementById('ddbtn').focus()}}});
 document.addEventListener('click',async e=>{
+  if(e.target.closest('#mbtn')){const p=document.getElementById('mpanel');p.hidden=false;document.getElementById('mbtn').setAttribute('aria-expanded','true');p.querySelector('.mx').focus();return}
+  if(e.target.closest('[data-mclose]')||e.target.closest('#mpanel .sheet a')){const p=document.getElementById('mpanel');if(p&&!p.hidden){p.hidden=true;document.getElementById('mbtn')?.setAttribute('aria-expanded','false')}}
   const ddb=e.target.closest('#ddbtn'),dd=document.getElementById('dd');if(ddb){const o=!dd.classList.contains('open');dd.classList.toggle('open',o);ddb.setAttribute('aria-expanded',o);return}
   if(dd&&!e.target.closest('#dd'))dd.classList.remove('open');
   const mo=e.target.closest('[data-mxopt]');if(mo){const k=mo.dataset.mx,m=MX[k],st=mstate[k],q=m.questions[st.step],v=mo.dataset.mxopt;
