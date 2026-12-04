@@ -253,6 +253,16 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .mxcard.ph>*:not(img){position:relative;z-index:1}.mxcard.ph h3{color:#fff;font-size:28px}.mxcard.ph p{color:rgba(255,255,255,.9)!important;flex:0}
 .mxcard.ph .mxgo{display:inline-flex;align-self:flex-start;background:#fff;color:#16233a;padding:6px 12px;border-radius:99px}
 .mxcard.ph .tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:var(--c);color:#fff}
+
+.slband{background:linear-gradient(180deg,color-mix(in srgb,var(--gold) 9%,var(--bg)),var(--bg));border-block:1px solid var(--line)}
+.sl-eye{color:var(--coral)!important;margin-bottom:6px}
+.slcard{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--c);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(22,35,58,.08)}
+.slph{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3px;height:170px;background:var(--line)}
+.slph a{display:block;overflow:hidden}.slph a:first-child{grid-row:1/3}
+.slph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}.slph a:hover img{transform:scale(1.06)}
+.slbody{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}.slbody h3{margin:0}.slbody p{margin:0 0 4px;font-size:15px}
+.slpill{border-color:color-mix(in srgb,var(--c) 45%,var(--line));background:color-mix(in srgb,var(--c) 8%,var(--panel))}
+.slsave{margin-top:auto;align-self:flex-start;background:var(--c);border-color:var(--c);color:#fff}.slbody>div{margin-bottom:14px}.slsave.done{background:transparent;color:var(--ink);border-color:var(--line)}
 </style>
 </head>
 <body>
@@ -354,6 +364,8 @@ function card(p){
   <button class="heart${on?' on':''}" data-save="${p.id}" aria-label="${on?'Remove from':'Add to'} shortlist" aria-pressed="${on}">${heartSvg}</button></a>`;
 }
 
+
+function saveSet(ids,btn){ids.forEach(id=>{if(!saved.includes(id))saved.push(id)});store.set('ng-saved',saved);btn.textContent='Saved to your shortlist ✓';btn.classList.add('done');document.querySelectorAll('[data-save]').forEach(b=>{if(ids.includes(b.dataset.save)){b.classList.add('on');b.setAttribute('aria-pressed','true')}})}
 function home(){
   const ms=M.metro,S=sky();window._phase=S.k;
   return `<section class="hero film"><video class="film-v" autoplay muted loop playsinline preload="auto" poster="img/film/poster.jpg" aria-hidden="true"><source src="img/film/opening.mp4" type="video/mp4"></video><div class="film-shade"></div><div class="wrap">
@@ -373,9 +385,9 @@ function home(){
   <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
   <a href="#living" style="background:var(--panel);border:1px solid var(--line)"><strong>Living in Colorado</strong><span class="muted">Denver and Boulder: climate, schools, food, music, shopping and the year’s events.</span></a></div>
   </div></section>
-  <section class="band" style="background:var(--panel);border-block:1px solid var(--line)"><div class="wrap">
-  <h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px">Pick two or three places for a first visit.</p>
-  <div class="shortlists">${G.shortlists.map(s=>`<div><h3>${esc(s[0])}</h3><p class="muted" style="font-size:15px">${esc(s[1])}</p>${s[2].map(id=>`<a class="pill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div>`).join('')}</div>
+  <section class="band slband"><div class="wrap">
+  <p class="eyebrow sl-eye">Start here</p><h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px;max-width:56ch">Pick two or three places for a first visit. Save a set with one tap, then send it to me and we’ll plan the day.</p>
+  <div class="shortlists">${G.shortlists.map((s,i)=>{const c=['var(--gold)','var(--pine)','var(--glacier)','var(--coral)','var(--plum)'][i%5];return `<div class="slcard" style="--c:${c}"><div class="slph">${s[2].slice(0,3).map(id=>`<a href="#p-${id}"><img src="img/n/${id}-s.jpg" alt="${esc(P(id).name)}" loading="lazy" decoding="async"></a>`).join('')}</div><div class="slbody"><h3>${esc(s[0])}</h3><p class="muted">${esc(s[1])}</p><div>${s[2].map(id=>`<a class="pill slpill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div><button class="btn sm slsave" type="button" onclick="saveSet(${JSON.stringify(s[2]).replace(/"/g,'&quot;')},this)">${s[2].every(id=>saved.includes(id))?'Saved to your shortlist ✓':'Save all '+s[2].length+' to my shortlist'}</button></div></div>`}).join('')}</div>
   </div></section>
   <section class="band"><div class="wrap split"><div><div class="byline"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce" loading="lazy"><h2>A note from Nick</h2></div><div style="margin-top:16px">${G.note.map(t=>`<p>${esc(t)}</p>`).join('')}</div><a class="btn sm" href="#contact" style="margin-top:8px">Talk with Nick</a></div>
   <div class="panel"><h4>How this guide stays current</h4><p>Market figures refresh every week, the Census snapshots refresh when new estimates are published, and Nick updates the profiles as neighborhoods change.</p><p class="small muted" style="margin:0">Last updated ${esc(nice(M.updated))}</p></div></div></section>`;
