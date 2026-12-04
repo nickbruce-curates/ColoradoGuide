@@ -263,6 +263,19 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .slbody{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}.slbody h3{margin:0}.slbody p{margin:0 0 4px;font-size:15px}
 .slpill{border-color:color-mix(in srgb,var(--c) 45%,var(--line));background:color-mix(in srgb,var(--c) 8%,var(--panel))}
 .slsave{margin-top:auto;align-self:flex-start;background:var(--c);border-color:var(--c);color:#fff}.slbody>div{margin-bottom:14px}.slsave.done{background:transparent;color:var(--ink);border-color:var(--line)}@media (min-width:700px) and (max-width:1199px){.shortlists{grid-template-columns:repeat(2,1fr)}}
+
+/* launch polish: luxury palette */
+:root{--gold:light-dark(#9a7339,#d8b27a);--pine:light-dark(#3f5f4c,#9cc2aa);--glacier:light-dark(#4b6479,#a9c0d4);--plum:light-dark(#6b4a5c,#c9a2b8);--coral:light-dark(#b4563b,#e89a7f);--sunset:linear-gradient(120deg,#9a4a33 0%,#b0643c 55%,#c08d52 100%)}
+.band{padding:clamp(40px,6vw,96px) max(4vw,20px)}
+.btn.hot{background:#f4efe6;color:#16233a;border:0;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.htalk{background:transparent!important;color:var(--ink)!important;border:1px solid var(--ink)!important;font-weight:600}
+.quizband{background:radial-gradient(120% 140% at 100% 0%,rgba(192,141,82,.38),transparent 58%),#16233a!important}
+.quizband .btn{background:#f4efe6;color:#16233a;border-color:#f4efe6}
+.slcard{border-top-width:3px}
+.slsave{background:transparent!important;color:var(--c)!important;border:1px solid var(--c)!important}
+.slsave.done{color:var(--ink)!important;border-color:var(--line)!important}
+.mxcard.ph .tag{background:color-mix(in srgb,var(--c) 85%,#000)}
+.sec-head h2,.band h2{letter-spacing:-.005em}
 </style>
 </head>
 <body>
@@ -379,7 +392,7 @@ function home(){
   <div class="sec-head"><div><h2>The market right now</h2><p class="muted" style="margin:8px 0 0">${esc(ms.label)}, ${esc(ms.period)}. ${esc(ms.takeaway)}</p></div><a class="btn ghost sm" href="#market">Full market update</a></div>
   <div class="stats">${ms.stats.slice(0,4).map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
   </div></section>
-  <section class="band" style="padding-top:0"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to start?</h2><p class="muted" style="margin:0">Answer a few quick questions and I’ll match you with neighborhoods, ski mountains, trails, restaurants and lounges I’d point you to first.</p></div><a class="btn" href="#match">Find my match</a></div></div></section>
+  <section class="band" style="padding-top:0"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to begin?</h2><p class="muted" style="margin:0">Answer a few quick questions and I’ll match you with neighborhoods, ski mountains, trails, restaurants and lounges I’d point you to first.</p></div><a class="btn" href="#match">Find my match</a></div></div></section>
   <section class="band" style="padding-top:0"><div class="wrap">
   <h2 style="margin-bottom:20px">Explore the guide</h2>
   <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
@@ -387,9 +400,9 @@ function home(){
   </div></section>
   <section class="band slband"><div class="wrap">
   <p class="eyebrow sl-eye">Start here</p><h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px;max-width:56ch">Pick two or three places for a first visit. Save a set with one tap, then send it to me and we’ll plan the day.</p>
-  <div class="shortlists">${G.shortlists.map((s,i)=>{const c=['var(--gold)','var(--pine)','var(--glacier)','var(--coral)','var(--plum)'][i%5];return `<div class="slcard" style="--c:${c}"><div class="slph">${s[2].slice(0,3).map(id=>`<a href="#p-${id}"><img src="img/n/${id}-s.jpg" alt="${esc(P(id).name)}" loading="lazy" decoding="async"></a>`).join('')}</div><div class="slbody"><h3>${esc(s[0])}</h3><p class="muted">${esc(s[1])}</p><div>${s[2].map(id=>`<a class="pill slpill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div><button class="btn sm slsave" type="button" onclick="saveSet(${JSON.stringify(s[2]).replace(/"/g,'&quot;')},this)">${s[2].every(id=>saved.includes(id))?'Saved to your shortlist ✓':'Save all '+s[2].length+' to my shortlist'}</button></div></div>`}).join('')}</div>
+  <div class="shortlists">${G.shortlists.map((s,i)=>{const c=['var(--gold)','var(--pine)','var(--glacier)','var(--coral)','var(--plum)'][i%5];return `<div class="slcard" style="--c:${c}"><div class="slph">${s[2].slice(0,3).map(id=>`<a href="#p-${id}"><img src="img/n/${id}-s.jpg" alt="${esc(P(id).name)}" loading="lazy" decoding="async"></a>`).join('')}</div><div class="slbody"><h3>${esc(s[0])}</h3><p class="muted">${esc(s[1])}</p><div>${s[2].map(id=>`<a class="pill slpill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div><button class="btn sm slsave" type="button" onclick="saveSet(${JSON.stringify(s[2]).replace(/"/g,'&quot;')},this)">${s[2].every(id=>saved.includes(id))?'Saved to your shortlist ✓':'Save this set'}</button></div></div>`}).join('')}</div>
   </div></section>
-  <section class="band"><div class="wrap split"><div><div class="byline"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce" loading="lazy"><h2>A note from Nick</h2></div><div style="margin-top:16px">${G.note.map(t=>`<p>${esc(t)}</p>`).join('')}</div><a class="btn sm" href="#contact" style="margin-top:8px">Talk with Nick</a></div>
+  <section class="band"><div class="wrap split"><div><div class="byline"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce" loading="lazy"><h2>A note from Nick</h2></div><div style="margin-top:16px">${G.note.map(t=>`<p>${esc(t)}</p>`).join('')}</div><a class="btn sm" href="#contact" style="margin-top:8px">Talk to Nick</a></div>
   <div class="panel"><h4>How this guide stays current</h4><p>Market figures refresh every week, the Census snapshots refresh when new estimates are published, and Nick updates the profiles as neighborhoods change.</p><p class="small muted" style="margin:0">Last updated ${esc(nice(M.updated))}</p></div></div></section>`;
 }
 
@@ -473,7 +486,7 @@ function renderLiving(){
    ()=>L(C.food),
    ()=>`<p>${esc(C.music.text)}</p>${L({'Popular venues':C.music.venues})}`,
    ()=>L(C.attractions),
-   ()=>{const A=C.active;const ig=R.instagram;return `<div class="panel" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px;border-color:var(--coral)"><div><strong>Nick’s picks on Instagram</strong><br><span class="muted small">Courts, courses and runs I love, in real life.</span></div>${ig&&ig.startsWith('https://')?`<a class="btn sm" href="${esc(ig)}">Follow @nick_curates</a>`:''}</div>
+   ()=>{const A=C.active;const ig=R.instagram;return `<div class="panel" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px;border-color:var(--coral)"><div><strong>Nick’s picks on Instagram</strong><br><span class="muted small">The courts, courses and runs I actually use.</span></div>${ig&&ig.startsWith('https://')?`<a class="btn sm" href="${esc(ig)}">Follow @nick_curates</a>`:''}</div>
      <p>${esc(A.intro)}</p><div class="grid" style="margin-top:18px">${A.categories.map(c=>`<div class="panel"><h4 style="color:var(--coral)">${esc(c.name)}</h4>${c.items.map(i=>`<p style="margin:0 0 12px"><strong>${i[2]&&i[2].startsWith('https://')?`<a href="${esc(i[2])}">${esc(i[0])}</a>`:esc(i[0])}</strong><br><span class="small muted">${esc(i[1])}</span>${i[3]&&i[3].startsWith('https://')?` <a class="small" href="${esc(i[3])}">See it on @nick_curates</a>`:''}</p>`).join('')}</div>`).join('')}</div>`},
    ()=>`<div class="grid">${C.shopping.map(s=>`<div class="panel"><h3 style="margin-bottom:8px">${esc(s[0])}</h3><p style="margin:0">${esc(s[1])}</p></div>`).join('')}</div>`,
    ()=>`${C.eventsNote?`<p><strong>${esc(C.eventsNote)}</strong></p>`:''}${L(C.events)}`,
@@ -538,7 +551,7 @@ function contact(){
   <h1>Let’s find your part of Colorado</h1><p class="muted" style="margin:10px 0 0">Clients get the full guide free. Ask me for your code.</p><p class="lede">Tell me how you want to live in Colorado. I’ll help you narrow down where to look.</p>
   <div class="panel"><h3>${esc(c.name)}</h3><p class="muted">${esc(c.title)}</p>
   <p style="font-size:20px;margin:0">${esc(c.phone)}<br>${esc(c.email)}</p>
-  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div><div class="btns" style="margin-top:10px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#quiz">Find my neighborhood match</a></div></div>
+  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div><div class="btns" style="margin-top:10px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#quiz">Find my neighborhood</a></div></div>
   </div><div><img class="headshot" src="img/nick.jpg" alt="Nick Bruce" loading="lazy"><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div>${GAL.photos.length?`<h3 style="margin-top:28px">Out and about with Nick</h3><div class="gal">${GAL.photos.map((x,i)=>`<button data-gal="${i}" aria-label="${esc(x.caption||'Photo of Nick')}"><img src="${esc(galSrc(x))}" alt="${esc(x.caption||'Nick Bruce')}" loading="lazy" data-local="${esc(x.src)}" onerror="galFallback(this)"></button>`).join('')}</div>`:''}</div></div></section>`;
 }
 
@@ -736,7 +749,7 @@ function mxScore(m,a){
   }).filter(Boolean).sort((x,y)=>y.s-x.s||x.it.name.localeCompare(y.it.name));
 }
 function matchHub(){
-  const PH={quiz:['img/n/cherry-creek.jpg','var(--gold)','Neighborhoods'],ski:['img/film/ski.jpg','var(--glacier)','Ski & snowboard'],trails:['img/film/trails.jpg','var(--pine)','Trails'],eat:['img/film/eat.jpg','var(--coral)','Restaurants'],lounge:['img/film/lounge.jpg','var(--plum)','Lounges']};
+  const PH={quiz:['img/film/homes.jpg','var(--gold)','Neighborhoods'],ski:['img/film/ski.jpg','var(--glacier)','Ski & snowboard'],trails:['img/film/trails.jpg','var(--pine)','Trails'],eat:['img/film/eat.jpg','var(--coral)','Restaurants'],lounge:['img/film/lounge.jpg','var(--plum)','Lounges']};
   const cards=[{k:'quiz',p:'quiz',t:'Find my neighborhood',d:'Five questions, three Colorado neighborhoods I’d show you first.',ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, personal picks. Choose what you’re looking for.</p>
   <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="tag">${PH[c.p][2]}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div></div></section>`;
@@ -797,7 +810,7 @@ function route(){
     app.querySelectorAll('[data-visit]').forEach(t=>t.oninput=()=>{const v=store.get('ng-visit',{});v[t.dataset.visit]=t.value;store.set('ng-visit',v)});
     $('#copyList').onclick=async()=>{const v=store.get('ng-visit',{});const txt=`My Colorado shortlist\n${saved.map(i=>'• '+P(i).name).join('\n')||'(none yet)'}\n\nPlaces to revisit: ${v.revisit||''}\nQuestions to bring: ${v.questions||''}\nHomes to compare: ${v.homes||''}`;
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email to Nick.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
-  else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Colorado Neighborhood Guide app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
+  else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Nick Curates app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
   else if(h==='explore'){app.innerHTML=exploreView()}
   else if(h==='match'){app.innerHTML=matchHub()}
