@@ -537,14 +537,15 @@ function quizView(){
   </div></section>`;
 }
 function quizResults(){
-  const top=scorePlaces(quiz.a).slice(0,3);
+  const all=scorePlaces(quiz.a),N=quiz.more?6:3,top=all.slice(0,N);
   const ans=QS.map(q=>q.multi?(quiz.a.life||[]).map(v=>QLAB['life:'+v]).join(', '):QLAB[q.k+':'+quiz.a[q.k]]).filter(Boolean);
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / Find my match</div>
-  <h1>Your top Colorado matches</h1><p class="lede">Based on what you told me, these are the three places I’d show you first.</p>
+  <h1>Your top Colorado matches</h1><p class="lede">Based on what you told me, these are the ${N===6?'six':'three'} places I’d show you first.</p>
   <div class="grid">${top.map((r,i)=>`<a class="card" href="#p-${r.p.id}"><div class="ph"><img src="img/n/${r.p.id}-s.jpg" alt="" loading="lazy"></div><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.p.name)}</h3><p class="muted" style="font-size:15px">${esc(intro(r.p))}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div></a>`).join('')}</div>
+  ${!quiz.more&&all.length>3?'<div class="btns" style="margin-top:18px"><button class="btn ghost sm" data-qmore>Show me three more</button></div>':''}
   <div class="panel" style="margin-top:28px;border-color:var(--coral)"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><h3 style="margin:0 0 6px">Want me to take it from here?</h3><p style="margin:0">Send me your matches and I’ll reply with homes in these areas, today’s prices and the blocks I’d walk first.</p>
-  <div class="btns" style="margin-top:14px"><button class="btn sm" data-lead="quiz">Send my matches to Nick</button><button class="btn ghost sm" data-qsave>Save all three to my shortlist</button><button class="btn ghost sm" data-qagain>Start over</button></div></div></div></div>
+  <div class="btns" style="margin-top:14px"><button class="btn sm" data-lead="quiz">Send my matches to Nick</button><button class="btn ghost sm" data-qsave>Save ${N===6?'these six':'all three'} to my shortlist</button><button class="btn ghost sm" data-qagain>Start over</button></div></div></div></div>
   <p class="small muted" style="margin-top:18px">Your answers: ${ans.map(esc).join(' · ')}. ${esc(QZ.note||'')}</p>
   </div></section>`;
 }
@@ -579,7 +580,7 @@ function leadModal(source){
 }
 async function sendLead(source,d){
   const list=saved.map(i=>P(i)?.name).filter(Boolean);
-  const matches=quiz.step>=QS.length?scorePlaces(quiz.a).slice(0,3).map(r=>r.p.name):[];
+  const matches=quiz.step>=QS.length?scorePlaces(quiz.a).slice(0,quiz.more?6:3).map(r=>r.p.name):[];
   const ans=Object.entries(quiz.a).map(([k,v])=>Array.isArray(v)?v.map(x=>QLAB[k+':'+x]).join(', '):QLAB[k+':'+v]).join(' | ');
   const label={quiz:'Quiz matches',shortlist:'Shortlist',code:'Free code request',unlock:'Website guide unlock',contact:'Note'}[source]||source;
   const body={subject:`New guide lead: ${d.name} (${label})`,from_name:'Nick Curates Colorado Guide',name:d.name,email:d.email,phone:d.phone||'',move_timeline:QLAB['when:'+(d.when||'')]||'',message:d.msg||'',source:label,device:native()?'iPhone/iPad app':'Website',top_matches:matches.join(', '),shortlist:list.join(', '),quiz_answers:ans,botcheck:''};
@@ -658,15 +659,14 @@ function matchView(k){
   </div></section>`;
 }
 function matchResults(k){
-  const m=MX[k],st=mstate[k],top=mxScore(m,st.a).slice(0,3);
-  const nat=native(),open=unlocked;
+  const m=MX[k],st=mstate[k],nat=native(),open=unlocked,all=mxScore(m,st.a),N=open&&st.more?6:3,top=all.slice(0,N);
   const maps=it=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' '+it.area+' '+(m.mapq||''))}`;
   const card=(r,i)=>{const lock=!open&&i>0;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p><p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">Website</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Map</a></div>`}</div>`};
-  const gate=!open&&top.length>1?`<div class="panel" style="margin-top:18px;text-align:center"><h3 style="margin:0 0 6px">See all three matches</h3><p class="muted" style="margin:0 0 12px">Your other two picks are part of the full guide.</p><div class="btns" style="justify-content:center">${nat?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div></div>`:'';
+  const gate=!open&&top.length>1?`<div class="panel" style="margin-top:18px;text-align:center"><h3 style="margin:0 0 6px">See all your matches</h3><p class="muted" style="margin:0 0 12px">Your other picks, plus three more, are part of the full guide.</p><div class="btns" style="justify-content:center">${nat?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div></div>`:'';
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
   <h1>Your ${esc(m.emoji.toLowerCase())} matches</h1><p class="lede">${top.length?'Here’s where I’d point you first.':'Nothing fits all of that. Try loosening one answer.'}</p>
-  <div class="grid">${top.map(card).join('')}</div>${gate}
+  <div class="grid">${top.map(card).join('')}</div>${open&&!st.more&&all.length>3?`<div class="btns" style="margin-top:18px"><button class="btn ghost sm" data-mxmore="${k}">Show me three more</button></div>`:''}${gate}
   <div class="panel" style="margin-top:24px"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><p style="margin:0">${esc(m.cta)}</p>
   <div class="btns" style="margin-top:12px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#match">Try another match</a><button class="btn ghost sm" data-mxagain="${k}">Start over</button></div></div></div></div>
   <p class="small muted" style="margin-top:16px">${esc(m.note)}</p></div></section>`;
@@ -705,19 +705,21 @@ function route(){
 document.addEventListener('click',async e=>{
   const mo=e.target.closest('[data-mxopt]');if(mo){const k=mo.dataset.mx,m=MX[k],st=mstate[k],q=m.questions[st.step],v=mo.dataset.mxopt;
     if(q.type==='multi'){let a=st.a[q.k]||[];a=a.includes(v)?a.filter(x=>x!==v):(a.length<(q.max||3)?[...a,v]:a);st.a[q.k]=a;store.set('ng-mx',mstate);app.innerHTML=matchView(k);return}
-    st.a[q.k]=v;st.step++;if(st.step===1)track('mx-'+k+'-start',1);if(st.step>=m.questions.length)track('mx-'+k+'-complete',1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
+    st.a[q.k]=v;st.more=false;st.step++;if(st.step===1)track('mx-'+k+'-start',1);if(st.step>=m.questions.length)track('mx-'+k+'-complete',1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
   const mn=e.target.closest('[data-mxnext]');if(mn){const k=mn.dataset.mxnext;mstate[k].step++;if(mstate[k].step>=MX[k].questions.length)track('mx-'+k+'-complete',1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
   const mb=e.target.closest('[data-mxback]');if(mb){const k=mb.dataset.mxback;mstate[k].step=Math.max(0,mstate[k].step-1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);return}
+  const mm=e.target.closest('[data-mxmore]');if(mm){const k=mm.dataset.mxmore;mstate[k].more=true;store.set('ng-mx',mstate);app.innerHTML=matchView(k);track('mx-'+k+'-more',1);return}
   const ma=e.target.closest('[data-mxagain]');if(ma){const k=ma.dataset.mxagain;mstate[k]={step:0,a:{}};store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
   const ib=e.target.closest('[data-icon]');if(ib){const P=AppIconP();if(!P){toast('Icon choice is in the app');return}
     try{await P.set({name:ib.dataset.icon});store.set('ng-icon',ib.dataset.icon);markIcon();track('icon-'+(ib.dataset.icon||'ivory'),1)}catch(err){toast('Couldn’t change the icon. Try again.')}return}
   const qo=e.target.closest('[data-qopt]');if(qo){const q=QS[quiz.step],v=qo.dataset.qopt;
     if(q.multi){let a=quiz.a[q.k]||[];a=a.includes(v)?a.filter(x=>x!==v):(a.length<q.multi?[...a,v]:a);quiz.a[q.k]=a;store.set('ng-quiz',quiz);app.innerHTML=quizView();return}
-    quiz.a[q.k]=v;quiz.step++;if(quiz.step===1)track('quiz-start',1);if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+    quiz.a[q.k]=v;quiz.more=false;quiz.step++;if(quiz.step===1)track('quiz-start',1);if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
   if(e.target.closest('[data-qnext]')){quiz.step++;if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
   if(e.target.closest('[data-qback]')){quiz.step=Math.max(0,quiz.step-1);store.set('ng-quiz',quiz);app.innerHTML=quizView();return}
+  if(e.target.closest('[data-qmore]')){quiz.more=true;store.set('ng-quiz',quiz);app.innerHTML=quizView();track('quiz-more',1);return}
   if(e.target.closest('[data-qagain]')){quiz={step:0,a:{}};store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
-  if(e.target.closest('[data-qsave]')){scorePlaces(quiz.a).slice(0,3).forEach(r=>{if(!saved.includes(r.p.id))saved.push(r.p.id)});store.set('ng-saved',saved);toast('Saved to your shortlist');return}
+  if(e.target.closest('[data-qsave]')){scorePlaces(quiz.a).slice(0,quiz.more?6:3).forEach(r=>{if(!saved.includes(r.p.id))saved.push(r.p.id)});store.set('ng-saved',saved);toast('Saved to your shortlist');return}
   const ld=e.target.closest('[data-lead]');if(ld){e.preventDefault();leadModal(ld.dataset.lead);return}
   if(e.target.closest('[data-share]')){e.preventDefault();shareList();return}
   const pb=e.target.closest('[data-buy],[data-restore],[data-redeem]');
