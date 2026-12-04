@@ -227,6 +227,9 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .mpanel .mh{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin:22px 0 4px;font-weight:600}
 .mpanel .mx{position:absolute;top:calc(14px + env(safe-area-inset-top));right:16px;border:0;background:none;color:var(--soft);width:44px;height:44px;cursor:pointer}
 @media(max-width:760px){html.nav-b .hfm,html.nav-b .mbtn{display:none}}
+.legal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;flex-basis:100%;padding-top:4px}
+.legal a{color:var(--soft)}.legal .eho{width:28px;height:28px;color:var(--soft);flex:none}.legal .ehot{display:flex;align-items:center;gap:8px}
+.mpanel .legalp{margin-top:auto;padding-top:26px;font-size:13px;display:flex;flex-wrap:wrap;gap:6px 14px}.mpanel .legalp a{font-family:inherit;font-size:13px;color:var(--soft);padding:0}
 </style>
 </head>
 <body>
@@ -242,12 +245,14 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 <div class="mpanel" id="mpanel" hidden><div class="scrim" data-mclose></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="Menu"><button class="mx" data-mclose aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <p class="mh">Explore</p><a href="#denver">Denver neighborhoods</a><a href="#metro">Metro &amp; Front Range</a><a href="#mountains">Mountain towns</a><a href="#compare">Compare places</a>
 <p class="mh">Plan</p><a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a><a href="#saved">My shortlist</a>
-<p class="mh">Nick</p><a href="#contact">Talk to Nick</a><a href="tel:+17208298938">Call 720.829.8938</a></aside></div>
+<p class="mh">Nick</p><a href="#contact">Talk to Nick</a><a href="tel:+17208298938">Call 720.829.8938</a><div class="legalp"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#fair-housing">Equal Housing Opportunity</a></div></aside></div>
 <main id="app"><div class="loading">Loading your Colorado guide…</div></main>
 <footer class="band"><div class="wrap">
-<div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a> · <a href="n/">All 50 neighborhood pages</a> · <a href="privacy.html">Privacy</a></div>
+<div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a> · <a href="n/">All 50 neighborhood pages</a></div>
 <div id="stamp"></div>
 <div style="flex-basis:100%">Nick Bruce is a real estate salesperson affiliated with Compass. Compass Colorado, LLC d/b/a Compass is a licensed real estate broker and abides by equal housing opportunity laws. All material presented herein is intended for informational purposes only and is compiled from sources deemed reliable but is subject to errors, omissions and changes without notice. Census figures are estimates. No financial or legal advice provided.</div>
+
+<div class="legal"><span class="ehot"><svg class="eho" viewBox="0 0 64 64" role="img" aria-label="Equal Housing Opportunity"><path d="M32 6 4 28h8v28h40V28h8z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><rect x="21" y="32" width="22" height="5" fill="currentColor"/><rect x="21" y="42" width="22" height="5" fill="currentColor"/></svg><span>Equal Housing Opportunity</span></span><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#fair-housing">Fair Housing</a><span>© 2026 Peaks and Palms LLC</span></div>
 </div></footer>
 <div class="toast" id="toast"></div>
 <script>
@@ -616,7 +621,7 @@ function leadModal(source){
   ${source==='unlock'?'':`<label>Phone <span class="small muted">optional</span><input name="phone" type="tel" autocomplete="tel" value="${esc(me.phone||'')}"></label>
   <label>When are you hoping to move?<select name="when">${[['','Choose one'],...QS[4].o].map(x=>`<option value="${x[0]}"${(me.when||quiz.a.when)===x[0]?' selected':''}>${esc(x[1])}</option>`).join('')}</select></label>
   <label>Anything I should know? <span class="small muted">optional</span><textarea name="msg" rows="3"></textarea></label>`}
-  <p class="small muted" style="margin:10px 0 0">By sending, you agree Nick Bruce may contact you by email${source==='unlock'?'':', phone or text'} about Colorado real estate. Unsubscribe anytime. <a href="privacy.html" target="_blank" rel="noopener">Privacy</a></p>
+  <p class="small muted" style="margin:10px 0 0">By sending, you agree Nick Bruce may contact you by email${source==='unlock'?'':', and by phone or text message (including automated texts) if you add a number,'} about Colorado real estate. Consent isn’t a condition of any purchase.${source==='unlock'?'':' Msg &amp; data rates may apply. Reply STOP to opt out.'} Unsubscribe anytime. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
   <p class="lerr small" role="alert"></p>
   <button class="btn" type="submit" style="width:100%;margin-top:6px">${source==='unlock'?'Unlock the full guide':'Send to Nick'}</button></form>`;
   const close=()=>{o.remove();document.removeEventListener('keydown',k)};const k=e=>{if(e.key==='Escape')close()};
@@ -667,7 +672,7 @@ function settingsView(){
   return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><h1>Settings</h1>
   ${native()?`<div class="panel" style="margin-top:22px"><h4>App icon</h4><p class="muted" style="margin:0 0 14px">Choose the look you like on your home screen.</p>
   <div class="iconpick" id="iconpick"><button data-icon="" aria-pressed="false"><img src="icons/icon-180.png" alt=""><span>Ivory</span></button><button data-icon="AppIcon-Navy" aria-pressed="false"><img src="icons/icon-navy-180.png" alt=""><span>Navy</span></button></div></div>`:'<p class="muted">Settings for the app live here. On the website there’s nothing to change.</p>'}
-  <div id="alerts"></div></div></section>`;
+  <div id="alerts"></div>${native()?`<div class="panel" style="margin-top:22px"><h4>Full guide</h4><p class="muted" style="margin:0 0 12px">${unlocked?'Unlocked on this device. Thank you!':'Bought it on another device? Restore it here.'}</p><div class="btns"><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button></div></div>`:''}<p class="small" style="margin-top:22px"><a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html#fair-housing">Equal Housing Opportunity</a></p></div></section>`;
 }
 async function markIcon(){
   const P=AppIconP(),box=$('#iconpick');if(!P||!box)return;
