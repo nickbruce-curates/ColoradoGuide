@@ -143,7 +143,7 @@ footer{border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:13px;color:var(--soft)}
 .empty{padding:28px;border:1px dashed var(--line);border-radius:14px;text-align:center;color:var(--soft)}
 .loading{padding:80px 16px;text-align:center;color:var(--soft)}
-@media(max-width:1100px){.bar{flex-wrap:wrap;gap:4px;padding-bottom:4px}nav{margin-left:0;flex-basis:100%}html{scroll-padding-top:110px}}
+html{scroll-padding-top:90px}
 @media(max-width:600px){table{font-size:13px}.row{grid-template-columns:7.5em minmax(0,1fr) 3em}}
 @media(prefers-reduced-motion:no-preference){main>section{animation:rise .35s ease both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}}
 .card .ph{margin:-18px -18px 6px;aspect-ratio:16/9;border-radius:13px 13px 0 0;overflow:hidden;background:var(--line)}
@@ -180,14 +180,50 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .mxres{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.mxres h3{margin:4px 0 2px}
 .mxres .meta{display:flex;flex-wrap:wrap;gap:6px}.mxres .meta span{display:inline-block;font-size:12.5px;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--coral) 10%,var(--panel));color:var(--ink)}
 .mxres.locked{position:relative;overflow:hidden}.mxres.locked>*:not(span){filter:blur(6px);user-select:none}
+nav{overflow:visible}
+.dd{position:relative;flex:none}
+.ddbtn{display:flex;align-items:center;gap:4px;border:0;background:none;font:inherit;font-size:15px;color:var(--soft);padding:10px 12px;border-radius:8px;min-height:44px;cursor:pointer}
+.ddbtn svg{width:16px;height:16px;transition:transform .15s}.dd.open .ddbtn svg{transform:rotate(180deg)}
+.ddbtn:hover,.ddbtn.on,.dd.open .ddbtn{color:var(--ink);background:var(--blue2)}
+.ddmenu{position:absolute;top:calc(100% + 8px);left:0;min-width:270px;background:var(--bg);border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.14);padding:8px;display:none;z-index:40}
+.dd.open .ddmenu{display:block}
+nav .ddmenu a{display:flex;flex-direction:column;align-items:flex-start;gap:1px;padding:10px 12px;border-radius:10px;min-height:0;color:var(--ink)}
+.ddmenu a b{font-weight:500;font-size:15px}.ddmenu a span{font-size:13px;color:var(--soft)}
+.hact{display:flex;align-items:center;gap:6px;margin-left:8px;flex:none}
+.hsave{position:relative;display:flex;align-items:center;gap:6px;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;min-height:44px;font-size:15px}
+.hsave:hover,.hsave.on{color:var(--ink);background:var(--blue2)}.hsave svg{width:20px;height:20px}
+.cnt{min-width:18px;height:18px;border-radius:9px;background:var(--coral);color:#fff;font-size:11px;font-style:normal;font-weight:600;display:inline-flex;align-items:center;justify-content:center;padding:0 5px;line-height:1}
+.cnt[hidden]{display:none}
+.htalk{white-space:nowrap}
+.tabbar{display:none}
+@media(max-width:1000px){.hsave .lbl{display:none}}
+@media(max-width:900px){.brand span{display:none}}
+@media(max-width:760px){
+ header nav#nav,.hsave{display:none}
+ .bar{flex-wrap:nowrap;padding-bottom:10px}
+ .hact{margin-left:auto}.brand span{display:inline}
+ .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+ .tabbar a{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;color:var(--soft);text-decoration:none;min-height:48px;border-radius:10px}
+ .tabbar a.on{color:var(--coral)}.tabbar svg{width:24px;height:24px}
+ .tabbar .cnt{position:absolute;top:2px;left:calc(50% + 6px);min-width:16px;height:16px;font-size:10px}
+ body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+}
+@media(max-width:380px){.brand span{display:none}}
+.exgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:20px}
+.excard{display:block;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--panel);text-decoration:none;color:var(--ink)}
+.excard img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--line)}.excard div{padding:16px 18px}.excard h3{margin:0 0 4px}.excard p{margin:0;font-size:15px}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="#home" aria-label="Nick Bruce Colorado Guide, home"><svg class="nb" viewBox="0 0 526.76 342.98" aria-hidden="true"><path d="M439.54,164.14c43.11-11.27,67.61-38.71,67.61-78.89C507.15,31.36,463.55,0,390.05,0h-125.46v246.96l49.03,54.61v-126.66h75.45c52.92,0,87.22,27.44,87.22,74.96s-33.81,73.99-87.22,73.99h-78.51L19.59,0H0v342.98h19.59V70.06l244.99,272.91h140.65c75.45,0,121.52-34.3,121.52-90.65,0-47.04-32.83-78.88-87.22-88.19ZM374.86,155.81h-61.25V19.11h60.76c51.94,0,84.76,24.01,84.76,68.59s-32.82,68.11-84.27,68.11Z"/></svg><span>Colorado Guide</span></a>
-<nav id="nav">
-<a href="#home">Guide</a><a href="#match">Find my match</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">Shortlist</a><a href="#contact">Contact</a>
-</nav></div></header>
+<nav id="nav" aria-label="Main">
+<div class="dd" id="dd"><button class="ddbtn" id="ddbtn" aria-expanded="false" aria-haspopup="true" aria-controls="ddmenu">Explore <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+<div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>30 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>10 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>10 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
+<a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a>
+</nav>
+<div class="hact"><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><a href="#contact" class="btn sm htalk">Talk to Nick</a></div></div></header>
+<nav class="tabbar" id="tabbar" aria-label="App"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg><span>Home</span></a><a href="#explore"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span></a><a href="#match"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.3 5 5.2.6-3.9 3.6 1.1 5.3L12 15.4 7.3 18l1.1-5.3L4.5 9.1l5.2-.6z"/></svg><span>Match</span></a><a href="#saved" class="tsave"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span>Shortlist</span><i class="cnt" hidden></i></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg><span>Nick</span></a></nav>
 <main id="app"><div class="loading">Loading your Colorado guide…</div></main>
 <footer class="band"><div class="wrap">
 <div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a> · <a href="n/">All 50 neighborhood pages</a> · <a href="privacy.html">Privacy</a></div>
@@ -201,7 +237,7 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const app=$('#app');
 let G=null,R=null,M=null,edits={},notes={},isOwner=false,db=null;
-const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}if(k==='ng-saved'&&window.updCnt)setTimeout(window.updCnt,0)}};
 let saved=store.get('ng-saved',[]);
 const FREE=['cherry-creek','washington-park','highland-lohi','boulder','golden','vail'];
 const PRICE=()=>window.GUIDE_PRICE||'$4.99';
@@ -672,10 +708,21 @@ function matchResults(k){
   <p class="small muted" style="margin-top:16px">${esc(m.note)}</p></div></section>`;
 }
 
+function exploreView(){
+  const c=[['denver','Denver neighborhoods','30 neighborhoods, from Cherry Creek to RiNo.','cherry-creek'],['metro','Metro & Front Range','10 towns, from Boulder to Castle Rock.','boulder'],['mountains','Mountain towns','10 mountain towns, from Vail to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park']];
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Explore</div><h1>Explore Colorado</h1><p class="lede">Fifty places I know well. Where do you want to start?</p>
+  <div class="exgrid">${c.map(x=>`<a class="excard" href="#${x[0]}"><img src="img/n/${x[3]}-s.jpg" alt="" loading="lazy"><div><h3>${esc(x[1])}</h3><p class="muted">${esc(x[2])}</p></div></a>`).join('')}</div></div></section>`;
+}
+window.updCnt=updCnt;function updCnt(){const n=(store.get('ng-saved',[])||[]).length;document.querySelectorAll('.cnt').forEach(c=>{c.hidden=!n;c.textContent=n})}
 function route(){
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h||(h.startsWith('p-')&&a.getAttribute('href')==='#'+P(h.slice(2))?.section)));
+  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match');
+  document.querySelectorAll('#nav>a,.hsave').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
+  document.querySelectorAll('.ddmenu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec));
+  const db=document.getElementById('ddbtn');if(db)db.classList.toggle('on',exp);
+  document.querySelectorAll('#tabbar a').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='explore'&&exp)||(t==='match'&&mt))});
+  document.getElementById('dd')?.classList.remove('open');document.getElementById('ddbtn')?.setAttribute('aria-expanded','false');updCnt();
   if(h.startsWith('p-')){app.innerHTML=profile(h.slice(2));advPanel(h.slice(2))}
   else if(SEC[h]){app.innerHTML=section(h);renderList(h);$('#q').oninput=()=>renderList(h);$('#sorts')?.addEventListener('click',e=>{const b=e.target.closest('[data-sort]');if(!b)return;$('#sorts .on').classList.remove('on');b.classList.add('on');renderList(h)})}
   else if(h==='living'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Living in Colorado</h1><p class="lede">Pickleball, golf, running clubs and ski days, plus climate, schools, food, music, shopping and the year’s events for Denver and Boulder.</p>${paywall('Living in Colorado')}</div></section>`}
@@ -691,6 +738,7 @@ function route(){
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email to Nick.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
   else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Colorado Neighborhood Guide app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
+  else if(h==='explore'){app.innerHTML=exploreView()}
   else if(h==='match'){app.innerHTML=matchHub()}
   else if(h.startsWith('match-')){app.innerHTML=matchView(h.slice(6))}
   else if(h==='settings'){app.innerHTML=settingsView();markIcon();alerts()}
@@ -702,7 +750,10 @@ function route(){
   track('/'+h);
 }
 
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const dd=document.getElementById('dd');if(dd?.classList.contains('open')){dd.classList.remove('open');document.getElementById('ddbtn').setAttribute('aria-expanded','false');document.getElementById('ddbtn').focus()}}});
 document.addEventListener('click',async e=>{
+  const ddb=e.target.closest('#ddbtn'),dd=document.getElementById('dd');if(ddb){const o=!dd.classList.contains('open');dd.classList.toggle('open',o);ddb.setAttribute('aria-expanded',o);return}
+  if(dd&&!e.target.closest('#dd'))dd.classList.remove('open');
   const mo=e.target.closest('[data-mxopt]');if(mo){const k=mo.dataset.mx,m=MX[k],st=mstate[k],q=m.questions[st.step],v=mo.dataset.mxopt;
     if(q.type==='multi'){let a=st.a[q.k]||[];a=a.includes(v)?a.filter(x=>x!==v):(a.length<(q.max||3)?[...a,v]:a);st.a[q.k]=a;store.set('ng-mx',mstate);app.innerHTML=matchView(k);return}
     st.a[q.k]=v;st.more=false;st.step++;if(st.step===1)track('mx-'+k+'-start',1);if(st.step>=m.questions.length)track('mx-'+k+'-complete',1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
