@@ -230,6 +230,29 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .legal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;flex-basis:100%;padding-top:4px}
 .legal a{color:var(--soft)}.legal .eho{width:28px;height:28px;color:var(--soft);flex:none}.legal .ehot{display:flex;align-items:center;gap:8px}
 .mpanel .legalp{margin-top:auto;padding-top:26px;font-size:13px;display:flex;flex-wrap:wrap;gap:6px 14px}.mpanel .legalp a{font-family:inherit;font-size:13px;color:var(--soft);padding:0}
+
+/* v1.0 film hero + Colorado color */
+:root{--gold:light-dark(#c98a1b,#f2c062);--glacier:light-dark(#2f74b5,#7fb6e6);--pine:light-dark(#2f6b4f,#7cc3a0);--plum:light-dark(#7a3f74,#d79bd0);--sunset:linear-gradient(120deg,#e8603c 0%,#f0a04b 55%,#f4c868 100%)}
+.hero.film{background:#0e1726;min-height:min(86svh,820px);display:flex;align-items:flex-end}
+.hero.film .wrap{width:100%;max-width:1360px;margin:0 auto;padding:clamp(120px,22vh,220px) max(4vw,20px) clamp(40px,7vh,72px);gap:16px}
+.film-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.film-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,16,30,.35) 0%,rgba(9,16,30,0) 30%,rgba(9,16,30,.55) 62%,rgba(9,16,30,.92) 100%)}
+.hero.film h1{color:#fff;font-size:clamp(46px,8.5vw,96px);line-height:.98;max-width:12ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero.film p{color:rgba(255,255,255,.9)}.hero.film .sig{color:#f6d38a}
+.eyebrow{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#f6c46a!important}
+.btn.hot{background:var(--sunset);border:0;color:#fff;box-shadow:0 8px 24px rgba(232,96,60,.35)}
+.btn.glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+@media (prefers-reduced-motion:reduce){.film-v{display:none}.hero.film{background:#0e1726 url(img/film/poster.jpg) center/cover}}
+.stat{border-top:3px solid var(--c,var(--coral))}.stat:nth-child(2){--c:var(--gold)}.stat:nth-child(3){--c:var(--glacier)}.stat:nth-child(4){--c:var(--pine)}
+.quizband{background:var(--sunset);border:0;color:#fff}.quizband h2{color:#fff}.quizband .muted{color:rgba(255,255,255,.92)!important}.quizband .btn{background:#fff;color:#16233a;border-color:#fff}
+.explore a{border-left:5px solid var(--c,var(--coral))}.explore a:nth-child(1){--c:var(--coral)}.explore a:nth-child(2){--c:var(--gold)}.explore a:nth-child(3){--c:var(--glacier)}.explore a:nth-child(4){--c:var(--pine)}
+.mxcard.ph{position:relative;overflow:hidden;min-height:230px;justify-content:flex-end;color:#fff;border:0;background:#16233a}
+.mxcard.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.mxcard.ph:hover img{transform:scale(1.05)}
+.mxcard.ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,14,26,.05) 0%,rgba(8,14,26,.35) 35%,color-mix(in srgb,var(--c) 45%,rgba(8,14,26,.9)) 100%)}
+.mxcard.ph>*:not(img){position:relative;z-index:1}.mxcard.ph h3{color:#fff;font-size:28px}.mxcard.ph p{color:rgba(255,255,255,.9)!important;flex:0}
+.mxcard.ph .mxgo{display:inline-flex;align-self:flex-start;background:#fff;color:#16233a;padding:6px 12px;border-radius:99px}
+.mxcard.ph .tag{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:99px;background:var(--c);color:#fff}
 </style>
 </head>
 <body>
@@ -333,12 +356,13 @@ function card(p){
 
 function home(){
   const ms=M.metro,S=sky();window._phase=S.k;
-  return `<section class="hero ${S.cls}" style="background:${S.bg}"><div class="wrap">
+  return `<section class="hero film"><video class="film-v" autoplay muted loop playsinline preload="auto" poster="img/film/poster.jpg" aria-hidden="true"><source src="img/film/opening.mp4" type="video/mp4"></video><div class="film-shade"></div><div class="wrap">
+  <p class="eyebrow">Nick Curates · Colorado</p>
   <h1>Welcome to my Colorado</h1>
   <p style="max-width:52ch">${esc(G.welcome||G.note[0])}</p>
   <p class="sig">Nick Bruce</p>
-  <div class="btns"><a class="btn" href="#denver">Explore Denver</a><a class="btn ghost" href="#quiz">Find my neighborhood match</a></div>
-  </div>${scene(S)}</section>
+  <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#denver">Explore Denver</a></div>
+  </div></section>
   <section class="band"><div class="wrap">
   <div class="sec-head"><div><h2>The market right now</h2><p class="muted" style="margin:8px 0 0">${esc(ms.label)}, ${esc(ms.period)}. ${esc(ms.takeaway)}</p></div><a class="btn ghost sm" href="#market">Full market update</a></div>
   <div class="stats">${ms.stats.slice(0,4).map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
@@ -700,9 +724,10 @@ function mxScore(m,a){
   }).filter(Boolean).sort((x,y)=>y.s-x.s||x.it.name.localeCompare(y.it.name));
 }
 function matchHub(){
-  const cards=[{k:'quiz',t:'Find my neighborhood',d:'Five questions, three Colorado neighborhoods I’d show you first.',ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];
+  const PH={quiz:['img/n/cherry-creek.jpg','var(--gold)','Neighborhoods'],ski:['img/film/ski.jpg','var(--glacier)','Ski & snowboard'],trails:['img/film/trails.jpg','var(--pine)','Trails'],eat:['img/film/eat.jpg','var(--coral)','Restaurants'],lounge:['img/film/lounge.jpg','var(--plum)','Lounges']};
+  const cards=[{k:'quiz',p:'quiz',t:'Find my neighborhood',d:'Five questions, three Colorado neighborhoods I’d show you first.',ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, personal picks. Choose what you’re looking for.</p>
-  <div class="mxhub">${cards.map(c=>`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`).join('')}</div></div></section>`;
+  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="tag">${PH[c.p][2]}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div></div></section>`;
 }
 function matchView(k){
   const m=MX[k];if(!m)return matchHub();
