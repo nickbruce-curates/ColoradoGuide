@@ -679,7 +679,7 @@ async function sendLead(source,d){
 async function shareList(){
   const v=store.get('ng-visit',{});const names=saved.map(i=>P(i)?.name).filter(Boolean);
   const text=`My Colorado shortlist from Nick Bruce’s guide:\n${names.map(n=>'• '+n).join('\n')||'(none yet)'}${v.revisit?`\n\nPlaces to revisit: ${v.revisit}`:''}${v.questions?`\nQuestions: ${v.questions}`:''}`;
-  const url='https://guide.nicksellsdenver.com/';
+  const url='https://nickcurates.com/';
   try{if(navigator.share){await navigator.share({title:'My Colorado shortlist',text,url});track('share-shortlist',1);return}}catch(e){if(e?.name==='AbortError')return}
   try{await navigator.clipboard.writeText(text+'\n'+url);toast('Copied. Paste it anywhere to share.')}catch(e){toast('Sharing isn’t available here.')}
 }
@@ -848,7 +848,7 @@ setInterval(()=>{try{if(((location.hash||'#home')==='#home')&&sky().k!==window._
 async function boot(){
   try{
     const native=!!window.Capacitor?.isNativePlatform?.();
-    const LIVE='https://guide.nicksellsdenver.com/';
+    const LIVE='https://nickcurates.com/';
     const get=u=>(native?fetch(LIVE+u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}).catch(()=>fetch(u).then(x=>x.json())):fetch(u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw new Error(u);return x.json()}));
     const [g,r,m]=await Promise.all(['data/guide.json','data/relocation.json','data/market.json'].map(get));
     G=g;R=r;M=m;

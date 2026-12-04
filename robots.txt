@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://guide.nicksellsdenver.com/sitemap.xml
+Sitemap: https://nickcurates.com/sitemap.xml

@@ -9,7 +9,7 @@ Nick Bruce's client guide as an installable web app (adds to iPhone and Android 
 
 ## Hosting
 Serve this folder as a static site over HTTPS (GitHub Pages, Netlify or any web host).
-Planned address: https://guide.nicksellsdenver.com
+Planned address: https://nickcurates.com
 
 ## Updating
 Only the files in data/ change week to week. The app always loads the newest data and keeps a copy for offline use.
