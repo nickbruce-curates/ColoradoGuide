@@ -1,0 +1,2641 @@
+{
+"version": "2026-12-03",
+"order": [
+"ski",
+"trails",
+"eat",
+"lounge"
+],
+"ski": {
+"title": "Find my mountain",
+"emoji": "Ski & snowboard",
+"intro": "Four quick questions and I’ll match you with the Colorado mountains I’d point you to first.",
+"cta": "Want help planning a ski weekend, or a place near the lifts? I’m happy to help.",
+"note": "Pass access is for the 2026/27 season and can change, so confirm on the resort or pass website. Drive times are from central Denver without traffic.",
+"mapq": "ski resort Colorado",
+"questions": [
+{
+"k": "level",
+"t": "How do you ride?",
+"type": "ord",
+"w": 5,
+"near": 0,
+"o": [
+[
+"1",
+"New to skiing or riding",
+"Great for beginners"
+],
+[
+"2",
+"Comfortable on blue runs",
+"Lots of cruisers"
+],
+[
+"3",
+"Advanced, blacks and bumps",
+"Big advanced terrain"
+],
+[
+"4",
+"Expert, steeps, bowls and trees",
+"Serious expert terrain"
+]
+]
+},
+{
+"k": "pass",
+"t": "Which pass do you have?",
+"type": "tag",
+"w": 4,
+"o": [
+[
+"epic",
+"Epic",
+"On your Epic Pass"
+],
+[
+"ikon",
+"Ikon",
+"On your Ikon Pass"
+],
+[
+"indy",
+"Indy",
+"On the Indy Pass"
+],
+[
+"any",
+"No pass yet",
+""
+]
+]
+},
+{
+"k": "drive",
+"t": "How far will you go?",
+"type": "ord",
+"mode": "max",
+"w": 3,
+"o": [
+[
+"1",
+"Day trip, about an hour",
+"Easy day trip"
+],
+[
+"2",
+"Up to two hours",
+"Within two hours"
+],
+[
+"3",
+"A weekend away",
+"Weekend distance"
+],
+[
+"4",
+"A big ski vacation",
+"Worth the trip"
+]
+]
+},
+{
+"k": "vibe",
+"t": "What else matters?",
+"sub": "Pick up to two.",
+"type": "multi",
+"max": 2,
+"w": 2,
+"o": [
+[
+"town",
+"A lively town and après",
+"Lively town and après"
+],
+[
+"lux",
+"Luxury and polish",
+"Luxury feel"
+],
+[
+"local",
+"Local and no frills",
+"Local, no frills"
+],
+[
+"park",
+"Terrain parks",
+"Strong terrain parks"
+],
+[
+"quiet",
+"Smaller crowds",
+"Smaller crowds"
+],
+[
+"nocar",
+"Getting there without a car",
+"No car needed"
+]
+]
+}
+],
+"items": [
+{
+"id": "loveland",
+"name": "Loveland Ski Area",
+"area": "I-70, near the Eisenhower Tunnel",
+"note": "The closest big mountain off I-70, often open early and late, with real high-alpine terrain and no fuss.",
+"tags": [
+"indy",
+"local"
+],
+"url": "https://skiloveland.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "abasin",
+"name": "Arapahoe Basin",
+"area": "Summit County",
+"note": "Steep, high terrain and one of the longest seasons in Colorado. Unlimited on Ikon and Ikon Base this season.",
+"tags": [
+"ikon",
+"local"
+],
+"url": "https://www.arapahoebasin.com",
+"ord": {
+"level": [
+3,
+4
+],
+"drive": [
+1,
+2
+]
+}
+},
+{
+"id": "keystone",
+"name": "Keystone",
+"area": "Summit County",
+"note": "Easy cruisers, a big terrain park and night skiing, about 90 minutes from Denver.",
+"tags": [
+"epic",
+"park"
+],
+"url": "https://www.keystoneresort.com",
+"ord": {
+"level": [
+1,
+3
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "breck",
+"name": "Breckenridge",
+"area": "Summit County",
+"note": "Historic Main Street, high bowls and some of the best parks in the state. The liveliest town close to Denver.",
+"tags": [
+"epic",
+"town",
+"park"
+],
+"url": "https://www.breckenridge.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "copper",
+"name": "Copper Mountain",
+"area": "Summit County",
+"note": "Terrain that naturally sorts itself from easy to expert, plus Woodward for park riders.",
+"tags": [
+"ikon",
+"park"
+],
+"url": "https://www.coppercolorado.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "winterpark",
+"name": "Winter Park",
+"area": "Grand County",
+"note": "Big terrain from groomers to Mary Jane bumps, and the Winter Park Express train from Union Station on select weekends.",
+"tags": [
+"ikon",
+"park",
+"nocar"
+],
+"url": "https://www.winterparkresort.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "eldora",
+"name": "Eldora",
+"area": "Above Nederland, west of Boulder",
+"note": "A small, local hill about 30 minutes from Boulder. Great for quick sessions and learning.",
+"tags": [
+"ikon",
+"local",
+"quiet"
+],
+"url": "https://www.eldora.com",
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "echo",
+"name": "Echo Mountain",
+"area": "Off I-70 above Idaho Springs",
+"note": "The closest hill to Denver, small and focused on terrain parks and night riding.",
+"tags": [
+"indy",
+"park",
+"local",
+"quiet"
+],
+"url": "https://echomntn.com",
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "vail",
+"name": "Vail",
+"area": "Vail Valley",
+"note": "Legendary back bowls, Blue Sky Basin and a European style village. The classic destination weekend.",
+"tags": [
+"epic",
+"town",
+"lux"
+],
+"url": "https://www.vail.com",
+"ord": {
+"level": [
+2,
+4
+],
+"drive": [
+3,
+3
+]
+}
+},
+{
+"id": "beaver",
+"name": "Beaver Creek",
+"area": "Vail Valley",
+"note": "Polished and family-friendly, with groomed cruisers, fewer crowds than Vail and warm cookies at 3pm.",
+"tags": [
+"epic",
+"lux",
+"quiet"
+],
+"url": "https://www.beavercreek.com",
+"ord": {
+"level": [
+1,
+3
+],
+"drive": [
+3,
+3
+]
+}
+},
+{
+"id": "cooper",
+"name": "Ski Cooper",
+"area": "Near Leadville",
+"note": "Uncrowded, affordable and relaxed, with gentle terrain and a true old Colorado feel.",
+"tags": [
+"local",
+"quiet"
+],
+"url": "https://www.skicooper.com",
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+3,
+3
+]
+}
+},
+{
+"id": "steamboat",
+"name": "Steamboat",
+"area": "Steamboat Springs",
+"note": "Famous tree skiing and a real western ski town. Unlimited on the full Ikon, five days on Ikon Base.",
+"tags": [
+"ikon",
+"town"
+],
+"url": "https://www.steamboat.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+3,
+4
+]
+}
+},
+{
+"id": "aspen",
+"name": "Aspen Snowmass",
+"area": "Aspen",
+"note": "Four mountains, from easygoing Buttermilk to expert Highlands, with Aspen’s dining and nightlife. Limited days on Ikon.",
+"tags": [
+"ikon",
+"town",
+"lux"
+],
+"url": "https://www.aspensnowmass.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+4,
+4
+]
+}
+},
+{
+"id": "crestedbutte",
+"name": "Crested Butte",
+"area": "Gunnison Valley",
+"note": "Some of the steepest lift-served terrain in Colorado and a colorful, laid-back town.",
+"tags": [
+"epic",
+"town",
+"quiet"
+],
+"url": "https://www.skicb.com",
+"ord": {
+"level": [
+2,
+4
+],
+"drive": [
+4,
+4
+]
+}
+},
+{
+"id": "telluride",
+"name": "Telluride",
+"area": "San Juan Mountains",
+"note": "Dramatic box canyon, expert steeps and a free gondola between town and Mountain Village. Limited days on Epic.",
+"tags": [
+"epic",
+"town",
+"lux",
+"quiet"
+],
+"url": "https://www.tellurideskiresort.com",
+"ord": {
+"level": [
+2,
+4
+],
+"drive": [
+4,
+4
+]
+}
+},
+{
+"id": "monarch",
+"name": "Monarch Mountain",
+"area": "Near Salida",
+"note": "Natural snow, no crowds and an independent, local spirit.",
+"tags": [
+"local",
+"quiet"
+],
+"url": "https://skimonarch.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+3,
+4
+]
+}
+},
+{
+"id": "sunlight",
+"name": "Sunlight Mountain",
+"area": "Near Glenwood Springs",
+"note": "Affordable, friendly and on the Indy Pass. Pair it with the Glenwood hot springs.",
+"tags": [
+"indy",
+"local",
+"quiet"
+],
+"url": "https://sunlightmtn.com",
+"ord": {
+"level": [
+1,
+4
+],
+"drive": [
+4,
+4
+]
+}
+}
+]
+},
+"trails": {
+"title": "Find my trail",
+"emoji": "Trails",
+"intro": "Hike, run or ride. Four quick questions and I’ll match you with trails worth your time.",
+"cta": "Want to live closer to trails like these? I can show you neighborhoods where they’re part of everyday life.",
+"note": "Conditions, permits, parking and dog rules change by season and agency. Check the land manager’s page before you go, and carry water and layers.",
+"mapq": "trailhead Colorado",
+"questions": [
+{
+"k": "act",
+"t": "What are you in the mood for?",
+"type": "tag",
+"w": 5,
+"req": true,
+"o": [
+[
+"hike",
+"A hike",
+"Great hike"
+],
+[
+"run",
+"A run",
+"Good for running"
+],
+[
+"ride",
+"A paved or easy ride",
+"Easy riding"
+],
+[
+"mtb",
+"Mountain biking",
+"Mountain bike trails"
+]
+]
+},
+{
+"k": "level",
+"t": "How hard do you want it?",
+"type": "ord",
+"w": 3,
+"o": [
+[
+"1",
+"Easy and relaxed",
+"Easy going"
+],
+[
+"2",
+"A solid workout",
+"Moderate effort"
+],
+[
+"3",
+"Challenge me",
+"A real challenge"
+]
+]
+},
+{
+"k": "drive",
+"t": "How far will you go?",
+"type": "ord",
+"mode": "max",
+"w": 3,
+"o": [
+[
+"1",
+"Stay in town",
+"Right in town"
+],
+[
+"2",
+"Under 45 minutes",
+"Close to Denver"
+],
+[
+"3",
+"Up to 90 minutes",
+"Worth the drive"
+],
+[
+"4",
+"Make a day of it",
+"A full day out"
+]
+]
+},
+{
+"k": "view",
+"t": "What do you want to see?",
+"sub": "Pick up to two.",
+"type": "multi",
+"max": 2,
+"w": 2,
+"o": [
+[
+"mtn",
+"Mountain views",
+"Mountain views"
+],
+[
+"red",
+"Red rocks",
+"Red rock scenery"
+],
+[
+"water",
+"Lakes and creeks",
+"Water along the way"
+],
+[
+"alpine",
+"Alpine lakes and wildflowers",
+"Alpine scenery"
+],
+[
+"city",
+"City skyline",
+"Skyline views"
+],
+[
+"canyon",
+"Canyons",
+"Canyon scenery"
+]
+]
+}
+],
+"items": [
+{
+"id": "cherrycreek",
+"name": "Cherry Creek Trail",
+"area": "Denver, Glendale to Confluence Park",
+"note": "A paved creekside path through the heart of the city, perfect for long runs and easy rides.",
+"tags": [
+"run",
+"ride",
+"water",
+"city"
+],
+"ord": {
+"level": [
+1,
+1
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "platte",
+"name": "South Platte River Trail",
+"area": "Denver",
+"note": "A long paved river trail linking parks and neighborhoods across the metro.",
+"tags": [
+"run",
+"ride",
+"water",
+"city"
+],
+"ord": {
+"level": [
+1,
+1
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "washpark",
+"name": "Washington Park loop",
+"area": "Washington Park, Denver",
+"note": "About two and a half miles around lakes and flower gardens. Denver’s favorite running loop.",
+"tags": [
+"run",
+"water",
+"city"
+],
+"ord": {
+"level": [
+1,
+1
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "sloans",
+"name": "Sloan’s Lake loop",
+"area": "Sloan’s Lake, Denver",
+"note": "A flat loop around Denver’s largest lake, with mountain views to the west and skyline views to the east.",
+"tags": [
+"run",
+"ride",
+"water",
+"city",
+"mtn"
+],
+"ord": {
+"level": [
+1,
+1
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "highline",
+"name": "High Line Canal Trail",
+"area": "Across the south and east metro",
+"note": "A long, mostly gravel and paved trail under big cottonwoods. Easy miles for runs and rides.",
+"tags": [
+"run",
+"ride",
+"water"
+],
+"ord": {
+"level": [
+1,
+1
+],
+"drive": [
+1,
+1
+]
+}
+},
+{
+"id": "redrocks",
+"name": "Red Rocks Trading Post Trail",
+"area": "Red Rocks Park, Morrison",
+"note": "A short loop through towering red sandstone around the amphitheatre.",
+"tags": [
+"hike",
+"run",
+"red"
+],
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "falcon",
+"name": "Mount Falcon",
+"area": "Mount Falcon Park, Morrison",
+"note": "Climb to castle ruins and big views of Red Rocks and the plains.",
+"tags": [
+"hike",
+"run",
+"mtb",
+"mtn",
+"red"
+],
+"ord": {
+"level": [
+2,
+3
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "matthews",
+"name": "Matthews/Winters Park",
+"area": "Morrison",
+"note": "Rolling foothills singletrack with views of Red Rocks and Dakota Ridge.",
+"tags": [
+"hike",
+"run",
+"mtb",
+"red",
+"mtn"
+],
+"ord": {
+"level": [
+2,
+2
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "lair",
+"name": "Lair o’ the Bear",
+"area": "Bear Creek Canyon, near Idledale",
+"note": "A gentle trail along Bear Creek, shady and easygoing.",
+"tags": [
+"hike",
+"run",
+"mtb",
+"water",
+"canyon"
+],
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "greenmtn",
+"name": "Green Mountain",
+"area": "William F. Hayden Park, Lakewood",
+"note": "Open, rolling trails with wide views of downtown and the Front Range.",
+"tags": [
+"hike",
+"run",
+"mtb",
+"city",
+"mtn"
+],
+"ord": {
+"level": [
+2,
+2
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "northtable",
+"name": "North Table Mountain",
+"area": "Golden",
+"note": "Mesa-top trails with views over Golden and the foothills.",
+"tags": [
+"hike",
+"run",
+"mtb",
+"mtn"
+],
+"ord": {
+"level": [
+2,
+3
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "apex",
+"name": "Apex Park",
+"area": "Golden",
+"note": "Technical, rocky climbing for strong mountain bikers and trail runners.",
+"tags": [
+"mtb",
+"run",
+"hike",
+"mtn",
+"canyon"
+],
+"ord": {
+"level": [
+3,
+3
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "waterton",
+"name": "Waterton Canyon",
+"area": "Southwest of Littleton",
+"note": "A wide, gentle road along the South Platte where bighorn sheep are often spotted.",
+"tags": [
+"hike",
+"run",
+"ride",
+"water",
+"canyon"
+],
+"ord": {
+"level": [
+1,
+1
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "roxborough",
+"name": "Roxborough State Park",
+"area": "South of Littleton",
+"note": "Dramatic red rock fins on easy to moderate hiking trails.",
+"tags": [
+"hike",
+"red"
+],
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "castlewood",
+"name": "Castlewood Canyon State Park",
+"area": "Near Franktown",
+"note": "A canyon of creek, cliffs and the ruins of an old dam on the plains.",
+"tags": [
+"hike",
+"canyon",
+"water"
+],
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+2,
+3
+]
+}
+},
+{
+"id": "chautauqua",
+"name": "Chautauqua and Royal Arch",
+"area": "Chautauqua Park, Boulder",
+"note": "Steep climbing right under the Flatirons to a natural stone arch.",
+"tags": [
+"hike",
+"mtn"
+],
+"ord": {
+"level": [
+2,
+3
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "sanitas",
+"name": "Mount Sanitas",
+"area": "Boulder",
+"note": "A steep, rocky climb with sweeping views of Boulder and the plains. A local favorite workout.",
+"tags": [
+"hike",
+"run",
+"mtn",
+"city"
+],
+"ord": {
+"level": [
+3,
+3
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "bouldercreek",
+"name": "Boulder Creek Path",
+"area": "Boulder",
+"note": "A paved path along Boulder Creek from the canyon mouth through town.",
+"tags": [
+"run",
+"ride",
+"water"
+],
+"ord": {
+"level": [
+1,
+1
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "marshall",
+"name": "Marshall Mesa",
+"area": "South Boulder",
+"note": "Easy, flowy trails with classic Flatirons views.",
+"tags": [
+"hike",
+"run",
+"mtb",
+"mtn"
+],
+"ord": {
+"level": [
+1,
+2
+],
+"drive": [
+2,
+2
+]
+}
+},
+{
+"id": "betasso",
+"name": "Betasso Preserve",
+"area": "Boulder Canyon",
+"note": "Fun, flowing loops in the pines above Boulder Canyon.",
+"tags": [
+"mtb",
+"run",
+"hike",
+"canyon",
+"mtn"
+],
+"ord": {
+"level": [
+2,
+2
+],
+"drive": [
+2,
+3
+]
+}
+},
+{
+"id": "walker",
+"name": "Walker Ranch Loop",
+"area": "West of Boulder",
+"note": "A demanding loop with a steep canyon descent to South Boulder Creek.",
+"tags": [
+"mtb",
+"hike",
+"run",
+"canyon",
+"water"
+],
+"ord": {
+"level": [
+3,
+3
+],
+"drive": [
+3,
+3
+]
+}
+},
+{
+"id": "herman",
+"name": "Herman Gulch",
+"area": "I-70, near Bakerville",
+"note": "A steady climb through wildflower meadows to an alpine lake.",
+"tags": [
+"hike",
+"alpine",
+"mtn"
+],
+"ord": {
+"level": [
+2,
+3
+],
+"drive": [
+3,
+3
+]
+}
+},
+{
+"id": "stmarys",
+"name": "St. Mary’s Glacier",
+"area": "Near Idaho Springs",
+"note": "A short, steep hike to an alpine lake and a year-round snowfield.",
+"tags": [
+"hike",
+"alpine"
+],
+"ord": {
+"level": [
+2,
+2
+],
+"drive": [
+3,
+3
+]
+}
+},
+{
+"id": "bierstadt",
+"name": "Mount Bierstadt",
+"area": "Guanella Pass",
+"note": "One of the most popular 14,000-foot peaks. Start early and watch for afternoon storms.",
+"tags": [
+"hike",
+"alpine",
+"mtn"
+],
+"ord": {
+"level": [
+3,
+3
+],
+"drive": [
+3,
+3
+]
+}
+},
+{
+"id": "quandary",
+"name": "Quandary Peak",
+"area": "Near Breckenridge",
+"note": "A classic Summit County 14er with huge views. Check parking and shuttle rules first.",
+"tags": [
+"hike",
+"alpine",
+"mtn"
+],
+"ord": {
+"level": [
+3,
+3
+],
+"drive": [
+3,
+4
+]
+}
+},
+{
+"id": "hanging",
+"name": "Hanging Lake",
+"area": "Glenwood Canyon",
+"note": "A short, steep climb to a turquoise lake and waterfalls. A permit is required.",
+"tags": [
+"hike",
+"water",
+"canyon"
+],
+"ord": {
+"level": [
+2,
+2
+],
+"drive": [
+4,
+4
+]
+}
+},
+{
+"id": "maroon",
+"name": "Maroon Bells",
+"area": "Near Aspen",
+"note": "Colorado’s most photographed peaks above Maroon Lake. Reserve parking or the shuttle in season.",
+"tags": [
+"hike",
+"alpine",
+"water",
+"mtn"
+],
+"ord": {
+"level": [
+1,
+3
+],
+"drive": [
+4,
+4
+]
+}
+}
+]
+},
+"eat": {
+"title": "Find my table",
+"emoji": "Restaurants",
+"intro": "Tell me the night you’re planning and I’ll pick three tables I’d send you to.",
+"cta": "Love the food scene? I can show you the neighborhoods where these places are your neighbors.",
+"note": "Restaurants change hours and menus often. Check before you go, and book ahead for weekends.",
+"mapq": "restaurant",
+"questions": [
+{
+"k": "city",
+"t": "Where are you eating?",
+"type": "tag",
+"w": 4,
+"req": true,
+"o": [
+[
+"denver",
+"Denver",
+"In Denver"
+],
+[
+"boulder",
+"Boulder",
+"In Boulder"
+],
+[
+"any",
+"Either one",
+""
+]
+]
+},
+{
+"k": "occ",
+"t": "What’s the occasion?",
+"type": "tag",
+"w": 4,
+"o": [
+[
+"date",
+"Date night",
+"Great date spot"
+],
+[
+"celebrate",
+"A celebration",
+"Made for celebrating"
+],
+[
+"business",
+"A business dinner",
+"Good for business"
+],
+[
+"brunch",
+"Brunch",
+"Brunch favorite"
+],
+[
+"casual",
+"A casual night",
+"Easygoing"
+],
+[
+"groups",
+"A group of friends",
+"Great with a group"
+]
+]
+},
+{
+"k": "food",
+"t": "What sounds good?",
+"sub": "Pick up to two.",
+"type": "multi",
+"max": 2,
+"w": 3,
+"o": [
+[
+"steak",
+"Steak",
+"Steak"
+],
+[
+"italian",
+"Italian or pizza",
+"Italian"
+],
+[
+"asian",
+"Japanese or Asian",
+"Asian"
+],
+[
+"seafood",
+"Seafood",
+"Seafood"
+],
+[
+"mexican",
+"Mexican",
+"Mexican"
+],
+[
+"bbq",
+"Barbecue",
+"Barbecue"
+],
+[
+"brunchfood",
+"Breakfast",
+"Breakfast"
+],
+[
+"anyfood",
+"Surprise me",
+""
+]
+]
+},
+{
+"k": "price",
+"t": "What budget?",
+"type": "ord",
+"w": 2,
+"o": [
+[
+"1",
+"$ Easy on the wallet",
+"Easy on the wallet"
+],
+[
+"2",
+"$$ Moderate",
+"Moderately priced"
+],
+[
+"3",
+"$$$ Worth it",
+"Worth the splurge"
+],
+[
+"4",
+"$$$$ Go all out",
+"An all-out night"
+]
+]
+}
+],
+"items": [
+{
+"id": "snooze",
+"name": "Snooze, an A.M. Eatery",
+"area": "Several Denver locations",
+"note": "Creative pancakes and benedicts. Expect a weekend line.",
+"tags": [
+"denver",
+"brunch",
+"brunchfood",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "biscuit",
+"name": "The Denver Biscuit Company",
+"area": "Several Denver locations",
+"note": "Huge biscuit sandwiches, a Denver brunch rite of passage.",
+"tags": [
+"denver",
+"brunch",
+"brunchfood",
+"casual"
+],
+"ord": {
+"price": [
+1,
+1
+]
+}
+},
+{
+"id": "tavernetta",
+"name": "Tavernetta",
+"area": "Union Station",
+"note": "Polished Italian with handmade pasta, steps from Union Station.",
+"tags": [
+"denver",
+"italian",
+"date",
+"business",
+"celebrate"
+],
+"ord": {
+"price": [
+3,
+4
+]
+}
+},
+{
+"id": "coperta",
+"name": "Coperta",
+"area": "Uptown",
+"note": "Roman and Southern Italian cooking in a warm, buzzy room.",
+"tags": [
+"denver",
+"italian",
+"date",
+"casual"
+],
+"ord": {
+"price": [
+2,
+3
+]
+}
+},
+{
+"id": "bardough",
+"name": "Bar Dough",
+"area": "Highland",
+"note": "Wood-fired pizza and pasta with a lively Highland patio.",
+"tags": [
+"denver",
+"italian",
+"date",
+"groups",
+"casual"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "carmines",
+"name": "Carmine’s Italian Restaurant",
+"area": "Denver",
+"note": "Big family-style platters made for sharing with a crowd.",
+"tags": [
+"denver",
+"italian",
+"groups",
+"celebrate"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "capitalgrille",
+"name": "The Capital Grille",
+"area": "LoDo",
+"note": "Dry-aged steaks and a classic, polished room for business.",
+"tags": [
+"denver",
+"steak",
+"business",
+"celebrate"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "shanahans",
+"name": "Shanahan’s Steakhouse",
+"area": "Denver Tech Center",
+"note": "A big, celebratory steakhouse with a serious wine list.",
+"tags": [
+"denver",
+"steak",
+"business",
+"celebrate"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "elways",
+"name": "Elway’s Downtown",
+"area": "Ritz-Carlton, Downtown",
+"note": "A sleek downtown steakhouse inside the Ritz-Carlton.",
+"tags": [
+"denver",
+"steak",
+"business",
+"date",
+"celebrate"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "edge",
+"name": "EDGE Restaurant & Bar",
+"area": "Four Seasons, Downtown",
+"note": "Modern steakhouse at the Four Seasons, great for a polished dinner.",
+"tags": [
+"denver",
+"steak",
+"business",
+"date"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "fogo",
+"name": "Fogo de Chão",
+"area": "Downtown",
+"note": "Brazilian churrascaria with tableside carved meats. Fun for groups.",
+"tags": [
+"denver",
+"steak",
+"groups",
+"celebrate"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "matsuhisa",
+"name": "Matsuhisa",
+"area": "Cherry Creek",
+"note": "Nobu Matsuhisa’s signature Japanese cooking in Cherry Creek.",
+"tags": [
+"denver",
+"asian",
+"seafood",
+"date",
+"celebrate"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "uchi",
+"name": "Uchi",
+"area": "RiNo",
+"note": "Inventive Japanese small plates and sushi from Austin’s acclaimed team.",
+"tags": [
+"denver",
+"asian",
+"seafood",
+"date",
+"celebrate"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "hopalley",
+"name": "Hop Alley",
+"area": "RiNo",
+"note": "Bold, modern Chinese cooking in a lively RiNo room.",
+"tags": [
+"denver",
+"asian",
+"date",
+"groups"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "uncle",
+"name": "Uncle",
+"area": "Highland",
+"note": "Ramen bowls and Asian small plates in a cozy neighborhood spot.",
+"tags": [
+"denver",
+"asian",
+"casual",
+"date"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "aceeat",
+"name": "Ace Eat Serve",
+"area": "Uptown",
+"note": "Asian comfort food and ping pong tables. Built for groups.",
+"tags": [
+"denver",
+"asian",
+"groups",
+"casual"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "aloy",
+"name": "Aloy Modern Thai",
+"area": "Ballpark",
+"note": "Bright, modern Thai from a family of restaurateurs.",
+"tags": [
+"denver",
+"asian",
+"casual",
+"date"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "oceanprime",
+"name": "Ocean Prime",
+"area": "Larimer Square",
+"note": "Seafood and steak with a glamorous supper club feel.",
+"tags": [
+"denver",
+"seafood",
+"steak",
+"celebrate",
+"business",
+"date"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "jax",
+"name": "Jax Fish House & Oyster Bar",
+"area": "LoDo",
+"note": "Oysters and fresh fish in a buzzy LoDo room.",
+"tags": [
+"denver",
+"seafood",
+"date",
+"groups"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "stoic",
+"name": "Stoic & Genuine",
+"area": "Union Station",
+"note": "A seafood-focused raw bar inside Union Station.",
+"tags": [
+"denver",
+"seafood",
+"date",
+"business"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "blueisland",
+"name": "Blue Island Oyster Bar",
+"area": "Cherry Creek",
+"note": "East Coast oysters and lobster rolls in Cherry Creek.",
+"tags": [
+"denver",
+"seafood",
+"date",
+"casual"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "laloma",
+"name": "La Loma",
+"area": "Downtown",
+"note": "A Denver Mexican institution with famous margaritas.",
+"tags": [
+"denver",
+"mexican",
+"groups",
+"celebrate",
+"casual"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "ttw",
+"name": "Tacos Tequila Whiskey",
+"area": "Several Denver locations",
+"note": "Street-style tacos and a big tequila list.",
+"tags": [
+"denver",
+"mexican",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "machete",
+"name": "Machete Tequila + Tacos",
+"area": "Cherry Creek",
+"note": "Tacos and tequila with a lively Cherry Creek patio.",
+"tags": [
+"denver",
+"mexican",
+"casual",
+"groups",
+"date"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "kachina",
+"name": "Kachina Cantina",
+"area": "The Maven Hotel, Dairy Block",
+"note": "Southwestern cantina in the Dairy Block, good for a group.",
+"tags": [
+"denver",
+"mexican",
+"groups",
+"brunch",
+"casual"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "smok",
+"name": "Smok Barbecue",
+"area": "Denver",
+"note": "Smoked meats and sides from a celebrated Denver chef.",
+"tags": [
+"denver",
+"bbq",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "avanti",
+"name": "Avanti Food & Beverage",
+"area": "Highland",
+"note": "A food hall with a rooftop and skyline views. Everyone finds something.",
+"tags": [
+"denver",
+"groups",
+"casual",
+"asian",
+"italian",
+"mexican"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "centralmkt",
+"name": "Denver Central Market",
+"area": "RiNo",
+"note": "A RiNo food hall with pizza, tacos, a butcher and a bar.",
+"tags": [
+"denver",
+"casual",
+"groups",
+"italian"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "cartdriver",
+"name": "Cart-Driver",
+"area": "RiNo",
+"note": "Wood-fired pizza and oysters in a shipping container. Small and fun.",
+"tags": [
+"denver",
+"italian",
+"seafood",
+"casual",
+"date"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "lucile",
+"name": "Lucile’s Creole Café",
+"area": "Boulder",
+"note": "Creole breakfast and beignets in a little Victorian house.",
+"tags": [
+"boulder",
+"brunch",
+"brunchfood",
+"casual"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "buff",
+"name": "The Buff Restaurant",
+"area": "Boulder",
+"note": "A Boulder brunch staple with hearty plates.",
+"tags": [
+"boulder",
+"brunch",
+"brunchfood",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+1,
+1
+]
+}
+},
+{
+"id": "snoozeb",
+"name": "Snooze, an A.M. Eatery",
+"area": "Boulder",
+"note": "Creative pancakes and benedicts, Boulder edition.",
+"tags": [
+"boulder",
+"brunch",
+"brunchfood",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "flagstaff",
+"name": "Flagstaff House",
+"area": "Flagstaff Mountain, Boulder",
+"note": "Fine dining on Flagstaff Mountain with views over Boulder. A true special occasion.",
+"tags": [
+"boulder",
+"steak",
+"seafood",
+"celebrate",
+"date",
+"business"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "greenbriar",
+"name": "The Greenbriar Inn",
+"area": "North of Boulder",
+"note": "Fine dining in a historic inn at the foot of the foothills.",
+"tags": [
+"boulder",
+"steak",
+"seafood",
+"celebrate",
+"date"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "jills",
+"name": "Jill’s Restaurant & Bistro",
+"area": "St Julien Hotel, Boulder",
+"note": "Polished hotel dining with Flatirons views from the St Julien.",
+"tags": [
+"boulder",
+"steak",
+"business",
+"date",
+"brunch"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "no316",
+"name": "Steakhouse No. 316",
+"area": "Downtown Boulder",
+"note": "A modern steakhouse with a classic martini program.",
+"tags": [
+"boulder",
+"steak",
+"business",
+"celebrate",
+"date"
+],
+"ord": {
+"price": [
+4,
+4
+]
+}
+},
+{
+"id": "cork",
+"name": "The Cork",
+"area": "Boulder",
+"note": "A longtime Boulder steak and seafood house.",
+"tags": [
+"boulder",
+"steak",
+"seafood",
+"business",
+"date"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "blofish",
+"name": "Blofish",
+"area": "Boulder",
+"note": "Creative sushi and Japanese plates.",
+"tags": [
+"boulder",
+"asian",
+"seafood",
+"date"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "japango",
+"name": "Japango",
+"area": "Pearl Street, Boulder",
+"note": "Sushi on Pearl Street, great for a casual date.",
+"tags": [
+"boulder",
+"asian",
+"seafood",
+"casual",
+"date"
+],
+"ord": {
+"price": [
+2,
+3
+]
+}
+},
+{
+"id": "amu",
+"name": "Izakaya Amu",
+"area": "Boulder",
+"note": "An intimate Japanese izakaya with small plates and sake.",
+"tags": [
+"boulder",
+"asian",
+"date"
+],
+"ord": {
+"price": [
+2,
+3
+]
+}
+},
+{
+"id": "jaxb",
+"name": "Jax Fish House & Oyster Bar",
+"area": "Boulder",
+"note": "Oysters and fresh fish on Pearl Street.",
+"tags": [
+"boulder",
+"seafood",
+"date",
+"groups"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "spruce",
+"name": "Spruce Farm & Fish",
+"area": "Hotel Boulderado",
+"note": "Seasonal seafood inside the historic Hotel Boulderado.",
+"tags": [
+"boulder",
+"seafood",
+"date",
+"business",
+"brunch"
+],
+"ord": {
+"price": [
+3,
+3
+]
+}
+},
+{
+"id": "barchetta",
+"name": "Barchetta",
+"area": "Boulder",
+"note": "Neapolitan-style pizza and Italian bites.",
+"tags": [
+"boulder",
+"italian",
+"casual",
+"date"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "sforno",
+"name": "Sforno Trattoria Romana",
+"area": "Boulder",
+"note": "Roman trattoria cooking and pizza.",
+"tags": [
+"boulder",
+"italian",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "centro",
+"name": "Centro Mexican Kitchen",
+"area": "Boulder",
+"note": "Mexican food with one of Boulder’s best patios.",
+"tags": [
+"boulder",
+"mexican",
+"groups",
+"casual"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "rio",
+"name": "Rio Grande Mexican Restaurant",
+"area": "Boulder",
+"note": "Famous margaritas, so strong there’s a three per person limit.",
+"tags": [
+"boulder",
+"mexican",
+"groups",
+"casual",
+"celebrate"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "bartaco",
+"name": "Bartaco",
+"area": "Boulder",
+"note": "Tacos and cocktails in a breezy, beachy room.",
+"tags": [
+"boulder",
+"mexican",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+2,
+2
+]
+}
+},
+{
+"id": "ktbbq",
+"name": "KT’s BBQ",
+"area": "Boulder",
+"note": "A Boulder barbecue favorite with brisket and ribs.",
+"tags": [
+"boulder",
+"bbq",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+1,
+1
+]
+}
+},
+{
+"id": "rosetta",
+"name": "Rosetta Hall",
+"area": "Boulder",
+"note": "A food hall with a rooftop bar. Easy for groups.",
+"tags": [
+"boulder",
+"groups",
+"casual",
+"asian",
+"mexican",
+"italian"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+},
+{
+"id": "westend",
+"name": "West End Tavern",
+"area": "Pearl Street, Boulder",
+"note": "Burgers, barbecue and a rooftop with Flatirons views.",
+"tags": [
+"boulder",
+"bbq",
+"casual",
+"groups"
+],
+"ord": {
+"price": [
+1,
+2
+]
+}
+}
+]
+},
+"lounge": {
+"title": "Find my lounge",
+"emoji": "Lounges",
+"intro": "Craft cocktails, rooftops and hidden bars. Three quick questions and I’ll pick your spot.",
+"cta": "Want a night out with a home tour first? I know where to go after.",
+"note": "Bars change hours and policies. Check before you go and always plan a safe ride home.",
+"mapq": "bar",
+"questions": [
+{
+"k": "city",
+"t": "Where are you heading?",
+"type": "tag",
+"w": 4,
+"req": true,
+"o": [
+[
+"denver",
+"Denver",
+"In Denver"
+],
+[
+"boulder",
+"Boulder",
+"In Boulder"
+],
+[
+"any",
+"Either one",
+""
+]
+]
+},
+{
+"k": "vibe",
+"t": "What kind of room?",
+"sub": "Pick up to two.",
+"type": "multi",
+"max": 2,
+"w": 3,
+"o": [
+[
+"speakeasy",
+"A hidden speakeasy",
+"Hidden and intimate"
+],
+[
+"rooftop",
+"A rooftop with views",
+"Rooftop views"
+],
+[
+"hotel",
+"A classic hotel bar",
+"Classic hotel bar"
+],
+[
+"craft",
+"Award-winning cocktails",
+"Serious cocktail program"
+],
+[
+"fun",
+"Something playful",
+"Playful and fun"
+]
+]
+},
+{
+"k": "occ",
+"t": "What’s the plan?",
+"type": "tag",
+"w": 3,
+"o": [
+[
+"date",
+"Date night",
+"Great for a date"
+],
+[
+"friends",
+"Out with friends",
+"Great with friends"
+],
+[
+"afterwork",
+"After work",
+"Easy after work"
+],
+[
+"nightcap",
+"A quiet nightcap",
+"Perfect nightcap"
+]
+]
+}
+],
+"items": [
+{
+"id": "cruise",
+"name": "Cruise Room",
+"area": "The Oxford Hotel, LoDo",
+"note": "An Art Deco lounge modeled on a room aboard the Queen Mary. Denver at its most classic.",
+"tags": [
+"denver",
+"hotel",
+"date",
+"nightcap"
+]
+},
+{
+"id": "bezel",
+"name": "BEZEL",
+"area": "Sheraton Denver Downtown",
+"note": "An opulent lounge with inventive cocktails and small plates.",
+"tags": [
+"denver",
+"hotel",
+"craft",
+"date",
+"nightcap"
+]
+},
+{
+"id": "cooper",
+"name": "Cooper Lounge",
+"area": "The Crawford Hotel, Union Station",
+"note": "An elegant mezzanine lounge overlooking the Union Station Great Hall.",
+"tags": [
+"denver",
+"hotel",
+"date",
+"nightcap",
+"afterwork"
+]
+},
+{
+"id": "54thirty",
+"name": "54thirty",
+"area": "Le Méridien, Downtown",
+"note": "Denver’s highest open-air rooftop bar, with mountain and skyline views.",
+"tags": [
+"denver",
+"rooftop",
+"friends",
+"date",
+"afterwork"
+]
+},
+{
+"id": "yachtclub",
+"name": "Yacht Club",
+"area": "Cole",
+"note": "Named Best U.S. Cocktail Bar at the 2024 Spirited Awards. Unpretentious and serious about drinks.",
+"tags": [
+"denver",
+"craft",
+"friends",
+"date"
+]
+},
+{
+"id": "peach",
+"name": "The Peach Crease Club",
+"area": "RiNo",
+"note": "A Spirited Awards finalist for Best New U.S. Cocktail Bar with creative, savory-leaning drinks.",
+"tags": [
+"denver",
+"craft",
+"date",
+"friends"
+]
+},
+{
+"id": "wg",
+"name": "Williams & Graham",
+"area": "LoHi",
+"note": "A speakeasy hidden behind a bookshelf, with classic cocktail craft.",
+"tags": [
+"denver",
+"speakeasy",
+"craft",
+"date",
+"nightcap"
+]
+},
+{
+"id": "roses",
+"name": "Run for the Roses",
+"area": "Dairy Block, LoDo",
+"note": "An underground cocktail den with vintage club elegance and rare spirits.",
+"tags": [
+"denver",
+"speakeasy",
+"craft",
+"date",
+"nightcap"
+]
+},
+{
+"id": "deathco",
+"name": "Death & Co",
+"area": "The Ramble Hotel, RiNo",
+"note": "The famed cocktail bar’s Denver home, in a grand hotel lobby.",
+"tags": [
+"denver",
+"craft",
+"hotel",
+"friends",
+"date"
+]
+},
+{
+"id": "rougarou",
+"name": "Rougarou",
+"area": "Five Points",
+"note": "A Spirited Awards honoree for Best New U.S. Cocktail Bar in Five Points.",
+"tags": [
+"denver",
+"craft",
+"friends",
+"fun"
+]
+},
+{
+"id": "semiprecious",
+"name": "Semiprecious",
+"area": "Sunnyside",
+"note": "A neighborhood cocktail bar recognized among the best new bars in the country.",
+"tags": [
+"denver",
+"craft",
+"date",
+"afterwork"
+]
+},
+{
+"id": "ladona",
+"name": "La Doña Mezcaleria",
+"area": "Platt Park",
+"note": "A mezcal bar made for slow sipping.",
+"tags": [
+"denver",
+"craft",
+"date",
+"nightcap"
+]
+},
+{
+"id": "avantir",
+"name": "Avanti F&B rooftop",
+"area": "Highland",
+"note": "A food hall rooftop with skyline views and easy drinks for a group.",
+"tags": [
+"denver",
+"rooftop",
+"friends",
+"afterwork",
+"fun"
+]
+},
+{
+"id": "bitter",
+"name": "The Bitter Bar",
+"area": "Downtown Boulder",
+"note": "An intimate, speakeasy-style room where cocktails are taken seriously.",
+"tags": [
+"boulder",
+"speakeasy",
+"craft",
+"date",
+"nightcap"
+]
+},
+{
+"id": "jungle",
+"name": "Jungle",
+"area": "Downtown Boulder",
+"note": "A tropical rum bar run by self-described cocktail nerds.",
+"tags": [
+"boulder",
+"fun",
+"craft",
+"friends"
+]
+},
+{
+"id": "license",
+"name": "License No. 1",
+"area": "Hotel Boulderado",
+"note": "A historic basement bar beneath the Hotel Boulderado.",
+"tags": [
+"boulder",
+"hotel",
+"speakeasy",
+"nightcap",
+"date"
+]
+},
+{
+"id": "rosettar",
+"name": "Rosetta Hall rooftop",
+"area": "Boulder",
+"note": "A rooftop bar with mountain views above a busy food hall.",
+"tags": [
+"boulder",
+"rooftop",
+"friends",
+"afterwork",
+"fun"
+]
+},
+{
+"id": "avantib",
+"name": "Avanti F&B Boulder rooftop",
+"area": "Pearl Street, Boulder",
+"note": "A rooftop patio with Flatirons views, easy for groups.",
+"tags": [
+"boulder",
+"rooftop",
+"friends",
+"afterwork",
+"fun"
+]
+}
+]
+}
+}

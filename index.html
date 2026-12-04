@@ -174,13 +174,19 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 .lerr{color:#b42318;min-height:1em;margin:8px 0 0}
 .iconpick{display:flex;gap:16px}.iconpick button{border:2px solid var(--line);background:var(--panel);border-radius:18px;padding:12px 12px 10px;display:flex;flex-direction:column;align-items:center;gap:8px;font:inherit;color:var(--ink);cursor:pointer;min-width:120px}
 .iconpick button.on{border-color:var(--coral)}.iconpick img{width:76px;height:76px;border-radius:17px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.mxhub{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:20px}
+.mxcard{display:flex;flex-direction:column;gap:6px;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel);text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.mxcard:hover{border-color:var(--ink);transform:translateY(-2px)}.mxcard h3{margin:4px 0 0}.mxcard p{margin:0;font-size:15px;flex:1}.mxic{font-size:26px}.mxgo{color:var(--coral);font-weight:600;font-size:14px;margin-top:6px}
+.mxres{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}.mxres h3{margin:4px 0 2px}
+.mxres .meta{display:flex;flex-wrap:wrap;gap:6px}.mxres .meta span{display:inline-block;font-size:12.5px;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--coral) 10%,var(--panel));color:var(--ink)}
+.mxres.locked{position:relative;overflow:hidden}.mxres.locked>*:not(span){filter:blur(6px);user-select:none}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="#home" aria-label="Nick Bruce Colorado Guide, home"><svg class="nb" viewBox="0 0 526.76 342.98" aria-hidden="true"><path d="M439.54,164.14c43.11-11.27,67.61-38.71,67.61-78.89C507.15,31.36,463.55,0,390.05,0h-125.46v246.96l49.03,54.61v-126.66h75.45c52.92,0,87.22,27.44,87.22,74.96s-33.81,73.99-87.22,73.99h-78.51L19.59,0H0v342.98h19.59V70.06l244.99,272.91h140.65c75.45,0,121.52-34.3,121.52-90.65,0-47.04-32.83-78.88-87.22-88.19ZM374.86,155.81h-61.25V19.11h60.76c51.94,0,84.76,24.01,84.76,68.59s-32.82,68.11-84.27,68.11Z"/></svg><span>Colorado Guide</span></a>
 <nav id="nav">
-<a href="#home">Guide</a><a href="#quiz">Find my match</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">Shortlist</a><a href="#contact">Contact</a>
+<a href="#home">Guide</a><a href="#match">Find my match</a><a href="#denver">Denver</a><a href="#metro">Metro</a><a href="#mountains">Mountains</a><a href="#living">Living here</a><a href="#compare">Compare</a><a href="#market">Market</a><a href="#saved">Shortlist</a><a href="#contact">Contact</a>
 </nav></div></header>
 <main id="app"><div class="loading">Loading your Colorado guide…</div></main>
 <footer class="band"><div class="wrap">
@@ -277,7 +283,7 @@ function home(){
   <div class="sec-head"><div><h2>The market right now</h2><p class="muted" style="margin:8px 0 0">${esc(ms.label)}, ${esc(ms.period)}. ${esc(ms.takeaway)}</p></div><a class="btn ghost sm" href="#market">Full market update</a></div>
   <div class="stats">${ms.stats.slice(0,4).map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
   </div></section>
-  <section class="band" style="padding-top:0"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to start?</h2><p class="muted" style="margin:0">Answer five quick questions and I’ll match you with the three Colorado neighborhoods I’d show you first. It takes about a minute.</p></div><a class="btn" href="#quiz">Find my match</a></div></div></section>
+  <section class="band" style="padding-top:0"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to start?</h2><p class="muted" style="margin:0">Answer a few quick questions and I’ll match you with neighborhoods, ski mountains, trails, restaurants and lounges I’d point you to first.</p></div><a class="btn" href="#match">Find my match</a></div></div></section>
   <section class="band" style="padding-top:0"><div class="wrap">
   <h2 style="margin-bottom:20px">Explore the guide</h2>
   <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
@@ -613,6 +619,59 @@ async function markIcon(){
     box.querySelectorAll('[data-icon]').forEach(b=>{const on=b.dataset.icon===(r.name||'');b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}catch(e){}
 }
 
+/* ===== Lifestyle matchers: ski, trails, restaurants, lounges ===== */
+let MX={order:[]};
+const MXICON={ski:'❄',trails:'⛰',eat:'🍽',lounge:'🍸'};
+let mstate=store.get('ng-mx',{});
+function mxScore(m,a){
+  return m.items.map(it=>{
+    let s=0;const why=[];let out=false;
+    m.questions.forEach(q=>{
+      const v=a[q.k];if(v==null||v==='any'||v==='anyfood')return;
+      const lab=(val)=>{const o=q.o.find(x=>x[0]===val);return o&&o[2]};
+      if(q.type==='ord'){const r=it.ord&&it.ord[q.k];if(!r)return;const n=+v,[lo,hi]=r;
+        if(q.mode==='max'){if(lo<=n){s+=q.w;why.push(lab(String(lo)))}else s-=q.w*(lo-n)*1.5}
+        else{if(n>=lo&&n<=hi){s+=q.w;why.push(lab(v))}else if(n===lo-1||n===hi+1)s+=q.w*(q.near??.3);else s-=q.w}}
+      else if(q.type==='multi'){(Array.isArray(v)?v:[]).forEach(t=>{if(t==='anyfood')return;if(it.tags.includes(t)){s+=q.w;why.push(lab(t))}})}
+      else{if(it.tags.includes(v)){s+=q.w;if(lab(v))why.push(lab(v))}else if(q.req)out=true}
+    });
+    return out?null:{it,s,why:[...new Set(why.filter(Boolean))].slice(0,3)};
+  }).filter(Boolean).sort((x,y)=>y.s-x.s||x.it.name.localeCompare(y.it.name));
+}
+function matchHub(){
+  const cards=[{k:'quiz',t:'Find my neighborhood',d:'Five questions, three Colorado neighborhoods I’d show you first.',ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, personal picks. Choose what you’re looking for.</p>
+  <div class="mxhub">${cards.map(c=>`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`).join('')}</div></div></section>`;
+}
+function matchView(k){
+  const m=MX[k];if(!m)return matchHub();
+  const st=mstate[k]||{step:0,a:{}};mstate[k]=st;
+  if(st.step>=m.questions.length)return matchResults(k);
+  const q=m.questions[st.step],cur=st.a[q.k],sel=q.type==='multi'?(cur||[]):[cur];
+  return `<section class="band"><div class="wrap" style="max-width:760px">
+  <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
+  <div class="qprog" aria-hidden="true"><span style="width:${Math.round(st.step/m.questions.length*100)}%"></span></div>
+  <p class="small muted" style="margin:14px 0 4px">${esc(m.title)} · Question ${st.step+1} of ${m.questions.length}</p>
+  <h1 style="font-size:clamp(32px,5vw,48px)">${esc(q.t)}</h1>${q.sub?`<p class="muted" style="margin:8px 0 0">${esc(q.sub)}</p>`:''}
+  <div class="qopts" role="group" aria-label="${esc(q.t)}">${q.o.map(o=>`<button class="qopt${sel.includes(o[0])?' on':''}" data-mxopt="${o[0]}" data-mx="${k}" aria-pressed="${sel.includes(o[0])}">${esc(o[1])}</button>`).join('')}</div>
+  <div class="btns" style="margin-top:22px">${st.step?`<button class="btn ghost sm" data-mxback="${k}">Back</button>`:''}${q.type==='multi'?`<button class="btn sm" data-mxnext="${k}"${(cur||[]).length?'':' disabled'}>${st.step===m.questions.length-1?'See my matches':'Next'}</button>`:''}</div>
+  </div></section>`;
+}
+function matchResults(k){
+  const m=MX[k],st=mstate[k],top=mxScore(m,st.a).slice(0,3);
+  const nat=native(),open=unlocked;
+  const maps=it=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' '+it.area+' '+(m.mapq||''))}`;
+  const card=(r,i)=>{const lock=!open&&i>0;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p><p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">Website</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Map</a></div>`}</div>`};
+  const gate=!open&&top.length>1?`<div class="panel" style="margin-top:18px;text-align:center"><h3 style="margin:0 0 6px">See all three matches</h3><p class="muted" style="margin:0 0 12px">Your other two picks are part of the full guide.</p><div class="btns" style="justify-content:center">${nat?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div></div>`:'';
+  return `<section class="band"><div class="wrap">
+  <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
+  <h1>Your ${esc(m.emoji.toLowerCase())} matches</h1><p class="lede">${top.length?'Here’s where I’d point you first.':'Nothing fits all of that. Try loosening one answer.'}</p>
+  <div class="grid">${top.map(card).join('')}</div>${gate}
+  <div class="panel" style="margin-top:24px"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><p style="margin:0">${esc(m.cta)}</p>
+  <div class="btns" style="margin-top:12px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#match">Try another match</a><button class="btn ghost sm" data-mxagain="${k}">Start over</button></div></div></div></div>
+  <p class="small muted" style="margin-top:16px">${esc(m.note)}</p></div></section>`;
+}
+
 function route(){
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
@@ -632,6 +691,8 @@ function route(){
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email to Nick.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
   else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Colorado Neighborhood Guide app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
+  else if(h==='match'){app.innerHTML=matchHub()}
+  else if(h.startsWith('match-')){app.innerHTML=matchView(h.slice(6))}
   else if(h==='settings'){app.innerHTML=settingsView();markIcon();alerts()}
   else if(h==='contact')app.innerHTML=contact();
   else if(h==='sources')app.innerHTML=sources();
@@ -642,6 +703,12 @@ function route(){
 }
 
 document.addEventListener('click',async e=>{
+  const mo=e.target.closest('[data-mxopt]');if(mo){const k=mo.dataset.mx,m=MX[k],st=mstate[k],q=m.questions[st.step],v=mo.dataset.mxopt;
+    if(q.type==='multi'){let a=st.a[q.k]||[];a=a.includes(v)?a.filter(x=>x!==v):(a.length<(q.max||3)?[...a,v]:a);st.a[q.k]=a;store.set('ng-mx',mstate);app.innerHTML=matchView(k);return}
+    st.a[q.k]=v;st.step++;if(st.step===1)track('mx-'+k+'-start',1);if(st.step>=m.questions.length)track('mx-'+k+'-complete',1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
+  const mn=e.target.closest('[data-mxnext]');if(mn){const k=mn.dataset.mxnext;mstate[k].step++;if(mstate[k].step>=MX[k].questions.length)track('mx-'+k+'-complete',1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
+  const mb=e.target.closest('[data-mxback]');if(mb){const k=mb.dataset.mxback;mstate[k].step=Math.max(0,mstate[k].step-1);store.set('ng-mx',mstate);app.innerHTML=matchView(k);return}
+  const ma=e.target.closest('[data-mxagain]');if(ma){const k=ma.dataset.mxagain;mstate[k]={step:0,a:{}};store.set('ng-mx',mstate);app.innerHTML=matchView(k);window.scrollTo(0,0);return}
   const ib=e.target.closest('[data-icon]');if(ib){const P=AppIconP();if(!P){toast('Icon choice is in the app');return}
     try{await P.set({name:ib.dataset.icon});store.set('ng-icon',ib.dataset.icon);markIcon();track('icon-'+(ib.dataset.icon||'ivory'),1)}catch(err){toast('Couldn’t change the icon. Try again.')}return}
   const qo=e.target.closest('[data-qopt]');if(qo){const q=QS[quiz.step],v=qo.dataset.qopt;
@@ -684,6 +751,7 @@ async function boot(){
     if(native)IMGBASE=LIVE;
     try{GAL=await get('data/gallery.json')}catch(e){}
     try{QZ=await get('data/quiz.json')}catch(e){}
+    try{MX=await get('data/matches.json')}catch(e){}
     try{CFG=await get('data/settings.json')}catch(e){}
     loadAnalytics();
   }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}
