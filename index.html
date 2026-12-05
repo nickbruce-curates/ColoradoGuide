@@ -302,6 +302,7 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .cchips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}.cchips::-webkit-scrollbar{display:none}
 .cchips button{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}.cchips button.on{background:#16233a;color:#fff;border-color:#16233a}
 .explore a.mkt-tile{--c:var(--pine);background:color-mix(in srgb,var(--pine) 13%,var(--bg,#faf8f4))}
+.mktpick{width:100%;max-width:420px;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel,transparent);color:var(--ink)}
 </style>
 </head>
 <body>
@@ -422,7 +423,7 @@ function home(){
   <section class="band" style="padding-top:0"><div class="wrap">
   <h2 style="margin-bottom:20px">Explore the guide</h2>
   <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
-  ${ms&&ms.stats&&ms.stats.length?`<a href="#market" class="mkt-tile"><strong>The market right now</strong><span class="muted">${esc(ms.label)}, ${esc(ms.period)}. Detached median ${esc(ms.stats[0][1])} (${esc(String(ms.stats[0][2]).replace(/\.$/,''))}). Tap for the full update.</span></a>`:''}
+  ${ms&&ms.stats&&ms.stats.length?`<a href="#market" class="mkt-tile"><strong>The market right now</strong><span class="muted">How’s the market where you want to live? Metro detached median ${esc(ms.stats[0][1])} (${esc(String(ms.stats[0][2]).replace(/\.$/,''))}). Tap to pick a neighborhood.</span></a>`:''}
   <a href="#living" style="--c:var(--plum);background:var(--panel);border:1px solid var(--line)"><strong>Living in Colorado</strong><span class="muted">Denver and Boulder: climate, schools, food, music, shopping and the year’s events.</span></a></div>
   </div></section>
   <section class="band slband"><div class="wrap">
@@ -549,6 +550,11 @@ function renderCompare(){
   </tbody></table>`;
 }
 
+function mktCard(id){
+  if(!id)return '';const p=P(id),a=(M.areas||{})[id];if(!p)return '';
+  if(!a)return `<div class="empty" style="margin-top:14px">Figures for ${esc(p.name)} arrive with an upcoming weekly refresh. Want them now? <a href="#contact">Ask me</a>.</div>`;
+  return `<div class="stats" style="margin-top:14px"><div class="stat"><small>${esc(a.label||'Typical home value')}</small><b>${esc(a.median)}</b><small>${esc(a.change?a.change+' over 12 months':'')}</small></div></div><p class="small muted" style="margin:10px 0 0">${esc(a.period||'')}. Source: ${a.url&&a.url.startsWith('https://')?`<a href="${esc(a.url)}">${esc(a.source)}</a>`:esc(a.source||'')}. <a href="#p-${id}">See ${esc(p.name)}</a></p>`;
+}
 function market(){
   const block=b=>`<div class="sec-head" style="margin:0 0 14px"><h2>${esc(b.label)}</h2><span class="muted small">${esc(b.period)}</span></div>
   <div class="stats">${b.stats.map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
@@ -556,10 +562,12 @@ function market(){
   const areas=Object.entries(M.areas);
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Market</div>
   <h1>Market update</h1><p class="muted" style="margin:10px 0 28px">Refreshed ${esc(M.nextRefresh.toLowerCase())}. Last updated ${esc(nice(M.updated))}.</p>
+  <h2 style="margin:0 0 6px">How’s the market where you’re looking?</h2><p class="muted" style="margin:0 0 14px">Pick a neighborhood or town to see its numbers.</p>
+  <select id="mktPick" class="mktpick" aria-label="Pick a neighborhood"><option value="">Choose a place</option>${[['denver','Denver neighborhoods'],['metro','Metro and Front Range'],['mountains','Mountain towns']].map(([k,l])=>`<optgroup label="${l}">${G.profiles.filter(p=>p.section===k).sort((x,y)=>x.name.localeCompare(y.name)).map(p=>`<option value="${p.id}"${p.id===window._mktSel?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>
+  <div id="mktCard">${mktCard(window._mktSel)}</div>
+  <div style="margin-top:44px"></div>
   ${block(M.metro)}${M.metro.takeaway?`<p style="margin-top:14px">${esc(M.metro.takeaway)}</p>`:''}
   <div style="margin-top:40px">${block(M.boulder)}</div>
-  <h2 style="margin:40px 0 14px">By neighborhood</h2>
-  ${areas.length?`<div class="scroll"><table><thead><tr><th>Place</th><th class="n">Value</th><th class="n">12-mo change</th><th>Period</th></tr></thead><tbody>${areas.map(([id,a])=>P(id)?`<tr><td><a href="#p-${id}">${esc(P(id).name)}</a></td><td class="n">${esc(a.median)}</td><td class="n">${esc(a.change||'—')}</td><td>${esc(a.period)}</td></tr>`:'').join('')}</tbody></table></div>`:'<div class="empty">Neighborhood figures arrive with the next weekly refresh.</div>'}
   <div id="alerts"></div>
   <h2 style="margin:40px 0 6px">Recent news</h2><div class="news">${M.news.map(n=>`<a href="${n.url?.startsWith('https://')?esc(n.url):'#market'}">${esc(n.title)}<br><small>${esc(n.source)} · ${esc(nice(n.date))}</small></a>`).join('')}</div>
   </div></section>`;
@@ -1003,6 +1011,7 @@ document.addEventListener('click',async e=>{
   const y=window.scrollY;route();window.scrollTo(0,y);
   if(location.hash.slice(1)in SEC){const q=$('#q');}
 });
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='mktPick'){window._mktSel=e.target.value;const c=document.getElementById('mktCard');if(c)c.innerHTML=mktCard(e.target.value)}});
 document.addEventListener('change',e=>{if(e.target.id==='runsel'){const b=document.getElementById('runpickbox');if(b)b.innerHTML=e.target.value?runList(e.target.value,(mstate.ski||{}).a||{}):'';if(e.target.value)track('runs-pick-'+e.target.value,1)}});
 window.addEventListener('hashchange',route);
 setInterval(()=>{try{if(((location.hash||'#home')==='#home')&&sky().k!==window._phase){const y=window.scrollY;route();window.scrollTo(0,y)}}catch(e){}},300000);
