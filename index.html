@@ -336,6 +336,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 let saved=store.get('ng-saved',[]);
 const FREE=['cherry-creek','washington-park','highland-lohi','boulder','golden','vail'];
 const PRICE=()=>window.GUIDE_PRICE||'$4.99';
+const APP_VERSION='1.1.1';
 let unlocked=store.get('ng-unlocked',false);
 const native=()=>!!window.Capacitor?.isNativePlatform?.();
 const isOpen=id=>unlocked||FREE.includes(id);
@@ -753,7 +754,7 @@ function loadAnalytics(){
 /* ===== Settings: app icon choice (iOS app only) ===== */
 const AppIconP=()=>window.Capacitor?.Plugins?.AppIcon||(window.Capacitor?.registerPlugin?window.Capacitor.registerPlugin('AppIcon'):null);
 function settingsView(){
-  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><h1>Settings</h1>
+  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><h1>Settings</h1><p class="small muted" style="margin:6px 0 0">Nick Curates: Colorado Guide · Version ${APP_VERSION}</p>
   ${native()?`<div class="panel" style="margin-top:22px"><h4>App icon</h4><p class="muted" style="margin:0 0 14px">Choose the look you like on your home screen.</p>
   <div class="iconpick" id="iconpick"><button data-icon="" aria-pressed="false"><img src="icons/icon-180.png" alt=""><span>Ivory</span></button><button data-icon="AppIcon-Navy" aria-pressed="false"><img src="icons/icon-navy-180.png" alt=""><span>Navy</span></button></div></div>`:'<p class="muted">Settings for the app live here. On the website there’s nothing to change.</p>'}
   <div class="panel" style="margin-top:22px"><h4>Quizzes</h4><p class="muted" style="margin:0 0 12px">Clear every quiz answer and start fresh.</p><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div><div id="alerts"></div>${native()?`<div class="panel" style="margin-top:22px"><h4>Full guide</h4><p class="muted" style="margin:0 0 12px">${unlocked?'Unlocked on this device. Thank you!':'Bought it on another device? Restore it here.'}</p><div class="btns"><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button></div></div>`:''}<p class="small" style="margin-top:22px"><a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html#fair-housing">Equal Housing Opportunity</a></p></div></section>`;
