@@ -769,7 +769,7 @@ async function markIcon(){
 }
 
 /* ===== Lifestyle matchers: ski, trails, restaurants, lounges ===== */
-let MX={order:[]},DN={places:{},towns:{},runs:{}},ST={cities:[]};
+let MX={order:[]},DN={places:{},towns:{},runs:{}},LC={},ST={cities:[]};
 const MXICON={ski:'❄',trails:'⛰',eat:'🍽',lounge:'🍸'};
 let mstate=store.get('ng-mx',{});
 function mxScore(m,a){
@@ -849,6 +849,14 @@ function eatList(id){
   const LOC=DN.loc||{};out.forEach(x=>{const l=LOC[x.n];x.at=l?(l===id?'':(P(l)?P(l).name:l)):(x.from||'')});
   return out.map((x,i)=>[x,i]).sort((p,q)=>((p[0].at?1:0)-(q[0].at?1:0))||p[1]-q[1]).map(p=>p[0]);
 }
+function localList(cat,id){
+  const src=LC[cat]||{},own=(src[id]||[]).map(x=>({...x})),seen=new Set(own.map(x=>x.n)),out=own;
+  const nb=[...((DN.near||{})[id]||[]),...(cat==='golf'?((LC.near||{})[id]||[]):[])];
+  nb.forEach(nid=>(src[nid]||[]).forEach(x=>{if(!seen.has(x.n)){seen.add(x.n);out.push({...x,from:P(nid)?P(nid).name:''})}}));
+  const LOC={...(DN.loc||{}),...(LC.loc||{})};out.forEach(x=>{const l=LOC[x.n];x.at=l?(l===id?'':(P(l)?P(l).name:l)):(x.from||'')});
+  return out.map((x,i)=>[x,i]).sort((p,q)=>((p[0].at?1:0)-(q[0].at?1:0))||p[1]-q[1]).map(p=>p[0]);
+}
+function localBlock(cat,id,title,noun){const L=localList(cat,id);return L.length?dnItems(L,title,L.length>3?'Three free picks. The full guide has all '+L.length+'.':'',(L.length-3)+' more '+noun+' close by in the full guide.'):''}
 const EATCAT={sushi:/japan|omakase|sushi|izakaya/i,italian:/ital|pizza/i,latin:/mexic|taco|latin|southwest|cuban|brazil/i,steak:/steak|seafood|oyster/i,brew:/brew|beer|sports bar|tap/i,brunch:/breakfast|brunch|bakery|diner|coffee|cafe/i,asian:/chinese|asian|bao|noodle|taiwan|vietnam|dumpling|wonton/i,chef:/tasting|french|seasonal|contemporary|wine|bistro/i};
 function dnItems(list,title,sub,more){
   if(!list||!list.length)return '';
@@ -863,6 +871,8 @@ function areaBlock(id){
   return `${d.facts&&d.facts.length?`<div class="panel" style="margin-top:28px"><h4>Good to know</h4><ul class="facts">${d.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`:''}
   ${(()=>{const L=p.section==='mountains'?(d.eat||[]):eatList(id);return dnItems(L,p.section==='mountains'?'Where I’d eat':'Where I’d eat in and around '+p.name,L.length>3?'Three free picks. The full guide has all '+L.length+'.':'',(L.length-3)+' more restaurants close by in the full guide.')})()}
   ${dnItems(d.apres,'Après and lounges','','Three more spots in the full guide.')}
+  ${localBlock('coffee',id,'Coffee in and around '+p.name,'coffee shops')}
+  ${localBlock('golf',id,'Golf close to '+p.name,'courses')}
   ${rid&&DN.runs&&DN.runs[rid]?`<div class="dn"><h3>Runs I’d point you to</h3>${runList(rid,a)}</div>`:''}`;
 }
 
@@ -1021,6 +1031,7 @@ async function boot(){
     try{QZ=await get('data/quiz.json')}catch(e){}
     try{MX=await get('data/matches.json')}catch(e){}
     try{DN=await get('data/dining.json')}catch(e){}
+    try{LC=await get('data/local.json')}catch(e){}
     try{ST=await get('data/stats.json')}catch(e){}
     try{CFG=await get('data/settings.json')}catch(e){}
     loadAnalytics();
