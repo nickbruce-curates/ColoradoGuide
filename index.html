@@ -667,7 +667,7 @@ function scorePlaces(a){
     if(a.home&&a.home!=='mtn'&&p.section==='mountains')s-=2;
     if(a.move==='second'){s+=p.section==='mountains'?3:-1}
     life.forEach(t=>{if(z.tags.includes(t)){s+=2;why.push(TAGTXT[t])}});
-    if((a.eat||[]).length&&DN&&p.section!=='mountains'){const L=eatList(p.id),fw=[];a.eat.forEach(c=>{const r=L.find(x=>EATCAT[c]&&EATCAT[c].test(x.t));if(r){s+=r.from?1:2;fw.push(r.n+(r.from?' close by':' nearby'))}});if(fw.length)why.splice(why[0]==='Fits your price range'?1:0,0,fw[0])}
+    if((a.eat||[]).length&&DN&&p.section!=='mountains'){const L=eatList(p.id),fw=[];a.eat.forEach(c=>{const r=L.find(x=>EATCAT[c]&&EATCAT[c].test(x.t));if(r){s+=r.at?1:2;fw.push(r.n+(r.at?' close by':' in the neighborhood'))}});if(fw.length)why.splice(why[0]==='Fits your price range'?1:0,0,fw[0])}
     return {p,s,why:[...new Set(why)].slice(0,3)};
   }).filter(Boolean).sort((x,y)=>y.s-x.s||x.p.name.localeCompare(y.p.name));
 }
@@ -846,13 +846,14 @@ function runPicker(a){
 function eatList(id){
   const own=((DN.places||{})[id]||(DN.towns||{})[id]||{}).eat||[],seen=new Set(own.map(x=>x.n)),out=own.map(x=>({...x}));
   ((DN.near||{})[id]||[]).forEach(nid=>{((DN.places[nid]||{}).eat||[]).forEach(x=>{if(!seen.has(x.n)){seen.add(x.n);out.push({...x,from:P(nid)?P(nid).name:''})}})});
-  return out;
+  const LOC=DN.loc||{};out.forEach(x=>{const l=LOC[x.n];x.at=l?(l===id?'':(P(l)?P(l).name:l)):(x.from||'')});
+  return out.map((x,i)=>[x,i]).sort((p,q)=>((p[0].at?1:0)-(q[0].at?1:0))||p[1]-q[1]).map(p=>p[0]);
 }
 const EATCAT={sushi:/japan|omakase|sushi|izakaya/i,italian:/ital|pizza/i,latin:/mexic|taco|latin|southwest|cuban|brazil/i,steak:/steak|seafood|oyster/i,brew:/brew|beer|sports bar|tap/i,brunch:/breakfast|brunch|bakery|diner|coffee|cafe/i,asian:/chinese|asian|bao|noodle|taiwan|vietnam|dumpling|wonton/i,chef:/tasting|french|seasonal|contemporary|wine|bistro/i};
 function dnItems(list,title,sub,more){
   if(!list||!list.length)return '';
   const N=unlocked?list.length:3,top=list.slice(0,N);
-  return `<div class="dn"><h3>${esc(title)}</h3>${sub?`<p class="small muted" style="margin:0">${esc(sub)}</p>`:''}<div class="dnl">${top.map(x=>`<div class="dni"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.from?` · close by in ${esc(x.from)}`:''}</small><p>${esc(x.d)}</p></div>`).join('')}</div>
+  return `<div class="dn"><h3>${esc(title)}</h3>${sub?`<p class="small muted" style="margin:0">${esc(sub)}</p>`:''}<div class="dnl">${top.map(x=>`<div class="dni"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.at?` · in ${esc(x.at)}`:''}</small><p>${esc(x.d)}</p></div>`).join('')}</div>
   ${!unlocked&&list.length>3?`<div class="dnmore"><span class="small">${esc(more)}</span>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div>`:''}</div>`;
 }
 function areaBlock(id){
