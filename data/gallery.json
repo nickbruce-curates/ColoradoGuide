@@ -1,15 +1,6 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "photos": [
-  {
-   "src": "img/me/doorway.jpg",
-   "caption": "",
-   "source": "C5418DC6",
-   "pinned": true,
-   "w": 725,
-   "h": 1086,
-   "category": "me"
-  },
   {
    "src": "img/me/golf.jpg",
    "caption": "On the course",
@@ -47,13 +38,13 @@
    "h": 1024
   },
   {
-   "src": "img/me/b3f922cf.jpg",
+   "src": "img/me/doorway.jpg",
    "caption": "",
-   "source": "B3F922CF",
-   "category": "me",
+   "source": "C5418DC6",
    "pinned": false,
-   "w": 768,
-   "h": 1024
+   "w": 725,
+   "h": 1086,
+   "category": "me"
   },
   {
    "src": "img/me/ba451263.jpg",
