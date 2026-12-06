@@ -289,6 +289,7 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .liftgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:18px}.liftcard{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);text-decoration:none}.liftn{font-size:12.5px;color:var(--pine);font-weight:600;min-height:1em}
 .liftsteps{margin:0;padding-left:20px;display:grid;gap:6px}.liftadd{cursor:pointer}
 .liftmaps{display:grid;gap:14px}.liftmap{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.liftmap img{display:block;width:100%;cursor:zoom-in}.liftmap figcaption{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:var(--panel)}
+.liftpop{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;padding:24px;background:rgba(10,14,20,.55);opacity:0;transition:opacity .2s}.liftpop.on{opacity:1}.lpcard{max-width:360px;width:100%;background:var(--panel);border-radius:22px;padding:28px 24px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);transform:scale(.94);transition:transform .2s}.liftpop.on .lpcard{transform:scale(1)}.lpcard h2{margin:6px 0 8px}.lpcard p{margin:0 0 6px}.lpchk{width:64px;height:64px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:700;color:#fff;background:var(--pine)}
 .liftov{position:fixed;inset:0;z-index:9999;background:#0b0f14;display:flex;flex-direction:column}.liftbar{display:flex;gap:8px;justify-content:flex-end;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px}.liftsc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;display:flex}.liftsc img{display:block;width:100%;max-width:none;height:auto;margin:auto;flex:none}.liftbar .btn{background:#fff;color:#111;border-color:#fff}
 .lv1{background:#dff3e4;color:#1d6b35}.lv2{background:#dde8fb;color:#1f4fa3}.lv3{background:#e6e6e6;color:#111}.lv4{background:#222;color:#fff}
 .runpick{margin-top:24px}.runpick select{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);max-width:100%}
@@ -898,6 +899,13 @@ async function liftInit(id){
   const vals=await Promise.all(mine.map(k=>LM.get(k)));
   box.innerHTML=`<div class="liftmaps">${mine.map((k,i)=>vals[i]?`<figure class="liftmap"><img src="${vals[i].img}" alt="Saved trail map ${i+1}" data-liftview="${k}"><figcaption><span class="small muted">Saved ${new Date(vals[i].at).toLocaleDateString()}</span><button class="qreset" data-liftdel="${k}">Remove</button></figcaption></figure>`:'').join('')}</div>`;
 }
+function liftDone(id,img){$('#toast').classList.remove('on');const it=(MX.ski.items||[]).find(x=>x.id===id)||{name:'Your'};document.querySelectorAll('.liftpop').forEach(x=>x.remove());
+  const o=document.createElement('div');o.className='liftpop';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-labelledby','lpT');
+  o.innerHTML=`<div class="lpcard"><div class="lpchk" aria-hidden="true">✓</div><h2 id="lpT">Map saved</h2><p>Your ${esc(it.name)} trail map is in the app now. It opens right here on the chairlift, even with no signal.</p><p class="small muted">Find it any time: Find my match, then Trail maps.</p><div class="btns" style="justify-content:center;margin-top:16px"><button class="btn sm" data-lpopen>Open it now</button><button class="btn ghost sm" data-lpclose>Done</button></div></div>`;
+  document.body.appendChild(o);setTimeout(()=>o.classList.add('on'),10);o.querySelector('[data-lpopen]').focus();
+  const close=()=>{o.classList.remove('on');setTimeout(()=>o.remove(),200)};
+  o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-lpclose]'))close();else if(e.target.closest('[data-lpopen]')){close();liftViewer(img)}});
+  if(navigator.vibrate)try{navigator.vibrate(30)}catch(e){}}
 function liftViewer(src){
   const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc"><img src="${src}" alt="Trail map"></div>`;
   document.body.appendChild(o);document.body.style.overflow='hidden';
@@ -911,7 +919,7 @@ function liftViewer(src){
   o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.5:1/1.5));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow=''}});
 }
 document.addEventListener('change',async e=>{const f=e.target.closest('#liftfile');if(!f||!f.files||!f.files[0])return;const id=f.dataset.lift;
-  try{toast('Saving your map…');const img=await shrinkImg(f.files[0]);await LM.put(id+':'+Date.now(),{img,at:Date.now()});toast('Saved. It opens here on the lift, no signal needed.');track('lift-save-'+id,1);liftInit(id)}catch(err){toast('That image didn’t save. Try a screenshot instead.')}f.value=''});
+  try{toast('Saving your map…');const img=await shrinkImg(f.files[0]);const key=id+':'+Date.now();await LM.put(key,{img,at:Date.now()});track('lift-save-'+id,1);await liftInit(id);liftDone(id,img)}catch(err){toast('That image didn’t save. Try a screenshot instead.')}f.value=''});
 document.addEventListener('click',async e=>{const v=e.target.closest('[data-liftview]');if(v){liftViewer(v.src);track('lift-open-'+v.dataset.liftview.split(':')[0],1);return}
   const d=e.target.closest('[data-liftdel]');if(d){const k=d.dataset.liftdel;await LM.del(k);toast('Map removed');liftInit(k.split(':')[0]);return}
   const t=e.target.closest('[data-trk]');if(t)track(t.dataset.trk,1)});
