@@ -284,6 +284,12 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .dn .dnmore{margin-top:12px;padding:14px 16px;border:1px dashed var(--line);border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .facts{margin:0;padding-left:18px}.facts li{margin:0 0 8px}
 .runl{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}.runl li{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.runl b{font-size:15.5px}.runl .lv{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:99px;margin-left:6px;vertical-align:2px}
+.zones{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.zones summary{cursor:pointer;font-weight:600;color:var(--ink)}.zones ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}.zones .lv{margin-left:8px}.zfit{margin-left:6px;font-size:11.5px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--pine) 16%,var(--panel));color:var(--pine);font-weight:600}
+.liftband{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:24px;border-color:var(--glacier)}
+.liftgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-top:18px}.liftcard{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);text-decoration:none}.liftn{font-size:12.5px;color:var(--pine);font-weight:600;min-height:1em}
+.liftsteps{margin:0;padding-left:20px;display:grid;gap:6px}.liftadd{cursor:pointer}
+.liftmaps{display:grid;gap:14px}.liftmap{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.liftmap img{display:block;width:100%;cursor:zoom-in}.liftmap figcaption{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:var(--panel)}
+.liftov{position:fixed;inset:0;z-index:9999;background:#0b0f14;display:flex;flex-direction:column}.liftbar{display:flex;gap:8px;justify-content:flex-end;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px}.liftsc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;display:flex}.liftsc img{display:block;width:100%;max-width:none;height:auto;margin:auto;flex:none}.liftbar .btn{background:#fff;color:#111;border-color:#fff}
 .lv1{background:#dff3e4;color:#1d6b35}.lv2{background:#dde8fb;color:#1f4fa3}.lv3{background:#e6e6e6;color:#111}.lv4{background:#222;color:#fff}
 .runpick{margin-top:24px}.runpick select{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);max-width:100%}
 .spin{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:32px;align-items:center;margin-top:18px}
@@ -802,7 +808,7 @@ function matchHub(){
   const done=c=>c.p==='quiz'?quiz.step>=QS.length:(mstate[c.p]&&MX[c.p]&&mstate[c.p].step>=MX[c.p].questions.length);
   const cards=[{k:'quiz',p:'quiz',t:'Find my neighborhood',d:'Six quick questions, the Colorado neighborhoods I’d show you first.',ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, personal picks. Choose what you’re looking for.</p>
-  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="tag">${PH[c.p][2]}${done(c)?'<span class="mxdone">Your results</span>':''}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
+  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="tag">${PH[c.p][2]}${done(c)?'<span class="mxdone">Your results</span>':''}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div><div style="margin-top:22px">${liftBand()}</div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
 }
 function matchView(k){
   const m=MX[k];if(!m)return matchHub();
@@ -821,12 +827,12 @@ function matchView(k){
 function matchResults(k){
   const m=MX[k],st=mstate[k],nat=native(),open=unlocked,all=mxScore(m,st.a),N=open?6:3,top=all.slice(0,N);
   const maps=it=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' '+it.area+' '+(m.mapq||''))}`;
-  const card=(r,i)=>{const lock=false;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p><p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">Website</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Map</a>${k==='ski'&&DN.runs&&DN.runs[r.it.id]?`<button class="btn sm" data-runs="${r.it.id}">My top runs</button>`:''}</div><div class="runbox" id="rb-${r.it.id}"></div>`}</div>`};
+  const card=(r,i)=>{const lock=false;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p><p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${k==='ski'?skiBtns(r.it):`${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">Website</a>`:''}${k==='trails'&&m.cotrex?`<a class="btn ghost sm" href="${esc(m.cotrex)}" target="_blank" rel="noopener">Trail map</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Directions</a>`}</div>${k==='ski'?zoneList(r.it,st.a):''}<div class="runbox" id="rb-${r.it.id}"></div>`}</div>`};
   const gate=!open&&all.length>3?gateMore('Three more picks'):'';
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
   <h1>Your ${esc(m.emoji.toLowerCase())} matches</h1><p class="lede">${top.length?'Here’s where I’d point you first.':'Nothing fits all of that. Try loosening one answer.'}</p><div class="btns" style="margin:4px 0 18px"><button class="btn ghost sm" data-mxagain="${k}">Retake this quiz</button></div>
-  <div class="grid">${top.map(card).join('')}</div>${gate}${k==='ski'?runPicker(st.a):''}
+  <div class="grid">${top.map(card).join('')}</div>${gate}${k==='ski'?liftBand()+runPicker(st.a):''}
   <div class="panel" style="margin-top:24px"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><p style="margin:0">${esc(m.cta)}</p>
   <div class="btns" style="margin-top:12px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#match">Try another match</a></div></div></div></div>
   <p class="small muted" style="margin-top:16px">${esc(m.note)}</p></div></section>`;
@@ -853,6 +859,62 @@ function runPicker(a){
   return `<div class="panel runpick"><h3 style="margin:0 0 6px">My runs at any resort</h3><p class="muted" style="margin:0 0 12px">Pick a mountain and I’ll rank its runs for how you ride.</p>
   <select id="runsel" aria-label="Choose a resort"><option value="">Choose a resort</option>${ids.sort((x,y)=>name(x).localeCompare(name(y))).map(id=>`<option value="${id}">${esc(name(id))}</option>`).join('')}</select><div id="runpickbox"></div></div>`;
 }
+/* ===== Trail maps for the lift (1.1) ===== */
+function skiBtns(it){const maps=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' ski area Colorado')}`;
+  return `<a class="btn sm" href="${esc(it.map||it.url)}" target="_blank" rel="noopener" data-trk="tmap-${it.id}">Trail map</a><a class="btn ghost sm" href="#lift-${it.id}">Save for the lift</a><a class="btn ghost sm" href="${maps}" target="_blank" rel="noopener">Directions</a>${DN.runs&&DN.runs[it.id]?`<button class="btn ghost sm" data-runs="${it.id}">My top runs</button>`:''}`}
+function zoneList(it,a){const z=it.zones||[];if(!z.length)return '';const n=+(a&&a.level)||0;
+  const fit=x=>n&&n>=x.l[0]&&n<=x.l[1];const L=z.map((x,i)=>[x,i]).sort((p,q)=>(fit(q[0])-fit(p[0]))||p[1]-q[1]).map(p=>p[0]);
+  const lv=x=>x.l[0]===x.l[1]?LVL[x.l[0]][0]:LVL[x.l[0]][0]+' to '+LVL[x.l[1]][0].toLowerCase();
+  return `<details class="zones"><summary>Where to ski on the mountain</summary><ul>${L.map(x=>`<li><b>${esc(x.n)}</b><span class="lv ${LVL[x.l[1]][1]}">${lv(x)}</span>${fit(x)?'<span class="zfit">Fits you</span>':''}<p class="small" style="margin:3px 0 0">${esc(x.d)}</p></li>`).join('')}</ul></details>`}
+function liftBand(){return `<div class="panel liftband"><div><h3 style="margin:0 0 4px">Trail maps for the lift</h3><p class="muted" style="margin:0">Save any resort’s trail map in the app so it opens instantly on the chairlift, even with no signal.</p></div><a class="btn sm" href="#lift">My trail maps</a></div>`}
+const LM={_d:null,db(){return this._d||(this._d=new Promise((res,rej)=>{const r=indexedDB.open('nc-maps',1);r.onupgradeneeded=()=>r.result.createObjectStore('maps');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}))},
+  async run(mode,fn){const d=await this.db();return new Promise((res,rej)=>{const t=d.transaction('maps',mode),st=t.objectStore('maps'),q=fn(st);t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error)})},
+  all(){return this.run('readonly',st=>st.getAllKeys()).then(k=>k||[]).catch(()=>[])},
+  get(k){return this.run('readonly',st=>st.get(k)).catch(()=>null)},
+  put(k,v){return this.run('readwrite',st=>st.put(v,k))},
+  del(k){return this.run('readwrite',st=>st.delete(k))}};
+function shrinkImg(file){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const M=3000,sc=Math.min(1,M/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*sc);c.height=Math.round(im.naturalHeight*sc);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.88))};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('img'))};im.src=u})}
+function liftView(id){
+  const items=(MX.ski&&MX.ski.items)||[],it=items.find(x=>x.id===id);
+  const crumb=`<div class="crumb"><a href="#home">Guide</a> / <a href="#match-ski">Find my mountain</a> / ${it?'<a href="#lift">Trail maps</a> / '+esc(it.name):'Trail maps'}</div>`;
+  if(!it)return `<section class="band"><div class="wrap" style="max-width:860px">${crumb}<h1>Trail maps for the lift</h1><p class="lede">Save a resort’s trail map once and it opens right here on the chairlift, no signal needed.</p>
+   <div class="panel"><ol class="liftsteps"><li>Pick your mountain below and tap <b>Open the official trail map</b>.</li><li>Take a screenshot of the map, or save the image to Photos.</li><li>Come back and tap <b>Add a map</b>. It lives in the app on your phone from then on.</li></ol></div>
+   <div class="liftgrid" id="liftgrid">${items.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(x=>`<a class="liftcard" href="#lift-${x.id}"><b>${esc(x.name)}</b><span class="small muted">${esc(x.area)}</span><span class="liftn" data-liftn="${x.id}"></span></a>`).join('')}</div>
+   <p class="small muted" style="margin-top:16px">Trail maps belong to each resort. Saved maps stay on this device for your own use and are never uploaded.</p></div></section>`;
+  return `<section class="band"><div class="wrap" style="max-width:860px">${crumb}<h1>${esc(it.name)} trail map</h1><p class="lede">Save it now, open it on the lift.</p>
+   <div class="btns" style="margin:0 0 18px"><a class="btn sm" href="${esc(it.map||it.url)}" target="_blank" rel="noopener" data-trk="tmap-${it.id}">Open the official trail map</a><label class="btn ghost sm liftadd">Add a map<input type="file" accept="image/*" id="liftfile" data-lift="${it.id}" hidden></label></div>
+   <div id="liftsaved"><p class="muted">Loading your saved maps…</p></div>
+   <div class="panel" style="margin-top:18px"><h3 style="margin:0 0 8px">How to save it for the lift</h3><ol class="liftsteps"><li>Tap <b>Open the official trail map</b>${it.mapofficial?'':' (find the trail map on the resort’s site or app)'}.</li><li>Take a screenshot, or press and hold the map and save it to Photos. For a PDF map, open it and screenshot the part you need.</li><li>Tap <b>Add a map</b> and choose it. Add more than one if the mountain has a few maps.</li><li>On the lift, open Nick Curates, go to Find my match, then Trail maps. Pinch or tap to zoom.</li></ol>
+   <p class="small muted" style="margin:10px 0 0">The resort’s own app also has live lift status. Your saved map stays on this phone and is never uploaded.</p></div>
+   ${zoneList(it,(mstate.ski||{}).a||{}).replace('<details class="zones">','<details class="zones" open>')}
+   </div></section>`;
+}
+async function liftInit(id){
+  const keys=await LM.all();
+  if(!id){keys.forEach(k=>{const r=k.split(':')[0],el=document.querySelector(`[data-liftn="${r}"]`);if(el){const n=keys.filter(x=>x.split(':')[0]===r).length;el.textContent=n===1?'1 map saved':n+' maps saved'}});return}
+  const box=document.getElementById('liftsaved');if(!box)return;
+  const mine=keys.filter(k=>k.split(':')[0]===id).sort();
+  if(!mine.length){box.innerHTML='<div class="empty" style="margin:0">No map saved yet. Open the official map, screenshot it, then tap Add a map.</div>';return}
+  const vals=await Promise.all(mine.map(k=>LM.get(k)));
+  box.innerHTML=`<div class="liftmaps">${mine.map((k,i)=>vals[i]?`<figure class="liftmap"><img src="${vals[i].img}" alt="Saved trail map ${i+1}" data-liftview="${k}"><figcaption><span class="small muted">Saved ${new Date(vals[i].at).toLocaleDateString()}</span><button class="qreset" data-liftdel="${k}">Remove</button></figcaption></figure>`:'').join('')}</div>`;
+}
+function liftViewer(src){
+  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc"><img src="${src}" alt="Trail map"></div>`;
+  document.body.appendChild(o);document.body.style.overflow='hidden';
+  const sc=o.querySelector('.liftsc'),im=o.querySelector('img');let z=1;
+  const setZ=(nz,cx,cy)=>{nz=Math.max(1,Math.min(6,nz));const r=sc.getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const fx=(sc.scrollLeft+cx)/im.offsetWidth,fy=(sc.scrollTop+cy)/im.offsetHeight;z=nz;im.style.width=(z*100)+'%';sc.scrollLeft=fx*im.offsetWidth-cx;sc.scrollTop=fy*im.offsetHeight-cy};
+  let d0=0,z0=1,last=0;
+  sc.addEventListener('touchstart',e=>{if(e.touches.length===2){d0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);z0=z}else{const t=Date.now();if(t-last<300){const r=sc.getBoundingClientRect();setZ(z>1.5?1:2.5,e.touches[0].clientX-r.left,e.touches[0].clientY-r.top);e.preventDefault()}last=t}},{passive:false});
+  sc.addEventListener('touchmove',e=>{if(e.touches.length===2&&d0){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),r=sc.getBoundingClientRect();setZ(z0*d/d0,(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,(e.touches[0].clientY+e.touches[1].clientY)/2-r.top)}},{passive:false});
+  sc.addEventListener('touchend',()=>{d0=0});
+  sc.addEventListener('dblclick',e=>{const r=sc.getBoundingClientRect();setZ(z>1.5?1:2.5,e.clientX-r.left,e.clientY-r.top)});
+  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.5:1/1.5));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow=''}});
+}
+document.addEventListener('change',async e=>{const f=e.target.closest('#liftfile');if(!f||!f.files||!f.files[0])return;const id=f.dataset.lift;
+  try{toast('Saving your map…');const img=await shrinkImg(f.files[0]);await LM.put(id+':'+Date.now(),{img,at:Date.now()});toast('Saved. It opens here on the lift, no signal needed.');track('lift-save-'+id,1);liftInit(id)}catch(err){toast('That image didn’t save. Try a screenshot instead.')}f.value=''});
+document.addEventListener('click',async e=>{const v=e.target.closest('[data-liftview]');if(v){liftViewer(v.src);track('lift-open-'+v.dataset.liftview.split(':')[0],1);return}
+  const d=e.target.closest('[data-liftdel]');if(d){const k=d.dataset.liftdel;await LM.del(k);toast('Map removed');liftInit(k.split(':')[0]);return}
+  const t=e.target.closest('[data-trk]');if(t)track(t.dataset.trk,1)});
 function eatList(id){
   const own=((DN.places||{})[id]||(DN.towns||{})[id]||{}).eat||[],seen=new Set(own.map(x=>x.n)),out=own.map(x=>({...x}));
   ((DN.near||{})[id]||[]).forEach(nid=>{((DN.places[nid]||{}).eat||[]).forEach(x=>{if(!seen.has(x.n)){seen.add(x.n);out.push({...x,from:P(nid)?P(nid).name:''})}})});
@@ -941,7 +1003,7 @@ function route(){
   if(!G||!M)return;
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
-  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match');
+  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift');
   document.querySelectorAll('#nav>a,.hsave,.hfm').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
   document.querySelectorAll('.ddmenu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec));
   const db=document.getElementById('ddbtn');if(db)db.classList.toggle('on',exp);
@@ -965,6 +1027,7 @@ function route(){
   else if(h==='explore'){app.innerHTML=exploreView()}
   else if(h==='match'){app.innerHTML=matchHub()}
   else if(h.startsWith('match-')){app.innerHTML=matchView(h.slice(6))}
+  else if(h==='lift'||h.startsWith('lift-')){app.innerHTML=liftView(h.slice(5));liftInit(h.slice(5))}
   else if(h==='settings'){app.innerHTML=settingsView();markIcon();alerts()}
   else if(h==='contact')app.innerHTML=contact();
   else if(h==='sources')app.innerHTML=sources();
