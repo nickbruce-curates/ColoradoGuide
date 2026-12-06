@@ -302,6 +302,8 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .skilock{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(transparent,rgba(255,255,255,.96) 35%);text-align:center}.skilock p{margin:0 0 10px}
 .skileg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px}.skileg span{display:inline-flex;align-items:center;gap:6px}.skileg i{display:inline-block;width:18px;height:4px;border-radius:2px}.skileg i.dots{height:5px;background:radial-gradient(circle,#111 1.6px,transparent 1.8px) 0 0/6px 5px repeat-x}.skileg i.dash{background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 9px)}
 .logb{display:inline-flex;gap:6px;align-items:center}.lbtn{min-height:32px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--panel);font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer}.lbtn.on{background:var(--pine);border-color:var(--pine);color:#fff}.lbtn.lheart{padding:0 10px;font-size:16px}.lbtn.lheart.on{background:var(--coral);border-color:var(--coral)}
+.logsnack{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 86px);transform:translate(-50%,20px);opacity:0;transition:.2s;z-index:10000;display:flex;gap:14px;align-items:center;background:#15191f;color:#fff;padding:10px 12px 10px 16px;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:calc(100% - 32px);font-size:14px}.logsnack.on{opacity:1;transform:translate(-50%,0)}.logsnack button{background:none;border:0;color:#f3c26b;font-weight:700;font-size:14px;padding:6px 4px;cursor:pointer}
+.lbtn{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 .logl{list-style:none;margin:0;padding:0;display:grid;gap:8px}.logl li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line)}
 .logpre{white-space:pre-wrap;font:inherit;font-size:14px;background:var(--bg,#f6f6f4);padding:12px;border-radius:12px;margin:0}
 .runsheet{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 44px);background:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 30px rgba(0,0,0,.35)}.runsheet b{flex:1 1 100%}
@@ -890,10 +892,21 @@ const logKey=(cat,place,name)=>cat+'|'+place+'|'+name;
 function logBtns(cat,place,name){const k=logKey(cat,place,name),e=MYLOG[k]||{},v=LOGV[cat];
   return `<span class="logb" data-logk="${esc(k)}"><button class="lbtn${e.n?' on':''}" data-logdo="rode" aria-pressed="${!!e.n}">${e.n?'✓ '+v[1]+(e.n>1?' '+e.n+'×':''):v[0]}</button><button class="lbtn lheart${e.f?' on':''}" data-logdo="fav" aria-label="Favorite" aria-pressed="${!!e.f}">${e.f?'♥':'♡'}</button></span>`}
 function logDo(k,what){const [cat,place,...rest]=k.split('|'),name=rest.join('|');const e=MYLOG[k]||{cat,place,name,n:0,f:false};
-  if(what==='rode'){e.n=(e.n||0)+1;e.last=Date.now();track(`log/${cat}/${place}/${name}`,1);toast(`${LOGV[cat][1]} ${name}. It’s in your log.`)}
+  if(what==='rode'){e.n=(e.n||0)+1;e.last=Date.now();track(`log/${cat}/${place}/${name}`,1);logSnack(k,`${LOGV[cat][1]} ${name}. It’s in your log.`)}
   else{e.f=!e.f;if(e.f){track(`fav/${cat}/${place}/${name}`,1);toast('Saved to your favorites')}}
   MYLOG[k]=e;store.set('ng-log',MYLOG);document.querySelectorAll(`[data-logk="${CSS.escape(k)}"]`).forEach(x=>x.outerHTML=logBtns(cat,place,name));updLogCnt()}
-function logUndo(k){const e=MYLOG[k];if(!e||!e.n)return;e.n--;if(!e.n&&!e.f)delete MYLOG[k];store.set('ng-log',MYLOG)}
+function logUndo(k){const e=MYLOG[k];if(!e||!e.n)return false;e.n--;if(!e.n&&!e.f)delete MYLOG[k];store.set('ng-log',MYLOG);
+  const [cat,place,...rest]=k.split('|'),name=rest.join('|');track(`unlog/${cat}/${place}/${name}`,1);document.querySelectorAll(`[data-logk="${CSS.escape(k)}"]`).forEach(x=>x.outerHTML=logBtns(cat,place,name));updLogCnt();if(location.hash==='#mylog')route();return true}
+function logSnack(k,msg){document.querySelectorAll('.logsnack').forEach(x=>x.remove());$('#toast').classList.remove('on');const sn=document.createElement('div');sn.className='logsnack';sn.setAttribute('role','status');
+  sn.innerHTML=`<span>${esc(msg)}</span><button data-logundo>Undo</button>`;document.body.appendChild(sn);requestAnimationFrame(()=>sn.classList.add('on'));
+  const t=setTimeout(()=>{sn.classList.remove('on');setTimeout(()=>sn.remove(),250)},4500);
+  sn.querySelector('[data-logundo]').onclick=()=>{clearTimeout(t);sn.remove();if(logUndo(k))toast('Undone')}}
+let _lp=null,_lpFired=false;
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('[data-logdo="rode"].on');if(!b)return;_lpFired=false;const k=b.closest('[data-logk]').dataset.logk;
+  _lp=setTimeout(()=>{_lpFired=true;if(logUndo(k)){toast('Removed one from your log');if(navigator.vibrate)try{navigator.vibrate(20)}catch(x){}}},550)});
+['pointerup','pointercancel','pointerleave'].forEach(ev=>document.addEventListener(ev,()=>{clearTimeout(_lp)},true));
+document.addEventListener('contextmenu',e=>{if(e.target.closest('[data-logdo]'))e.preventDefault()});
+document.addEventListener('click',e=>{if(_lpFired&&e.target.closest('[data-logdo]')){e.stopImmediatePropagation();e.preventDefault();_lpFired=false}},true);
 function placeName(cat,id){if(cat==='ski')return ((MX.ski&&MX.ski.items||[]).find(x=>x.id===id)||{}).name||id;if(cat==='trails')return ((MX.trails&&MX.trails.items||[]).find(x=>x.id===id)||{}).name||id;return P(id)?P(id).name:id}
 function updLogCnt(){const n=Object.keys(MYLOG).length;document.querySelectorAll('[data-logcnt]').forEach(x=>x.textContent=n?`(${n})`:'')}
 function logSummary(){const L=Object.values(MYLOG),by=c=>L.filter(x=>x.cat===c);const out=[];
@@ -914,7 +927,7 @@ function myLogView(){const L=Object.entries(MYLOG);const sect=cat=>{const v=LOGV
   return `<section class="band"><div class="wrap" style="max-width:780px"><div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / My Colorado log</div><h1>My Colorado log</h1><p class="lede">Runs you’ve ridden, trails you’ve done, courses you’ve played, and the ones you love. Share it with friends.</p>
   <div class="btns" style="margin:0 0 6px"><button class="btn sm" data-logshare>Share my season</button></div>
   ${body||'<div class="empty">Nothing here yet. Tap <b>Rode it</b> or the heart on any run, trail or golf course and it shows up here.</div>'}
-  <p class="small muted" style="margin-top:16px">Your log stays on this phone. I only see anonymous totals, like how many people rode a run, never who.</p></div></section>`}
+  <p class="small muted" style="margin-top:16px">Tapped by mistake? Press and hold the check to take one off. Your log stays on this phone. I only see anonymous totals, like how many people rode a run, never who.</p></div></section>`}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-logdo]');if(b){const k=b.closest('[data-logk]').dataset.logk;logDo(k,b.dataset.logdo);if(location.hash==='#mylog')route();return}
   if(e.target.closest('[data-logshare]')){logShare();return}});
 /* ===== Drawn ski maps from OpenStreetMap (1.1) ===== */
