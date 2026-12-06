@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "photos": [
   {
    "src": "img/me/doorway.jpg",
@@ -38,54 +38,9 @@
    "h": 1024
   },
   {
-   "src": "img/me/c5952799.jpg",
-   "caption": "",
-   "source": "C5952799",
-   "category": "me",
-   "pinned": false,
-   "w": 768,
-   "h": 1024
-  },
-  {
    "src": "img/me/329ade50.jpg",
    "caption": "A night out downtown",
    "source": "329ADE50",
-   "category": "me",
-   "pinned": false,
-   "w": 768,
-   "h": 1024
-  },
-  {
-   "src": "img/me/caefc7c3.jpg",
-   "caption": "",
-   "source": "CAEFC7C3",
-   "category": "me",
-   "pinned": false,
-   "w": 768,
-   "h": 1024
-  },
-  {
-   "src": "img/me/b484094c.jpg",
-   "caption": "Hong Kong",
-   "source": "B484094C",
-   "category": "me",
-   "pinned": false,
-   "w": 768,
-   "h": 1024
-  },
-  {
-   "src": "img/me/f4c252b2.jpg",
-   "caption": "Hong Kong harbor",
-   "source": "F4C252B2",
-   "category": "me",
-   "pinned": false,
-   "w": 1024,
-   "h": 768
-  },
-  {
-   "src": "img/me/31de2188.jpg",
-   "caption": "Palm Springs",
-   "source": "31DE2188",
    "category": "me",
    "pinned": false,
    "w": 768,
@@ -126,24 +81,6 @@
    "pinned": false,
    "w": 1024,
    "h": 768
-  },
-  {
-   "src": "img/me/18cab8bc.jpg",
-   "caption": "On the mountain at Winter Park",
-   "source": "18CAB8BC",
-   "category": "landscape",
-   "pinned": false,
-   "w": 1024,
-   "h": 768
-  },
-  {
-   "src": "img/me/650a6dff.jpg",
-   "caption": "Summer near Vail",
-   "source": "650A6DFF",
-   "category": "landscape",
-   "pinned": false,
-   "w": 768,
-   "h": 1024
   },
   {
    "src": "img/me/a8d24d4b.jpg",

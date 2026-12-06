@@ -399,7 +399,7 @@ function card(p){
   const c=p.census, m=M.areas[p.id];
   const meta=[];
   if(m?.median)meta.push('Median '+esc(m.median));
-  if(c)meta.push(fmt(c.residents)+' residents','Income '+esc(c.income));
+  if(c)meta.push(fmt(c.residents)+' residents');
   if(!c)meta.push(esc(p.columns[2].text.split('.')[0]));
   const on=saved.includes(p.id);
   const badge=unlocked?'':(FREE.includes(p.id)?'<span class="free">Free preview</span>':`<span class="lock">${lockIcon} Full guide</span>`);
@@ -436,7 +436,7 @@ function home(){
 
 function section(k){
   const list=G.profiles.filter(p=>p.section===k);
-  const sorts=k==='mountains'?[]:[['az','A to Z'],['income','Highest income'],['pop','Most residents']];
+  const sorts=k==='mountains'?[]:[['az','A to Z'],['pop','Most residents']];
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / ${SEC[k][0]}</div>
   <div class="sec-head"><div><h1>${SEC[k][0]}</h1><p class="muted" style="margin:10px 0 0">${SEC[k][1]}</p></div>
@@ -449,7 +449,6 @@ function renderList(k){
   const s=$('#sorts .on')?.dataset.sort||'az';
   const inc=p=>parseInt((p.census?.income||'0').replace(/\D/g,''))||0;
   let list=G.profiles.filter(p=>p.section===k&&(p.name+' '+intro(p)+' '+p.columns.map(c=>c.text).join(' ')).toLowerCase().includes(q));
-  if(s==='income')list.sort((a,b)=>inc(b)-inc(a));
   if(s==='pop')list.sort((a,b)=>(b.census?.residents||0)-(a.census?.residents||0));
   $('#list').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No matches. Try another word.</div>';
 }
@@ -481,11 +480,10 @@ function profile(id){
   ${deeperBlock(p)}
   </div><aside>
   ${m?`<div class="panel"><h4>Market · ${esc(m.period)}</h4><div class="big2"><div><b>${esc(m.median)}</b><small>${esc(m.label||'Typical home value')}</small></div>${m.change?`<div><b>${esc(m.change)}</b><small>Change over 12 months</small></div>`:''}</div><p class="small muted" style="margin:0">Source: ${m.url&&m.url.startsWith('https://')?`<a href="${esc(m.url)}">${esc(m.source)}</a>`:esc(m.source)}</p></div>`:
-   (p.section!=='mountains'?`<div class="panel"><h4>Market</h4><p style="margin:0" class="muted">Current figures for ${esc(p.name)} arrive with the weekly market refresh. Ask Nick for today’s comps.</p></div>`:'')}
+   (p.section!=='mountains'?`<div class="panel"><h4>Market</h4><p style="margin:0" class="muted">Typical home values for ${esc(p.name)} are on the way. Ask me for today’s prices.</p></div>`:'')}
   ${p.census2?census2Panel(p):''}${!c&&!p.census2&&p.section!=='mountains'?deeperPanel(p):''}
   ${c?`<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4>
-  <div class="big2"><div><b>${fmt(c.residents)}</b><small>Estimated residents</small></div><div><b>${esc(c.income)}</b><small>Median household income</small></div></div>
-  <h4>Age</h4>${bars(c.age)}<h4>Education, age 25+</h4>${bars(c.education,'c')}
+  <div class="big2"><div><b>${fmt(c.residents)}</b><small>Estimated residents</small></div></div>
   <p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. <a href="#sources">About these estimates</a></p></div>`:
   (p.census2||p.section!=='mountains')?'':`<div class="panel"><h4>Planning a visit?</h4><p>Check current conditions and seasonal closures before choosing your route.</p><a href="https://www.cotrip.org">Colorado road conditions · COtrip</a></div>`}
   </aside></div>
@@ -542,10 +540,8 @@ function renderCompare(){
   const row=(l,f,n)=>`<tr><th scope="row">${l}</th>${ps.map(p=>`<td class="${n?'n':''}">${f(p)}</td>`).join('')}</tr>`;
   const c=p=>p.census;
   $('#cmp').innerHTML=`<table><thead><tr><th></th>${ps.map(p=>`<th><a href="#p-${p.id}">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>
-  ${row('Market',p=>esc(M.areas[p.id]?.median||'Weekly refresh'),1)}
-  ${row('Residents',p=>c(p)?fmt(c(p).residents):p.census2?fmt(p.census2.residents):'—',1)}${row('Median income',p=>c(p)?esc(c(p).income):p.census2?esc(p.census2.income):'—',1)}
-  ${ps.every(c)?Object.keys(ps[0].census.age).map(k=>row('Age '+k,p=>c(p).age[k]+'%',1)).join(''):''}
-  ${row('Bachelor’s or higher',p=>c(p)?(c(p).education['Bachelor’s']+c(p).education['Master’s']+c(p).education['Professional / doctorate']).toFixed(1)+'%':p.census2?p.census2.ba+'%':'—',1)}
+  ${row('Typical home value',p=>esc(M.areas[p.id]?.median||'Coming soon'),1)}
+  ${row('Residents',p=>c(p)?fmt(c(p).residents):p.census2?fmt(p.census2.residents):'—',1)}
   ${row('Homes',p=>esc(p.columns[0].text))}${row('Daily life',p=>esc(p.columns[1].text))}${row('Tradeoffs',p=>esc(p.columns[2].text))}
   </tbody></table>`;
 }
@@ -872,7 +868,7 @@ function areaBlock(id){
   ${rid&&DN.runs&&DN.runs[rid]?`<div class="dn"><h3>Runs I’d point you to</h3>${runList(rid,a)}</div>`:''}`;
 }
 
-function census2Panel(p){const c=p.census2;return `<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4><div class="big2"><div><b>${fmt(c.residents)}</b><small>Residents</small></div><div><b>${esc(c.income)}</b><small>Median household income</small></div></div><div class="big2"><div><b>${c.age}</b><small>Median age</small></div><div><b>${c.ba}%</b><small>Bachelor’s degree or higher</small></div></div><div class="big2"><div><b>${esc(c.home)}</b><small>Median owner home value (Census)</small></div></div><p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. U.S. Census Bureau, American Community Survey.</p></div>`}
+function census2Panel(p){const c=p.census2;return `<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4><div class="big2"><div><b>${fmt(c.residents)}</b><small>Residents</small></div><div><b>${esc(c.home)}</b><small>Median owner home value (Census)</small></div></div><p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. U.S. Census Bureau, American Community Survey.</p></div>`}
 function deeperPanel(p){return `<div class="panel"><h4>Want the real story?</h4><p class="muted" style="margin:0 0 12px">Ask me about the blocks I’d walk first and today’s prices in ${esc(p.name)}.</p><button class="btn sm" data-lead="deeper" data-place="${esc(p.name)}">Go deeper with Nick</button></div>`}
 function deeperBlock(p){return `<div class="panel deeper" style="margin-top:28px"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><h3 style="margin:0 0 6px">Go deeper on ${esc(p.name)}</h3><p style="margin:0">This page is the start. For the street by street story, which blocks hold value, what’s about to change, the homes that never hit the market and what I’d pay today, let’s talk. No pressure, just a real conversation.</p><div class="btns" style="margin-top:12px"><button class="btn sm" data-lead="deeper" data-place="${esc(p.name)}">Go deeper with Nick</button><a class="btn ghost sm" href="tel:7208298938">Call 720.829.8938</a></div></div></div></div>`}
 
@@ -893,9 +889,6 @@ function statCards(id){
   const vs=(a,b,unit)=>{if(c.id==='denver')return 'The baseline for the metro.';const p=Math.round((a-b)/b*100);return p===0?'About the same as Denver.':`${Math.abs(p)}% ${p>0?'higher':'lower'} than Denver${unit||''}.`};
   const cards=[
    ['Residents',c.pop.toLocaleString('en-US'),c.pop>100000?'A full sized city with its own downtown energy.':c.pop>25000?'Big enough for everything you need, small enough to feel local.':'Small town scale. People know their neighbors.'],
-   ['Median household income',usd(c.income),vs(c.income,d.income)],
-   ['Median age',String(c.age),c.age<36?'A younger crowd than most of the metro.':c.age>42?'More settled, established households.':'Right in the metro’s sweet spot.'],
-   ['Bachelor’s degree or higher',c.ba+'%',vs(c.ba,d.ba,' in share of adults')],
    ['Median owner home value',usd(c.home),'Census estimate, which runs behind the market. Ask me for today’s prices.']];
   return `<div class="deck" id="deck" aria-label="${esc(c.name)} Census numbers">${cards.map(x=>`<div class="scard"><div><small>${esc(c.name)} · ${esc(x[0])}</small><b>${esc(x[1])}</b></div><p>${esc(x[2])}</p></div>`).join('')}
   <div class="scard"><div><small>${esc(c.name)}</small><b style="font-size:28px">What do the numbers mean for you?</b></div><p>Numbers start the conversation. I’ll tell you the story behind them.</p><div class="btns"><button class="btn sm" data-lead="deeper" data-place="${esc(c.name)}">Go deeper with Nick</button>${c.link&&c.link!=='#'?`<a class="btn sm" href="${esc(c.link)}" style="background:transparent;color:#fff;border-color:#fff">Open the guide</a>`:''}</div></div></div>
@@ -942,7 +935,7 @@ function route(){
   else if(h==='living'){app.innerHTML=living();renderLiving();
     $('#city').onclick=e=>{const b=e.target.closest('[data-city]');if(!b)return;$('#city .on').classList.remove('on');b.classList.add('on');renderLiving()};
     $('#ltabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;$('#ltabs .on').classList.remove('on');b.classList.add('on');renderLiving()}}
-  else if(h==='compare'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Compare places side by side</h1><p class="lede">Put up to three neighborhoods next to each other: residents, income, age, education, homes and tradeoffs.</p>${paywall('Compare')}</div></section>`}
+  else if(h==='compare'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Compare places side by side</h1><p class="lede">Put up to three neighborhoods next to each other: residents, home values, homes, daily life and tradeoffs.</p>${paywall('Compare')}</div></section>`}
   else if(h==='compare'){app.innerHTML=compare();renderCompare();app.querySelectorAll('[data-cmp]').forEach(s=>s.onchange=renderCompare)}
   else if(h==='market'){app.innerHTML=market();alerts()}
   else if(h==='saved'){app.innerHTML=savedView();
