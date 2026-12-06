@@ -326,6 +326,7 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .dots{display:flex;gap:6px;justify-content:center}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--coral)}
 .cchips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}.cchips::-webkit-scrollbar{display:none}
 .cchips button{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}.cchips button.on{background:#16233a;color:#fff;border-color:#16233a}
+.explore a.tile-t{background:color-mix(in srgb,var(--c) 12%,var(--bg,#faf8f4))}
 .explore a.mkt-tile{--c:var(--pine);background:color-mix(in srgb,var(--pine) 13%,var(--bg,#faf8f4))}
 .mktpick{width:100%;max-width:420px;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel,transparent);color:var(--ink)}
 </style>
@@ -443,14 +444,14 @@ function home(){
   <p class="sig">Nick Bruce</p>
   <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#denver">Explore Denver</a></div>
   </div></section>
-  ${homeTools()}
-  <section class="band" style="padding-top:0"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to begin?</h2><p class="muted" style="margin:0">Answer a few quick questions and I’ll match you with neighborhoods, ski mountains, trails, restaurants and lounges I’d point you to first.</p></div><a class="btn" href="#match">Find my match</a></div></div></section>
+  <section class="band"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to begin?</h2><p class="muted" style="margin:0">Answer a few quick questions and I’ll match you with neighborhoods, ski mountains, trails, restaurants and lounges I’d point you to first.</p></div><a class="btn" href="#match">Find my match</a></div></div></section>
   <section class="band" style="padding-top:0"><div class="wrap">
   <h2 style="margin-bottom:20px">Explore the guide</h2>
   <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
   ${ms&&ms.stats&&ms.stats.length?`<a href="#market" class="mkt-tile"><strong>The market right now</strong><span class="muted">How’s the market where you want to live? Metro detached median ${esc(ms.stats[0][1])} (${esc(String(ms.stats[0][2]).replace(/\.$/,''))}). Tap to pick a neighborhood.</span></a>`:''}
-  <a href="#living" style="--c:var(--plum);background:var(--panel);border:1px solid var(--line)"><strong>Living in Colorado</strong><span class="muted">Denver and Boulder: climate, schools, food, music, shopping and the year’s events.</span></a></div>
+  <a href="#lift" class="tile-t" style="--c:var(--glacier)"><strong>Trail maps for the lift</strong><span class="muted">Painted maps of 17 mountains with every run and lift. They work on the chairlift with no signal.</span></a><a href="#match-trails" class="tile-t" style="--c:#8a6a3b"><strong>Find my trail</strong><span class="muted">Hikes, runs, mountain bike trails and road rides matched to you.</span></a><a href="#living" class="tile-t" style="--c:var(--plum)"><strong>Living in Colorado</strong><span class="muted">Denver and Boulder: climate, schools, food, music, shopping and the year’s events.</span></a></div>
   </div></section>
+  ${homeTools()}
   <section class="band slband"><div class="wrap">
   <p class="eyebrow sl-eye">Start here</p><h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px;max-width:56ch">Pick two or three places for a first visit. Save a set with one tap, then send it to me and we’ll plan the day.</p>
   <div class="shortlists">${G.shortlists.map((s,i)=>{const c=['var(--gold)','var(--pine)','var(--glacier)','var(--coral)','var(--plum)'][i%5];return `<div class="slcard" style="--c:${c}"><div class="slph">${s[2].slice(0,3).map(id=>`<a href="#p-${id}"><img src="img/n/${id}-s.jpg" alt="${esc(P(id).name)}" loading="lazy" decoding="async"></a>`).join('')}</div><div class="slbody"><h3>${esc(s[0])}</h3><p class="muted">${esc(s[1])}</p><div>${s[2].map(id=>`<a class="pill slpill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div><button class="btn sm slsave" type="button" onclick="saveSet(${JSON.stringify(s[2]).replace(/"/g,'&quot;')},this)">${s[2].every(id=>saved.includes(id))?'Saved to your shortlist ✓':'Save this set'}</button></div></div>`}).join('')}</div>
