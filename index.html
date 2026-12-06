@@ -586,7 +586,7 @@ function contact(){
   <h1>Let’s find your part of Colorado</h1><p class="muted" style="margin:10px 0 0">Clients get the full guide free. Ask me for your code.</p><p class="lede">Tell me how you want to live in Colorado. I’ll help you narrow down where to look.</p>
   <div class="panel"><h3>${esc(c.name)}</h3><p class="muted">${esc(c.title)}</p>
   <p style="font-size:20px;margin:0">${esc(c.phone)}<br>${esc(c.email)}</p>
-  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div><div class="btns" style="margin-top:10px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#quiz">Find my neighborhood</a></div></div>
+  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="sms:+17208298938">Text</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div><div class="btns" style="margin-top:10px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#quiz">Find my neighborhood</a></div></div>
   </div><div><img class="headshot" src="img/nick.jpg" alt="Nick Bruce" loading="lazy"><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div>${GAL.photos.length?`<h3 style="margin-top:28px">Out and about with Nick</h3><div class="gal">${GAL.photos.map((x,i)=>`<button data-gal="${i}" aria-label="${esc(x.caption||'Photo of Nick')}"><img src="${esc(galSrc(x))}" alt="${esc(x.caption||'Nick Bruce')}" loading="lazy" data-local="${esc(x.src)}" onerror="galFallback(this)"></button>`).join('')}</div>`:''}</div></div></section>`;
 }
 
@@ -701,34 +701,38 @@ function quizResults(){
 }
 function leadModal(source){
   const ctx={deeper:['Go deeper with Nick','Tell me what you’re weighing and I’ll send you the real story on '+(window._leadPlace||'this place')+'.'],quiz:['Send my matches to Nick','I’ll reply with homes in your top areas and today’s prices.'],shortlist:['Send my shortlist to Nick','I’ll reply with homes in these places and what to see first.'],code:['Get your free code','Working with me? I’ll send your free code for the full guide.'],unlock:['Unlock the full guide free','Enter your name and email and the full guide opens right away. I’ll send a short welcome note, never spam.'],contact:['Send Nick a note','Tell me what you’re looking for and I’ll get back to you personally.']}[source]||['Send Nick a note',''];
-  const me=store.get('ng-me',{});
+  const me=store.get('ng-me',{});const svc=!!(CFG.leadEndpoint&&CFG.leadKey);
   const o=document.createElement('div');o.className='lmodal';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',ctx[0]);
   o.innerHTML=`<form class="lbox" novalidate><button type="button" class="lx" aria-label="Close">×</button>
   <div class="byline"><img class="av" src="img/nick-sq.jpg" alt="" style="width:52px;height:52px"><h3 style="margin:0">${esc(ctx[0])}</h3></div>
   <p class="muted" style="margin:10px 0 16px">${esc(ctx[1])}</p>
   <label>Name<input name="name" autocomplete="name" required value="${esc(me.name||'')}"></label>
-  <label>Email<input name="email" type="email" autocomplete="email" required value="${esc(me.email||'')}"></label>
-  ${source==='unlock'?'':`<label>Phone <span class="small muted">optional</span><input name="phone" type="tel" autocomplete="tel" value="${esc(me.phone||'')}"></label>
+  <label>Email <span class="small muted">${svc?'or phone below':'optional'}</span><input name="email" type="email" autocomplete="email" value="${esc(me.email||'')}"></label>
+  <label>Phone <span class="small muted">${svc?'or email above':'optional'}</span><input name="phone" type="tel" autocomplete="tel" value="${esc(me.phone||'')}"></label>
+  ${source==='unlock'?'':`
   <label>When are you hoping to move?<select name="when">${[['','Choose one'],...QS.find(q=>q.k==='when').o].map(x=>`<option value="${x[0]}"${(me.when||quiz.a.when)===x[0]?' selected':''}>${esc(x[1])}</option>`).join('')}</select></label>
   <label>Anything I should know? <span class="small muted">optional</span><textarea name="msg" rows="3"></textarea></label>`}
-  <p class="small muted" style="margin:10px 0 0">By sending, you agree Nick Bruce may contact you by email${source==='unlock'?'':', and by phone or text message (including automated texts) if you add a number,'} about Colorado real estate. Consent isn’t a condition of any purchase.${source==='unlock'?'':' Msg &amp; data rates may apply. Reply STOP to opt out.'} Unsubscribe anytime. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
+  <p class="small muted" style="margin:10px 0 0">By sending, you agree Nick Bruce may reply by email, phone or text message about Colorado real estate. Consent isn’t a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to any text to opt out. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
   <p class="lerr small" role="alert"></p>
-  <button class="btn" type="submit" style="width:100%;margin-top:6px">${source==='unlock'?'Unlock the full guide':'Send to Nick'}</button></form>`;
+  ${svc?`<button class="btn" type="submit" style="width:100%;margin-top:6px">${source==='unlock'?'Unlock the full guide':'Send to Nick'}</button>`:`<div class="btns" style="margin-top:6px"><button class="btn" type="submit" data-via="email" style="flex:1">Email Nick</button><button class="btn ghost" type="submit" data-via="text" style="flex:1">Text Nick</button></div><p class="small muted" style="margin:8px 0 0">No email? Tap Text Nick and your message opens in Messages, ready to send.</p>`}</form>`;
   const close=()=>{o.remove();document.removeEventListener('keydown',k)};const k=e=>{if(e.key==='Escape')close()};
   document.addEventListener('keydown',k);o.addEventListener('click',e=>{if(e.target===o||e.target.closest('.lx'))close()});
   o.querySelector('form').onsubmit=async e=>{
-    e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));const err=o.querySelector('.lerr');
-    if(!d.name?.trim()||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email||'')){err.textContent='Please add your name and a valid email.';return}
-    const btn=f.querySelector('[type=submit]');btn.disabled=true;btn.textContent='Sending…';
+    e.preventDefault();const f=e.target,d=Object.fromEntries(new FormData(f));const err=o.querySelector('.lerr');const via=(e.submitter&&e.submitter.dataset.via)||'svc';
+    const okEmail=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email||''),okPhone=(d.phone||'').replace(/\D/g,'').length>=10;
+    if(!d.name?.trim()){err.textContent='Please add your name.';return}
+    if(via==='svc'&&!okEmail&&!okPhone){err.textContent='Please add an email or a phone number so I can reply.';return}
+    if(d.email&&!okEmail){err.textContent='That email doesn’t look right.';return}
+    const btn=e.submitter||f.querySelector('[type=submit]');const btxt=btn.textContent;btn.disabled=true;btn.textContent='Opening…';
     store.set('ng-me',{name:d.name,email:d.email,phone:d.phone||me.phone||'',when:d.when||me.when||''});
-    const ok=await sendLead(source,d);
+    const ok=await sendLead(source,d,via);
     if(source==='unlock'){unlocked=true;store.set('ng-unlocked',true);track('lead-unlock',1);close();toast('Full guide unlocked. Enjoy!');route();return}
     if(ok){track('lead-'+source,1);o.querySelector('form').innerHTML=`<div style="text-align:center;padding:18px 6px"><img class="av" src="img/nick-sq.jpg" alt="" style="width:72px;height:72px"><h3 style="margin:14px 0 6px">Got it, thank you!</h3><p class="muted" style="margin:0 0 18px">I’ll be in touch soon, usually the same day. Talk soon!</p><p class="sig" style="margin:0 0 16px">Nick Bruce</p><button type="button" class="btn sm lx2">Back to the guide</button></div>`;o.querySelector('.lx2').onclick=close}
-    else{btn.disabled=false;btn.textContent='Send to Nick';err.textContent='That didn’t go through. Check your connection and try again, or call 720.829.8938.'}
+    else{btn.disabled=false;btn.textContent=btxt;err.textContent='That didn’t go through. Check your connection and try again, or call 720.829.8938.'}
   };
   document.body.appendChild(o);setTimeout(()=>o.querySelector('input')?.focus(),50);
 }
-async function sendLead(source,d){
+async function sendLead(source,d,via){
   const list=saved.map(i=>P(i)?.name).filter(Boolean);
   const matches=quiz.step>=QS.length?scorePlaces(quiz.a).slice(0,unlocked?6:3).map(r=>r.p.name):[];
   const ans=Object.entries(quiz.a).map(([k,v])=>Array.isArray(v)?v.map(x=>QLAB[k+':'+x]).join(', '):QLAB[k+':'+v]).join(' | ');
@@ -737,6 +741,10 @@ async function sendLead(source,d){
   if(CFG.leadEndpoint&&CFG.leadKey){
     try{const r=await fetch(CFG.leadEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CFG.leadKey,...body})});const j=await r.json().catch(()=>({}));if(r.ok&&j.success!==false)return true}catch(e){}
     return false;
+  }
+  if(via==='text'){
+    const sms=[`Hi Nick, it’s ${d.name}.`,d.msg||'',body.move_timeline?`Timeline: ${body.move_timeline}.`:'',matches.length?`My top matches: ${matches.join(', ')}.`:'',list.length?`My shortlist: ${list.join(', ')}.`:'',source==='deeper'&&window._leadPlace?`Asking about ${window._leadPlace}.`:'',source==='code'?'Could I get a free code for the full guide?':'',d.email?`Email: ${d.email}`:''].filter(Boolean).join(' ');
+    location.href=`sms:${CFG.leadPhone||'+17208298938'}?&body=${encodeURIComponent(sms)}`;return true;
   }
   const txt=Object.entries(body).filter(([k,v])=>v&&!['subject','from_name','botcheck'].includes(k)).map(([k,v])=>`${k.replace(/_/g,' ')}: ${v}`).join('\n');
   location.href=`mailto:${encodeURIComponent(CFG.leadEmail||G.contact.email)}?subject=${encodeURIComponent(body.subject)}&body=${encodeURIComponent(txt)}`;
