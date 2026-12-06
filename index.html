@@ -557,7 +557,7 @@ function market(){
   <p class="small muted" style="margin:10px 0 0">Source: ${b.url?.startsWith('https://')?`<a href="${esc(b.url)}">${esc(b.source)}</a>`:esc(b.source)}</p>`;
   const areas=Object.entries(M.areas);
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Market</div>
-  <h1>Market update</h1><p class="muted" style="margin:10px 0 28px">Refreshed ${esc(M.nextRefresh.toLowerCase())}. Last updated ${esc(nice(M.updated))}.</p>
+  <h1>Market update</h1><p class="muted" style="margin:10px 0 28px">Refreshed ${esc(M.nextRefresh.charAt(0).toLowerCase()+M.nextRefresh.slice(1))}. Last updated ${esc(nice(M.updated))}.</p>
   <h2 style="margin:0 0 6px">How’s the market where you’re looking?</h2><p class="muted" style="margin:0 0 14px">Pick a neighborhood or town to see its numbers.</p>
   <select id="mktPick" class="mktpick" aria-label="Pick a neighborhood"><option value="">Choose a place</option>${[['denver','Denver neighborhoods'],['metro','Metro and Front Range'],['mountains','Mountain towns']].map(([k,l])=>`<optgroup label="${l}">${G.profiles.filter(p=>p.section===k).sort((x,y)=>x.name.localeCompare(y.name)).map(p=>`<option value="${p.id}"${p.id===window._mktSel?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>
   <div id="mktCard">${mktCard(window._mktSel)}</div>
