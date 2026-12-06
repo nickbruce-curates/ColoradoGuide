@@ -293,7 +293,7 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .skiwrap{position:relative;width:100%;line-height:0;background:#eef2f6}.skibg{display:block;width:100%;height:auto}.skisvg{position:absolute;inset:0;width:100%;height:100%}
 .skisvg .rl{stroke-width:2.2px;vector-effect:non-scaling-stroke}.skisvg .rl.dbl{stroke-dasharray:6 3}.skisvg .rl.gl{stroke-dasharray:.1 5.5;stroke-width:3.6px}.skisvg .rl.gl.dbl{stroke-dasharray:.1 5.5}.skisvg .hlp{stroke:#e8b04b;stroke-width:9px;opacity:.9;vector-effect:non-scaling-stroke}
 .skisvg .lf{stroke:#b3261e;stroke-width:2.4px;vector-effect:non-scaling-stroke}.skisvg .lf.sm{stroke-width:1.4px}.skisvg .ld{fill:#b3261e;stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke;r:calc(var(--fs,20px)*var(--kl,1)*.14)}
-.skisvg text{font-weight:700}.skisvg .L1{font-size:calc(var(--fs)*var(--k1,1));stroke-width:calc(var(--fs)*var(--k1,1)*.3)}.skisvg .L0{font-size:calc(var(--fs)*var(--k0,1));stroke-width:calc(var(--fs)*var(--k0,1)*.32);font-weight:800}
+.skisvg text{font-weight:700;cursor:pointer}.skisvg .L1{font-size:calc(var(--fs)*var(--k1,1));stroke-width:calc(var(--fs)*var(--k1,1)*.3)}.skisvg .L0{font-size:calc(var(--fs)*var(--k0,1));stroke-width:calc(var(--fs)*var(--k0,1)*.32);font-weight:800}
 .skisvg .L2{display:none;font-size:calc(var(--fs)*var(--k2,1));stroke-width:calc(var(--fs)*var(--k2,1)*.3);font-weight:600}.skisvg.z2 .L2{display:inline}.skisvg .L1b,.skisvg .tg{font-style:italic}.skisvg .LL{display:none}.skisvg.z1 .L1b,.skisvg.z1 .LL{display:inline}
 .skisvg .tg{font-style:italic}.skisvg .LL{fill:#b3261e;font-style:italic;font-size:calc(var(--fs)*var(--kl,1));stroke-width:calc(var(--fs)*var(--kl,1)*.3)}
 .skisc{display:block}.skisc .skiwrap{margin:auto;flex:none}.skicr{color:#c8d0da;font-size:11px;padding:6px 12px calc(env(safe-area-inset-bottom) + 8px);text-align:center}
@@ -301,6 +301,10 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .skimap .skihead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.skifr{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f6f8fa}
 .skilock{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(transparent,rgba(255,255,255,.96) 35%);text-align:center}.skilock p{margin:0 0 10px}
 .skileg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px}.skileg span{display:inline-flex;align-items:center;gap:6px}.skileg i{display:inline-block;width:18px;height:4px;border-radius:2px}.skileg i.dots{height:5px;background:radial-gradient(circle,#111 1.6px,transparent 1.8px) 0 0/6px 5px repeat-x}.skileg i.dash{background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 9px)}
+.logb{display:inline-flex;gap:6px;align-items:center}.lbtn{min-height:32px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--panel);font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer}.lbtn.on{background:var(--pine);border-color:var(--pine);color:#fff}.lbtn.lheart{padding:0 10px;font-size:16px}.lbtn.lheart.on{background:var(--coral);border-color:var(--coral)}
+.logl{list-style:none;margin:0;padding:0;display:grid;gap:8px}.logl li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line)}
+.logpre{white-space:pre-wrap;font:inherit;font-size:14px;background:var(--bg,#f6f6f4);padding:12px;border-radius:12px;margin:0}
+.runsheet{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 44px);background:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 30px rgba(0,0,0,.35)}.runsheet b{flex:1 1 100%}
 .liftpop{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;padding:24px;background:rgba(10,14,20,.55);opacity:0;transition:opacity .2s}.liftpop.on{opacity:1}.lpcard{max-width:360px;width:100%;background:var(--panel);border-radius:22px;padding:28px 24px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);transform:scale(.94);transition:transform .2s}.liftpop.on .lpcard{transform:scale(1)}.lpcard h2{margin:6px 0 8px}.lpcard p{margin:0 0 6px}.lpchk{width:64px;height:64px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:700;color:#fff;background:var(--pine)}
 .liftov{position:fixed;inset:0;z-index:9999;background:#0b0f14;display:flex;flex-direction:column}.liftbar{display:flex;gap:8px;justify-content:flex-end;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px}.liftsc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;display:flex}.liftsc img{display:block;width:100%;max-width:none;height:auto;margin:auto;flex:none}.liftbar .btn{background:#fff;color:#111;border-color:#fff}
 .lv1{background:#dff3e4;color:#1d6b35}.lv2{background:#dde8fb;color:#1f4fa3}.lv3{background:#e6e6e6;color:#111}.lv4{background:#222;color:#fff}
@@ -828,7 +832,7 @@ function matchHub(){
   const done=c=>c.p==='quiz'?quiz.step>=QS.length:(mstate[c.p]&&MX[c.p]&&mstate[c.p].step>=MX[c.p].questions.length);
   const cards=[{k:'quiz',p:'quiz',t:'Find my neighborhood',d:'Six quick questions, the Colorado neighborhoods I’d show you first.',ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, personal picks. Choose what you’re looking for.</p>
-  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="tag">${PH[c.p][2]}${done(c)?'<span class="mxdone">Your results</span>':''}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div><div style="margin-top:22px">${liftBand()}</div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
+  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="tag">${PH[c.p][2]}${done(c)?'<span class="mxdone">Your results</span>':''}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div><div style="margin-top:22px">${liftBand()}</div><div class="panel liftband" style="margin-top:12px;border-color:var(--coral)"><div><h3 style="margin:0 0 4px">My Colorado log <span class="small muted" data-logcnt>${Object.keys(MYLOG).length?'('+Object.keys(MYLOG).length+')':''}</span></h3><p class="muted" style="margin:0">Runs you’ve ridden, trails you’ve done, courses you’ve played. Share your season with friends.</p></div><a class="btn sm" href="#mylog">Open my log</a></div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
 }
 function matchView(k){
   const m=MX[k];if(!m)return matchHub();
@@ -847,7 +851,7 @@ function matchView(k){
 function matchResults(k){
   const m=MX[k],st=mstate[k],nat=native(),open=unlocked,all=mxScore(m,st.a),N=open?6:3,top=all.slice(0,N);
   const maps=it=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' '+it.area+' '+(m.mapq||''))}`;
-  const card=(r,i)=>{const lock=false;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p><p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${k==='ski'?skiBtns(r.it):`${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">Website</a>`:''}${k==='trails'&&m.cotrex?`<a class="btn ghost sm" href="${esc(m.cotrex)}" target="_blank" rel="noopener">Trail map</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Directions</a>`}</div>${k==='ski'?zoneList(r.it,st.a):''}<div class="runbox" id="rb-${r.it.id}"></div>`}</div>`};
+  const card=(r,i)=>{const lock=false;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p><p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${k==='ski'?skiBtns(r.it):`${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">Website</a>`:''}${k==='trails'&&m.cotrex?`<a class="btn ghost sm" href="${esc(m.cotrex)}" target="_blank" rel="noopener">Trail map</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Directions</a>`}</div>${k==='trails'?`<div style="margin-top:10px">${logBtns('trails',r.it.id,r.it.name)}</div>`:''}${k==='ski'?zoneList(r.it,st.a):''}<div class="runbox" id="rb-${r.it.id}"></div>`}</div>`};
   const gate=!open&&all.length>3?gateMore('Three more picks'):'';
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
@@ -869,7 +873,7 @@ function rankRuns(id,a){
 function runList(id,a){
   const all=rankRuns(id,a),N=unlocked?6:3,top=all.slice(0,N);
   if(!top.length)return '';
-  return `<ol class="runl">${top.map((x,i)=>`<li><b>${i+1}. ${esc(x.r.n)}</b><span class="lv ${LVL[x.r.l][1]}">${LVL[x.r.l][0]}</span>${x.r.a?`<span class="small muted"> · ${esc(x.r.a)}</span>`:''}<p class="small" style="margin:4px 0 0">${esc(x.r.d)}</p></li>`).join('')}</ol>
+  return `<ol class="runl">${top.map((x,i)=>`<li><b>${i+1}. ${esc(x.r.n)}</b><span class="lv ${LVL[x.r.l][1]}">${LVL[x.r.l][0]}</span>${x.r.a?`<span class="small muted"> · ${esc(x.r.a)}</span>`:''}<p class="small" style="margin:4px 0 6px">${esc(x.r.d)}</p>${logBtns('ski',id,x.r.n)}</li>`).join('')}</ol>
   ${!unlocked&&all.length>3?`<div class="dn"><div class="dnmore"><span class="small">Three more runs, ranked for you, in the full guide.</span>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free</button>`}</div></div>`:''}
   <p class="small muted" style="margin:8px 0 0">${a&&a.level?'Ranked for how you ride'+((a.style||[]).length?' and what you love':'')+'.':'Take Find my mountain to rank these for how you ride.'} Trail names and ratings can change, so check the resort’s trail map.</p>`;
 }
@@ -879,6 +883,40 @@ function runPicker(a){
   return `<div class="panel runpick"><h3 style="margin:0 0 6px">My runs at any resort</h3><p class="muted" style="margin:0 0 12px">Pick a mountain and I’ll rank its runs for how you ride.</p>
   <select id="runsel" aria-label="Choose a resort"><option value="">Choose a resort</option>${ids.sort((x,y)=>name(x).localeCompare(name(y))).map(id=>`<option value="${id}">${esc(name(id))}</option>`).join('')}</select><div id="runpickbox"></div></div>`;
 }
+/* ===== My Colorado log: rode it, played it, favorites (1.1) ===== */
+const LOGV={ski:['Rode it','Rode','run','runs','Skiing'],trails:['Did it','Did','trail','trails','Trails, hikes and rides'],golf:['Played it','Played','course','courses','Golf']};
+let MYLOG=store.get('ng-log',{});
+const logKey=(cat,place,name)=>cat+'|'+place+'|'+name;
+function logBtns(cat,place,name){const k=logKey(cat,place,name),e=MYLOG[k]||{},v=LOGV[cat];
+  return `<span class="logb" data-logk="${esc(k)}"><button class="lbtn${e.n?' on':''}" data-logdo="rode" aria-pressed="${!!e.n}">${e.n?'✓ '+v[1]+(e.n>1?' '+e.n+'×':''):v[0]}</button><button class="lbtn lheart${e.f?' on':''}" data-logdo="fav" aria-label="Favorite" aria-pressed="${!!e.f}">${e.f?'♥':'♡'}</button></span>`}
+function logDo(k,what){const [cat,place,...rest]=k.split('|'),name=rest.join('|');const e=MYLOG[k]||{cat,place,name,n:0,f:false};
+  if(what==='rode'){e.n=(e.n||0)+1;e.last=Date.now();track(`log/${cat}/${place}/${name}`,1);toast(`${LOGV[cat][1]} ${name}. It’s in your log.`)}
+  else{e.f=!e.f;if(e.f){track(`fav/${cat}/${place}/${name}`,1);toast('Saved to your favorites')}}
+  MYLOG[k]=e;store.set('ng-log',MYLOG);document.querySelectorAll(`[data-logk="${CSS.escape(k)}"]`).forEach(x=>x.outerHTML=logBtns(cat,place,name));updLogCnt()}
+function logUndo(k){const e=MYLOG[k];if(!e||!e.n)return;e.n--;if(!e.n&&!e.f)delete MYLOG[k];store.set('ng-log',MYLOG)}
+function placeName(cat,id){if(cat==='ski')return ((MX.ski&&MX.ski.items||[]).find(x=>x.id===id)||{}).name||id;if(cat==='trails')return ((MX.trails&&MX.trails.items||[]).find(x=>x.id===id)||{}).name||id;return P(id)?P(id).name:id}
+function updLogCnt(){const n=Object.keys(MYLOG).length;document.querySelectorAll('[data-logcnt]').forEach(x=>x.textContent=n?`(${n})`:'')}
+function logSummary(){const L=Object.values(MYLOG),by=c=>L.filter(x=>x.cat===c);const out=[];
+  const ski=by('ski'),tr=by('trails'),gf=by('golf');
+  if(ski.length){const mtns=new Set(ski.filter(x=>x.n).map(x=>x.place));const fav=ski.find(x=>x.f);out.push(`Skiing: ${ski.filter(x=>x.n).length} ${ski.filter(x=>x.n).length===1?'run':'runs'} at ${mtns.size} ${mtns.size===1?'mountain':'mountains'}${fav?`. Favorite: ${fav.name} at ${placeName('ski',fav.place)}`:''}`)}
+  if(tr.length){const fav=tr.find(x=>x.f);out.push(`Trails: ${tr.filter(x=>x.n).length} ${tr.filter(x=>x.n).length===1?'trail':'trails'} done${fav?`. Favorite: ${fav.name}`:''}`)}
+  if(gf.length){const fav=gf.find(x=>x.f);out.push(`Golf: ${gf.filter(x=>x.n).length} ${gf.filter(x=>x.n).length===1?'course':'courses'} played${fav?`. Favorite: ${fav.name}`:''}`)}
+  return out}
+async function logShare(){const lines=logSummary();if(!lines.length){toast('Mark a run, trail or course first');return}
+  const text=`My Colorado season on Nick Curates\n${lines.join('\n')}\n\nFind your runs and trails: https://nickcurates.com`;track('log-share',1);
+  try{if(navigator.share){await navigator.share({title:'My Colorado season',text});return}}catch(e){if(e&&e.name==='AbortError')return}
+  const m=document.createElement('div');m.className='liftpop on';m.innerHTML=`<div class="lpcard" style="text-align:left"><h2 style="margin:0 0 10px">Share your season</h2><pre class="logpre">${esc(text)}</pre><div class="btns" style="margin-top:14px"><a class="btn sm" href="sms:?&body=${encodeURIComponent(text)}">Text it</a><button class="btn ghost sm" data-logcopy>Copy</button><button class="btn ghost sm" data-lpclose>Done</button></div></div>`;
+  document.body.appendChild(m);m.addEventListener('click',async e=>{if(e.target===m||e.target.closest('[data-lpclose]'))m.remove();else if(e.target.closest('[data-logcopy]')){try{await navigator.clipboard.writeText(text);toast('Copied. Paste it anywhere.')}catch(err){toast('Copy didn’t work here')}}})}
+function myLogView(){const L=Object.entries(MYLOG);const sect=cat=>{const v=LOGV[cat],it=L.filter(([k,e])=>e.cat===cat).sort((a,b)=>(b[1].f-a[1].f)||(b[1].last||0)-(a[1].last||0));if(!it.length)return '';
+    const groups={};it.forEach(([k,e])=>{(groups[e.place]=groups[e.place]||[]).push([k,e])});
+    return `<div class="panel" style="margin-top:16px"><h2 style="margin:0 0 4px">${v[4]}</h2><p class="small muted" style="margin:0 0 10px">${(()=>{const a=it.filter(x=>x[1].n).length,f=it.filter(x=>x[1].f).length;return `${a} ${a===1?v[2]:v[3]} · ${f} ${f===1?'favorite':'favorites'}`})()}</p>${Object.entries(groups).map(([pl,arr])=>`${cat==='trails'?'':`<h3 style="margin:12px 0 6px">${esc(placeName(cat,pl))}</h3>`}<ul class="logl">${arr.map(([k,e])=>`<li><span>${e.f?'♥ ':''}${esc(e.name)}${e.n?` <span class="small muted">· ${v[1].toLowerCase()} ${e.n}×</span>`:''}</span>${logBtns(cat,pl,e.name)}</li>`).join('')}</ul>`).join('')}</div>`};
+  const body=['ski','trails','golf'].map(sect).join('');
+  return `<section class="band"><div class="wrap" style="max-width:780px"><div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / My Colorado log</div><h1>My Colorado log</h1><p class="lede">Runs you’ve ridden, trails you’ve done, courses you’ve played, and the ones you love. Share it with friends.</p>
+  <div class="btns" style="margin:0 0 6px"><button class="btn sm" data-logshare>Share my season</button></div>
+  ${body||'<div class="empty">Nothing here yet. Tap <b>Rode it</b> or the heart on any run, trail or golf course and it shows up here.</div>'}
+  <p class="small muted" style="margin-top:16px">Your log stays on this phone. I only see anonymous totals, like how many people rode a run, never who.</p></div></section>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-logdo]');if(b){const k=b.closest('[data-logk]').dataset.logk;logDo(k,b.dataset.logdo);if(location.hash==='#mylog')route();return}
+  if(e.target.closest('[data-logshare]')){logShare();return}});
 /* ===== Drawn ski maps from OpenStreetMap (1.1) ===== */
 const SKM={};let SKN=null;
 const SKC={0:'#7a8590',1:'#1f8a3b',2:'#1f5fd1',3:'#111111',4:'#111111'};
@@ -913,7 +951,7 @@ function skiScale(wrap,z){const svg=wrap.querySelector('.skisvg');if(!svg)return
   svg.classList.toggle('z1',fs*sc>=3.4);svg.classList.toggle('z2',fs*sc>=6.5)}
 function skiWrap(id,m,i,hl){return `<div class="skiwrap"><img class="skibg" src="${skiPainted(id,i)}" alt="" onerror="this.remove()">${skiLayer(id,m,hl,i)}</div>`}
 function skiViewer(id,m,i,hl){
-  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><span class="small" style="color:#fff;margin-right:auto;align-self:center">Pinch to zoom. More run names appear as you zoom.</span><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc skisc">${skiWrap(id,m,i,hl)}</div><div class="skicr">Map data © OpenStreetMap contributors · OpenSkiMap · elevation: USGS, via AWS Terrain Tiles · painted by Nick Curates</div>`;
+  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><span class="small" style="color:#fff;margin-right:auto;align-self:center">Pinch to zoom. Tap a run name to log it.</span><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc skisc">${skiWrap(id,m,i,hl)}</div><div class="skicr">Map data © OpenStreetMap contributors · OpenSkiMap · elevation: USGS, via AWS Terrain Tiles · painted by Nick Curates</div>`;
   document.body.appendChild(o);document.body.style.overflow='hidden';
   const sc=o.querySelector('.liftsc'),im=o.querySelector('.skiwrap');let z=1;const maxZ=Math.max(4,Math.min(16,m.w/700));
   const setZ=(nz,cx,cy)=>{nz=Math.max(1,Math.min(maxZ,nz));const r=sc.getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const fx=(sc.scrollLeft+cx)/im.offsetWidth,fy=(sc.scrollTop+cy)/im.offsetHeight;z=nz;im.style.width=(z*100)+'%';skiScale(im,z);sc.scrollLeft=fx*im.offsetWidth-cx;sc.scrollTop=fy*im.offsetHeight-cy};
@@ -923,7 +961,9 @@ function skiViewer(id,m,i,hl){
   sc.addEventListener('touchmove',e=>{if(e.touches.length===2&&d0){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),r=sc.getBoundingClientRect();setZ(z0*d/d0,(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,(e.touches[0].clientY+e.touches[1].clientY)/2-r.top)}},{passive:false});
   sc.addEventListener('touchend',()=>{d0=0});
   sc.addEventListener('dblclick',e=>{const r=sc.getBoundingClientRect();setZ(z>1.5?1:3,e.clientX-r.left,e.clientY-r.top)});
-  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.6:1/1.6));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow=''}});
+  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.6:1/1.6));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow='';return}
+    const t=e.target.closest('.skisvg text:not(.LL)');if(t){const n=t.textContent;o.querySelector('.runsheet')?.remove();const sh=document.createElement('div');sh.className='runsheet';sh.innerHTML=`<b>${esc(n)}</b>${logBtns('ski',id,n)}<button class="qreset" data-rsclose>Close</button>`;o.appendChild(sh);return}
+    if(e.target.closest('[data-rsclose]'))o.querySelector('.runsheet')?.remove()});
   return {setZ};
 }
 function skiSrc(svg){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
@@ -1016,12 +1056,12 @@ function localList(cat,id){
   const LOC={...(DN.loc||{}),...(LC.loc||{})};out.forEach(x=>{const l=LOC[x.n];x.at=l?(l===id?'':(P(l)?P(l).name:l)):(x.from||'')});
   return out.map((x,i)=>[x,i]).sort((p,q)=>((p[0].at?1:0)-(q[0].at?1:0))||p[1]-q[1]).map(p=>p[0]);
 }
-function localBlock(cat,id,title,noun){const L=localList(cat,id);return L.length?dnItems(L,title,L.length>3?'Three free picks. The full guide has all '+L.length+'.':'',(L.length-3)+' more '+noun+' close by in the full guide.'):''}
+function localBlock(cat,id,title,noun){const L=localList(cat,id);return L.length?dnItems(L,title,L.length>3?'Three free picks. The full guide has all '+L.length+'.':'',(L.length-3)+' more '+noun+' close by in the full guide.',cat==='golf'?['golf',id]:null):''}
 const EATCAT={sushi:/japan|omakase|sushi|izakaya/i,italian:/ital|pizza/i,latin:/mexic|taco|latin|southwest|cuban|brazil/i,steak:/steak|seafood|oyster/i,brew:/brew|beer|sports bar|tap/i,brunch:/breakfast|brunch|bakery|diner|coffee|cafe/i,asian:/chinese|asian|bao|noodle|taiwan|vietnam|dumpling|wonton/i,chef:/tasting|french|seasonal|contemporary|wine|bistro/i};
-function dnItems(list,title,sub,more){
+function dnItems(list,title,sub,more,lg){
   if(!list||!list.length)return '';
   const N=unlocked?list.length:3,top=list.slice(0,N);
-  return `<div class="dn"><h3>${esc(title)}</h3>${sub?`<p class="small muted" style="margin:0">${esc(sub)}</p>`:''}<div class="dnl">${top.map(x=>`<div class="dni"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.at?` · in ${esc(x.at)}`:''}</small><p>${esc(x.d)}</p></div>`).join('')}</div>
+  return `<div class="dn"><h3>${esc(title)}</h3>${sub?`<p class="small muted" style="margin:0">${esc(sub)}</p>`:''}<div class="dnl">${top.map(x=>`<div class="dni"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.at?` · in ${esc(x.at)}`:''}</small><p>${esc(x.d)}</p>${lg?logBtns(lg[0],lg[1],x.n):''}</div>`).join('')}</div>
   ${!unlocked&&list.length>3?`<div class="dnmore"><span class="small">${esc(more)}</span>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div>`:''}</div>`;
 }
 function areaBlock(id){
@@ -1091,7 +1131,7 @@ function route(){
   if(!G||!M)return;
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
-  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift');
+  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift')||h==='mylog';
   document.querySelectorAll('#nav>a,.hsave,.hfm').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
   document.querySelectorAll('.ddmenu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec));
   const db=document.getElementById('ddbtn');if(db)db.classList.toggle('on',exp);
@@ -1115,6 +1155,7 @@ function route(){
   else if(h==='explore'){app.innerHTML=exploreView()}
   else if(h==='match'){app.innerHTML=matchHub()}
   else if(h.startsWith('match-')){app.innerHTML=matchView(h.slice(6))}
+  else if(h==='mylog'){app.innerHTML=myLogView()}
   else if(h==='lift'||h.startsWith('lift-')){app.innerHTML=liftView(h.slice(5));liftInit(h.slice(5))}
   else if(h==='settings'){app.innerHTML=settingsView();markIcon();alerts()}
   else if(h==='contact')app.innerHTML=contact();
