@@ -119,5 +119,14 @@
    "h": 1024
   }
  ],
- "folder": "Nick Curates Photos App"
+ "folder": "Nick Curates Photos App",
+ "removed": [
+  "18CAB8BC",
+  "31DE2188",
+  "650A6DFF",
+  "B484094C",
+  "C5952799",
+  "CAEFC7C3",
+  "F4C252B2"
+ ]
 }
