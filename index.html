@@ -290,7 +290,15 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .liftsteps{margin:0;padding-left:20px;display:grid;gap:6px}.liftadd{cursor:pointer}
 .liftmaps{display:grid;gap:14px}.liftmap{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.liftmap img{display:block;width:100%;cursor:zoom-in}.liftmap figcaption{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:var(--panel)}
 .credits{display:grid;gap:10px;padding-left:20px}
-.skimap .skihead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.skifr{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f6f8fa}.skifr img{display:block;width:100%;height:auto;max-height:70vh;object-fit:contain;cursor:zoom-in}
+.skiwrap{position:relative;width:100%;line-height:0;background:#eef2f6}.skibg{display:block;width:100%;height:auto}.skisvg{position:absolute;inset:0;width:100%;height:100%}
+.skisvg .rl{stroke-width:2.2px;vector-effect:non-scaling-stroke}.skisvg .rl.dbl{stroke-dasharray:6 3}.skisvg .hlp{stroke:#e8b04b;stroke-width:9px;opacity:.9;vector-effect:non-scaling-stroke}
+.skisvg .lf{stroke:#b3261e;stroke-width:2.4px;vector-effect:non-scaling-stroke}.skisvg .lf.sm{stroke-width:1.4px}.skisvg .ld{fill:#b3261e;stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke;r:calc(var(--fs,20px)*var(--kl,1)*.14)}
+.skisvg text{font-weight:700}.skisvg .L1{font-size:calc(var(--fs)*var(--k1,1));stroke-width:calc(var(--fs)*var(--k1,1)*.3)}.skisvg .L0{font-size:calc(var(--fs)*var(--k0,1));stroke-width:calc(var(--fs)*var(--k0,1)*.32);font-weight:800}
+.skisvg .L2{display:none;font-size:calc(var(--fs)*var(--k2,1));stroke-width:calc(var(--fs)*var(--k2,1)*.3);font-weight:600}.skisvg.z2 .L2{display:inline}.skisvg .L1b,.skisvg .LL{display:none}.skisvg.z1 .L1b,.skisvg.z1 .LL{display:inline}
+.skisvg .LL{fill:#b3261e;font-style:italic;font-size:calc(var(--fs)*var(--kl,1));stroke-width:calc(var(--fs)*var(--kl,1)*.3)}
+.skisc{display:block}.skisc .skiwrap{margin:auto;flex:none}.skicr{color:#c8d0da;font-size:11px;padding:6px 12px calc(env(safe-area-inset-bottom) + 8px);text-align:center}
+.skifr .skiwrap{cursor:zoom-in}
+.skimap .skihead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.skifr{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f6f8fa}
 .skilock{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(transparent,rgba(255,255,255,.96) 35%);text-align:center}.skilock p{margin:0 0 10px}
 .skileg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px}.skileg span{display:inline-flex;align-items:center;gap:6px}.skileg i{display:inline-block;width:18px;height:4px;border-radius:2px}.skileg i.dash{background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 9px)}
 .liftpop{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;padding:24px;background:rgba(10,14,20,.55);opacity:0;transition:opacity .2s}.liftpop.on{opacity:1}.lpcard{max-width:360px;width:100%;background:var(--panel);border-radius:22px;padding:28px 24px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);transform:scale(.94);transition:transform .2s}.liftpop.on .lpcard{transform:scale(1)}.lpcard h2{margin:6px 0 8px}.lpcard p{margin:0 0 6px}.lpchk{width:64px;height:64px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:700;color:#fff;background:var(--pine)}
@@ -327,8 +335,8 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 <div class="hact"><a href="#match" class="hfm">Find my match</a><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><a href="#contact" class="btn sm htalk">Talk to Nick</a><button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ml">Menu</span></button></div></div></header>
 <nav class="tabbar" id="tabbar" aria-label="App"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg><span>Home</span></a><a href="#explore"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span></a><a href="#match"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.3 5 5.2.6-3.9 3.6 1.1 5.3L12 15.4 7.3 18l1.1-5.3L4.5 9.1l5.2-.6z"/></svg><span>Match</span></a><a href="#saved" class="tsave"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span>Shortlist</span><i class="cnt" hidden></i></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg><span>Nick</span></a></nav>
 <div class="mpanel" id="mpanel" hidden><div class="scrim" data-mclose></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="Menu"><button class="mx" data-mclose aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-<p class="mh">Explore</p><a href="#denver">Denver neighborhoods</a><a href="#metro">Metro &amp; Front Range</a><a href="#mountains">Mountain towns</a><a href="#compare">Compare places</a>
 <p class="mh">Plan</p><a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a><a href="#saved">My shortlist</a>
+<p class="mh">Explore</p><a href="#denver">Denver neighborhoods</a><a href="#metro">Metro &amp; Front Range</a><a href="#mountains">Mountain towns</a><a href="#compare">Compare places</a>
 <p class="mh">Nick</p><a href="#contact">Talk to Nick</a><a href="tel:+17208298938">Call 720.829.8938</a><div class="legalp"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#fair-housing">Equal Housing Opportunity</a></div></aside></div>
 <main id="app"><div class="loading">Loading your Colorado guide…</div></main>
 <footer class="band"><div class="wrap">
@@ -878,39 +886,57 @@ async function skiMapData(id){if(SKM[id])return SKM[id];
   if(!SKN){try{SKN=await (native()?fetch('https://nickcurates.com/data/skinames.json',{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}).catch(()=>fetch('data/skinames.json').then(x=>x.json())):fetch('data/skinames.json',{cache:'no-cache'}).then(x=>x.json()))}catch(e){SKN={}}}
   const d=await fetch('data/skimaps/'+id+'.json').then(x=>x.json());const fix=(SKN&&SKN[id])||{};
   d.maps.forEach(m=>m.runs.forEach(r=>{if(fix[r[0]]!=null)r[0]=fix[r[0]]}));SKM[id]=d;return d}
-function skiSVG(id,m,hl){
-  const W=m.w,H=m.h,fs=Math.max(18,Math.round(Math.max(W,H)/170)),xe=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-  const norm=t=>String(t||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-  const H1=new Set((hl||[]).map(norm));
+function skiLayer(id,m,hl,mi){
+  const W=m.w,H=m.h,fs=Math.max(18,Math.round(Math.max(W,H)/170)),xe=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const norm=t=>String(t||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim(),H1=new Set((hl||[]).map(norm));
   const path=a=>{let d='M'+a[0]+' '+a[1];for(let i=2;i<a.length;i+=2)d+='L'+a[i]+' '+a[i+1];return d};
-  let areas='',lines='',hls='',labels='',lifts='';const best={};
+  let areas='',lines='',hls='',lifts='',labels='';const best={},tot={};
   m.runs.forEach(r=>{const [n,dc,isA,gl,segs]=r,c=SKC[dc]||SKC[0],on=n&&H1.has(norm(n));
     segs.forEach(a=>{if(a.length<4)return;
-      if(isA){areas+=`<path d="${path(a)}Z" fill="${c}" fill-opacity="${dc>=3?.10:.14}" stroke="${c}" stroke-opacity=".35" stroke-width="${fs*.12}"/>`;return}
-      const w=dc>=3?fs*.3:fs*.34;
-      if(on)hls+=`<path d="${path(a)}" fill="none" stroke="#e8b04b" stroke-width="${fs*.9}" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>`;
-      lines+=`<path d="${path(a)}" fill="none" stroke="${c}" stroke-width="${on?w*1.8:w}" stroke-linecap="round" stroke-linejoin="round"${dc===4?` stroke-dasharray="${fs*.9} ${fs*.35}"`:''}${gl?' stroke-opacity=".8"':''}/>`;
-      if(n){let L=0,bi=0,bl=0;for(let i=2;i<a.length;i+=2){const l=Math.hypot(a[i]-a[i-2],a[i+1]-a[i-1]);L+=l;if(l>bl){bl=l;bi=i}}
+      if(isA){areas+=`<path d="${path(a)}Z" fill="${c}" fill-opacity=".07" stroke="${c}" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>`;return}
+      if(on)hls+=`<path d="${path(a)}" class="hlp"/>`;
+      lines+=`<path d="${path(a)}" stroke="${c}" class="rl${dc===4?' dbl':''}${gl?' gl':''}"/>`;
+      if(n){let L=0,bi=2,bl=0;for(let i=2;i<a.length;i+=2){const l=Math.hypot(a[i]-a[i-2],a[i+1]-a[i-1]);L+=l;if(l>bl){bl=l;bi=i}}
+        tot[n]=(tot[n]||0)+L;
         if(!best[n]||L>best[n].L)best[n]={L,x:(a[bi]+a[bi-2])/2,y:(a[bi+1]+a[bi-1])/2,ang:Math.atan2(a[bi+1]-a[bi-1],a[bi]-a[bi-2])*180/Math.PI,c,on}}})});
-  Object.entries(best).forEach(([n,b])=>{if(b.L<fs*6&&!b.on)return;let ang=b.ang;if(ang>90)ang-=180;if(ang<-90)ang+=180;
-    labels+=`<text x="${b.x.toFixed(0)}" y="${b.y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${b.x.toFixed(0)} ${b.y.toFixed(0)})" fill="${b.c}" font-size="${b.on?fs*1.15:fs}" font-weight="${b.on?800:600}" text-anchor="middle" dy="-${(fs*.45).toFixed(0)}" paint-order="stroke" stroke="#fff" stroke-width="${fs*.28}" stroke-linejoin="round">${xe(n)}</text>`});
+  const names=Object.keys(best).sort((x,y)=>tot[y]-tot[x]),n1=Math.max(6,Math.round(names.length*.05)),n2=Math.max(14,Math.round(names.length*.2)),top1=new Set(names.slice(0,n1)),top2=new Set(names.slice(n1,n2));
+  names.forEach(n=>{const b=best[n];let ang=b.ang;if(ang>90)ang-=180;if(ang<-90)ang+=180;const cl=b.on?'L0':top1.has(n)?'L1':top2.has(n)?'L1 L1b':'L2';
+    labels+=`<text class="${cl}" x="${b.x.toFixed(0)}" y="${b.y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${b.x.toFixed(0)} ${b.y.toFixed(0)})" fill="${b.c}">${xe(n)}</text>`});
   m.lifts.forEach(l=>{const [n,t,segs]=l,small=/carpet|rope|platter|tow|j-bar|zip/i.test(t+' '+n);segs.forEach(a=>{if(a.length<4)return;const e=a.length;
-    lifts+=`<path d="${path(a)}" fill="none" stroke="#b3261e" stroke-width="${small?fs*.15:fs*.26}"/><circle cx="${a[0]}" cy="${a[1]}" r="${fs*.3}" fill="#b3261e"/><circle cx="${a[e-2]}" cy="${a[e-1]}" r="${fs*.3}" fill="#b3261e"/>`;
+    lifts+=`<path d="${path(a)}" class="lf${small?' sm':''}"/>${small?'':`<circle cx="${a[0]}" cy="${a[1]}" r="1" class="ld"/><circle cx="${a[e-2]}" cy="${a[e-1]}" r="1" class="ld"/>`}`;
     if(n&&!small){const i=Math.max(2,Math.floor(e/4)*2),x=(a[i-2]+a[i])/2,y=(a[i-1]+a[i+1])/2;let ang=Math.atan2(a[e-1]-a[1],a[e-2]-a[0])*180/Math.PI;if(ang>90)ang-=180;if(ang<-90)ang+=180;
-      lifts+=`<text x="${x.toFixed(0)}" y="${y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})" fill="#b3261e" font-size="${fs*.95}" font-weight="700" font-style="italic" text-anchor="middle" dy="${(fs*1.2).toFixed(0)}" paint-order="stroke" stroke="#fff" stroke-width="${fs*.28}">${xe(n)}</text>`}})});
-  const cr=`<text x="${W-fs}" y="${H-fs}" font-size="${fs*.9}" fill="#5a6470" text-anchor="end">Map data © OpenStreetMap contributors · OpenSkiMap · Nick Curates</text>`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" font-family="Helvetica, Arial, sans-serif"><rect width="${W}" height="${H}" fill="#f6f8fa"/>${areas}${hls}${lines}${lifts}${labels}${cr}</svg>`}
+      labels+=`<text class="LL" x="${x.toFixed(0)}" y="${y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})">${xe(n)}</text>`}})});
+  return `<svg class="skisvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" data-fs="${fs}" font-family="Helvetica, Arial, sans-serif"><g fill="none" stroke-linecap="round" stroke-linejoin="round">${areas}${hls}${lines}${lifts}</g><g class="lbl" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-linejoin="round">${labels}</g></svg>`}
+function skiPainted(id,i){return 'data/skimaps/'+id+'-'+i+'.jpg'}
+function skiScale(wrap,z){const svg=wrap.querySelector('.skisvg');if(!svg)return;const W=+svg.viewBox.baseVal.width,sc=wrap.getBoundingClientRect().width/W,fs=+svg.dataset.fs,k=v=>Math.max(.55,v/(fs*sc));
+  svg.style.setProperty('--k1',k(12.5));svg.style.setProperty('--k0',k(13.5));svg.style.setProperty('--k2',k(11));svg.style.setProperty('--kl',k(11.5));svg.style.setProperty('--fs',fs+'px');
+  svg.classList.toggle('z1',fs*sc>=3.4);svg.classList.toggle('z2',fs*sc>=6.5)}
+function skiWrap(id,m,i,hl){return `<div class="skiwrap"><img class="skibg" src="${skiPainted(id,i)}" alt="" onerror="this.remove()">${skiLayer(id,m,hl,i)}</div>`}
+function skiViewer(id,m,i,hl){
+  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><span class="small" style="color:#fff;margin-right:auto;align-self:center">Pinch to zoom. More run names appear as you zoom.</span><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc skisc">${skiWrap(id,m,i,hl)}</div><div class="skicr">Map data © OpenStreetMap contributors · OpenSkiMap · elevation: USGS, via AWS Terrain Tiles · painted by Nick Curates</div>`;
+  document.body.appendChild(o);document.body.style.overflow='hidden';
+  const sc=o.querySelector('.liftsc'),im=o.querySelector('.skiwrap');let z=1;const maxZ=Math.max(4,Math.min(16,m.w/700));
+  const setZ=(nz,cx,cy)=>{nz=Math.max(1,Math.min(maxZ,nz));const r=sc.getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const fx=(sc.scrollLeft+cx)/im.offsetWidth,fy=(sc.scrollTop+cy)/im.offsetHeight;z=nz;im.style.width=(z*100)+'%';skiScale(im,z);sc.scrollLeft=fx*im.offsetWidth-cx;sc.scrollTop=fy*im.offsetHeight-cy};
+  requestAnimationFrame(()=>skiScale(im,1));
+  let d0=0,z0=1,last=0;
+  sc.addEventListener('touchstart',e=>{if(e.touches.length===2){d0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);z0=z}else{const t=Date.now();if(t-last<300){const r=sc.getBoundingClientRect();setZ(z>1.5?1:3,e.touches[0].clientX-r.left,e.touches[0].clientY-r.top);e.preventDefault()}last=t}},{passive:false});
+  sc.addEventListener('touchmove',e=>{if(e.touches.length===2&&d0){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),r=sc.getBoundingClientRect();setZ(z0*d/d0,(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,(e.touches[0].clientY+e.touches[1].clientY)/2-r.top)}},{passive:false});
+  sc.addEventListener('touchend',()=>{d0=0});
+  sc.addEventListener('dblclick',e=>{const r=sc.getBoundingClientRect();setZ(z>1.5?1:3,e.clientX-r.left,e.clientY-r.top)});
+  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.6:1/1.6));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow=''}});
+  return {setZ};
+}
 function skiSrc(svg){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
 async function skiMapBox(id){const box=document.getElementById('skimapbox');if(!box)return;
   let d;try{d=await skiMapData(id)}catch(e){box.innerHTML='';return}
   const hl=((DN.runs&&DN.runs[id])?rankRuns(id,(mstate.ski||{}).a||{}).slice(0,6).map(x=>x.r.n):[]);
   const tabs=d.maps.length>1?`<div class="chips" style="margin:0 0 10px">${d.maps.map((m,i)=>`<button class="chip${i?'':' on'}" data-skitab="${i}">${esc(m.name)}</button>`).join('')}</div>`:'';
-  const show=i=>{const m=d.maps[i],src=skiSrc(skiSVG(id,m,hl));const fr=box.querySelector('.skifr');
-    fr.innerHTML=`<img src="${src}" alt="Nick Curates map of ${esc(m.name||(MX.ski.items.find(x=>x.id===id)||{}).name||'')} runs and lifts">${unlocked?'':`<div class="skilock"><p><b>Zoom in and use it on the lift</b><br><span class="small">Every run and lift, color coded, with your top runs highlighted. Part of the full guide.</span></p>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free</button>`}</div>`}`;
-    const im=fr.querySelector('img');if(unlocked)im.onclick=()=>{liftViewer(src,14);track('skimap-open-'+id,1)}};
-  box.innerHTML=`<div class="panel skimap"><div class="skihead"><h3 style="margin:0">The Nick Curates map</h3><span class="small muted">Works with no signal</span></div><p class="small muted" style="margin:4px 0 10px">Every run and lift, drawn from OpenStreetMap. ${hl.length?'Your top runs are highlighted in gold. ':''}Tap to zoom.</p>${tabs}<div class="skifr"></div>
+  const show=i=>{const m=d.maps[i];const fr=box.querySelector('.skifr');
+    fr.innerHTML=skiWrap(id,m,i,hl)+(unlocked?'':`<div class="skilock"><p><b>Zoom in and use it on the lift</b><br><span class="small">Every run and lift on a painted mountain, with your top runs highlighted. Part of the full guide.</span></p>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free</button>`}</div>`);
+    const w=fr.querySelector('.skiwrap');requestAnimationFrame(()=>skiScale(w,1));if(unlocked)w.onclick=()=>{skiViewer(id,m,i,hl);track('skimap-open-'+id,1)}};
+  box.innerHTML=`<div class="panel skimap"><div class="skihead"><h3 style="margin:0">The Nick Curates map</h3><span class="small muted">Works with no signal</span></div><p class="small muted" style="margin:4px 0 10px">Every run and lift on a painted mountain. ${hl.length?'Your top runs are highlighted in gold. ':''}Tap to zoom, and more run names appear as you go.</p>${tabs}<div class="skifr"></div>
    <div class="skileg"><span><i style="background:#1f8a3b"></i>Green</span><span><i style="background:#1f5fd1"></i>Blue</span><span><i style="background:#111"></i>Black</span><span><i class="dash"></i>Double black</span><span><i style="background:#b3261e"></i>Lift</span>${hl.length?'<span><i style="background:#e8b04b"></i>Your runs</span>':''}</div>
-   <p class="small muted" style="margin:8px 0 0">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, organized by <a href="https://openskimap.org" target="_blank" rel="noopener">OpenSkiMap</a>. Not the official resort map. Always follow posted signs, closures and ski patrol. <a href="#sources">Credits</a></p></div>`;
+   <p class="small muted" style="margin:8px 0 0">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, organized by <a href="https://openskimap.org" target="_blank" rel="noopener">OpenSkiMap</a>. Elevation from USGS and other public sources via AWS Terrain Tiles. Painted by Nick Curates. Not the official resort map. Always follow posted signs, closures and ski patrol. <a href="#sources">Credits</a></p></div>`;
   show(0);box.querySelectorAll('[data-skitab]').forEach(b=>b.onclick=()=>{box.querySelector('[data-skitab].on')?.classList.remove('on');b.classList.add('on');show(+b.dataset.skitab)})}
 /* ===== Trail maps for the lift (1.1) ===== */
 function skiBtns(it){const maps=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' ski area Colorado')}`;

@@ -1,5 +1,5 @@
 // Offline support: the app shell is cached; data files are fetched fresh first and fall back to the last saved copy.
-const SHELL='co-guide-shell-v15';
+const SHELL='co-guide-shell-v16';
 const ASSETS=['./','./index.html','./manifest.webmanifest','./icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png'];
 const DATA=['./data/guide.json','./data/relocation.json','./data/market.json','./data/gallery.json','./data/quiz.json','./data/settings.json','./data/matches.json','./data/dining.json','./data/stats.json'];
 self.addEventListener('install',e=>{e.waitUntil(Promise.all([caches.open(SHELL).then(c=>c.addAll(ASSETS)),caches.open('co-guide-data').then(c=>c.addAll(DATA))]).then(()=>self.skipWaiting()))});
