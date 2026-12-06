@@ -370,7 +370,7 @@ function card(p){
   const c=p.census, m=M.areas[p.id];
   const meta=[];
   if(m?.median)meta.push('Median '+esc(m.median));
-  if(c)meta.push(fmt(c.residents)+' residents','Income '+esc(c.income));
+  if(c)meta.push(fmt(c.residents)+' residents');
   if(!c)meta.push(esc(p.columns[2].text.split('.')[0]));
   const on=saved.includes(p.id);
   const badge=unlocked?'':(FREE.includes(p.id)?'<span class="free">Free preview</span>':`<span class="lock">${lockIcon} Full guide</span>`);
@@ -409,7 +409,7 @@ function home(){
 
 function section(k){
   const list=G.profiles.filter(p=>p.section===k);
-  const sorts=k==='mountains'?[]:[['az','A to Z'],['income','Highest income'],['pop','Most residents']];
+  const sorts=k==='mountains'?[]:[['az','A to Z'],['pop','Most residents']];
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / ${SEC[k][0]}</div>
   <div class="sec-head"><div><h1>${SEC[k][0]}</h1><p class="muted" style="margin:10px 0 0">${SEC[k][1]}</p></div>
@@ -422,7 +422,6 @@ function renderList(k){
   const s=$('#sorts .on')?.dataset.sort||'az';
   const inc=p=>parseInt((p.census?.income||'0').replace(/\D/g,''))||0;
   let list=G.profiles.filter(p=>p.section===k&&(p.name+' '+intro(p)+' '+p.columns.map(c=>c.text).join(' ')).toLowerCase().includes(q));
-  if(s==='income')list.sort((a,b)=>inc(b)-inc(a));
   if(s==='pop')list.sort((a,b)=>(b.census?.residents||0)-(a.census?.residents||0));
   $('#list').innerHTML=list.length?list.map(card).join(''):'<div class="empty">No matches. Try another word.</div>';
 }
@@ -453,8 +452,7 @@ function profile(id){
   ${m?`<div class="panel"><h4>Market · ${esc(m.period)}</h4><div class="big2"><div><b>${esc(m.median)}</b><small>${esc(m.label||'Typical home value')}</small></div>${m.change?`<div><b>${esc(m.change)}</b><small>Change over 12 months</small></div>`:''}</div><p class="small muted" style="margin:0">Source: ${m.url&&m.url.startsWith('https://')?`<a href="${esc(m.url)}">${esc(m.source)}</a>`:esc(m.source)}</p></div>`:
    (p.section!=='mountains'?`<div class="panel"><h4>Market</h4><p style="margin:0" class="muted">Current figures for ${esc(p.name)} arrive with the weekly market refresh. Ask Nick for today’s comps.</p></div>`:'')}
   ${c?`<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4>
-  <div class="big2"><div><b>${fmt(c.residents)}</b><small>Estimated residents</small></div><div><b>${esc(c.income)}</b><small>Median household income</small></div></div>
-  <h4>Age</h4>${bars(c.age)}<h4>Education, age 25+</h4>${bars(c.education,'c')}
+  <div class="big2"><div><b>${fmt(c.residents)}</b><small>Estimated residents</small></div></div>
   <p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. <a href="#sources">About these estimates</a></p></div>`:
   `<div class="panel"><h4>Planning a visit?</h4><p>Check current conditions and seasonal closures before choosing your route.</p><a href="https://www.cotrip.org">Colorado road conditions · COtrip</a></div>`}
   </aside></div>
@@ -511,10 +509,8 @@ function renderCompare(){
   const row=(l,f,n)=>`<tr><th scope="row">${l}</th>${ps.map(p=>`<td class="${n?'n':''}">${f(p)}</td>`).join('')}</tr>`;
   const c=p=>p.census;
   $('#cmp').innerHTML=`<table><thead><tr><th></th>${ps.map(p=>`<th><a href="#p-${p.id}">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>
-  ${row('Market',p=>esc(M.areas[p.id]?.median||'Weekly refresh'),1)}
-  ${row('Residents',p=>fmt(c(p).residents),1)}${row('Median income',p=>esc(c(p).income),1)}
-  ${Object.keys(ps[0].census.age).map(k=>row('Age '+k,p=>c(p).age[k]+'%',1)).join('')}
-  ${row('Bachelor’s or higher',p=>(c(p).education['Bachelor’s']+c(p).education['Master’s']+c(p).education['Professional / doctorate']).toFixed(1)+'%',1)}
+  ${row('Typical home value',p=>esc(M.areas[p.id]?.median||'Coming soon'),1)}
+  ${row('Residents',p=>fmt(c(p).residents),1)}
   ${row('Homes',p=>esc(p.columns[0].text))}${row('Daily life',p=>esc(p.columns[1].text))}${row('Tradeoffs',p=>esc(p.columns[2].text))}
   </tbody></table>`;
 }
@@ -804,7 +800,7 @@ function route(){
   else if(h==='living'){app.innerHTML=living();renderLiving();
     $('#city').onclick=e=>{const b=e.target.closest('[data-city]');if(!b)return;$('#city .on').classList.remove('on');b.classList.add('on');renderLiving()};
     $('#ltabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;$('#ltabs .on').classList.remove('on');b.classList.add('on');renderLiving()}}
-  else if(h==='compare'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Compare places side by side</h1><p class="lede">Put up to three neighborhoods next to each other: residents, income, age, education, homes and tradeoffs.</p>${paywall('Compare')}</div></section>`}
+  else if(h==='compare'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Compare places side by side</h1><p class="lede">Put up to three neighborhoods next to each other: residents, homes, daily life and tradeoffs.</p>${paywall('Compare')}</div></section>`}
   else if(h==='compare'){app.innerHTML=compare();renderCompare();app.querySelectorAll('[data-cmp]').forEach(s=>s.onchange=renderCompare)}
   else if(h==='market'){app.innerHTML=market();alerts()}
   else if(h==='saved'){app.innerHTML=savedView();
