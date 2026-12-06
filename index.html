@@ -291,16 +291,16 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .liftmaps{display:grid;gap:14px}.liftmap{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.liftmap img{display:block;width:100%;cursor:zoom-in}.liftmap figcaption{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:var(--panel)}
 .credits{display:grid;gap:10px;padding-left:20px}
 .skiwrap{position:relative;width:100%;line-height:0;background:#eef2f6}.skibg{display:block;width:100%;height:auto}.skisvg{position:absolute;inset:0;width:100%;height:100%}
-.skisvg .rl{stroke-width:2.2px;vector-effect:non-scaling-stroke}.skisvg .rl.dbl{stroke-dasharray:6 3}.skisvg .hlp{stroke:#e8b04b;stroke-width:9px;opacity:.9;vector-effect:non-scaling-stroke}
+.skisvg .rl{stroke-width:2.2px;vector-effect:non-scaling-stroke}.skisvg .rl.dbl{stroke-dasharray:6 3}.skisvg .rl.gl{stroke-dasharray:.1 5.5;stroke-width:3.6px}.skisvg .rl.gl.dbl{stroke-dasharray:.1 5.5}.skisvg .hlp{stroke:#e8b04b;stroke-width:9px;opacity:.9;vector-effect:non-scaling-stroke}
 .skisvg .lf{stroke:#b3261e;stroke-width:2.4px;vector-effect:non-scaling-stroke}.skisvg .lf.sm{stroke-width:1.4px}.skisvg .ld{fill:#b3261e;stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke;r:calc(var(--fs,20px)*var(--kl,1)*.14)}
 .skisvg text{font-weight:700}.skisvg .L1{font-size:calc(var(--fs)*var(--k1,1));stroke-width:calc(var(--fs)*var(--k1,1)*.3)}.skisvg .L0{font-size:calc(var(--fs)*var(--k0,1));stroke-width:calc(var(--fs)*var(--k0,1)*.32);font-weight:800}
-.skisvg .L2{display:none;font-size:calc(var(--fs)*var(--k2,1));stroke-width:calc(var(--fs)*var(--k2,1)*.3);font-weight:600}.skisvg.z2 .L2{display:inline}.skisvg .L1b,.skisvg .LL{display:none}.skisvg.z1 .L1b,.skisvg.z1 .LL{display:inline}
-.skisvg .LL{fill:#b3261e;font-style:italic;font-size:calc(var(--fs)*var(--kl,1));stroke-width:calc(var(--fs)*var(--kl,1)*.3)}
+.skisvg .L2{display:none;font-size:calc(var(--fs)*var(--k2,1));stroke-width:calc(var(--fs)*var(--k2,1)*.3);font-weight:600}.skisvg.z2 .L2{display:inline}.skisvg .L1b,.skisvg .tg{font-style:italic}.skisvg .LL{display:none}.skisvg.z1 .L1b,.skisvg.z1 .LL{display:inline}
+.skisvg .tg{font-style:italic}.skisvg .LL{fill:#b3261e;font-style:italic;font-size:calc(var(--fs)*var(--kl,1));stroke-width:calc(var(--fs)*var(--kl,1)*.3)}
 .skisc{display:block}.skisc .skiwrap{margin:auto;flex:none}.skicr{color:#c8d0da;font-size:11px;padding:6px 12px calc(env(safe-area-inset-bottom) + 8px);text-align:center}
 .skifr .skiwrap{cursor:zoom-in}
 .skimap .skihead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.skifr{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f6f8fa}
 .skilock{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(transparent,rgba(255,255,255,.96) 35%);text-align:center}.skilock p{margin:0 0 10px}
-.skileg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px}.skileg span{display:inline-flex;align-items:center;gap:6px}.skileg i{display:inline-block;width:18px;height:4px;border-radius:2px}.skileg i.dash{background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 9px)}
+.skileg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px}.skileg span{display:inline-flex;align-items:center;gap:6px}.skileg i{display:inline-block;width:18px;height:4px;border-radius:2px}.skileg i.dots{height:5px;background:radial-gradient(circle,#111 1.6px,transparent 1.8px) 0 0/6px 5px repeat-x}.skileg i.dash{background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 9px)}
 .liftpop{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;padding:24px;background:rgba(10,14,20,.55);opacity:0;transition:opacity .2s}.liftpop.on{opacity:1}.lpcard{max-width:360px;width:100%;background:var(--panel);border-radius:22px;padding:28px 24px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);transform:scale(.94);transition:transform .2s}.liftpop.on .lpcard{transform:scale(1)}.lpcard h2{margin:6px 0 8px}.lpcard p{margin:0 0 6px}.lpchk{width:64px;height:64px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:700;color:#fff;background:var(--pine)}
 .liftov{position:fixed;inset:0;z-index:9999;background:#0b0f14;display:flex;flex-direction:column}.liftbar{display:flex;gap:8px;justify-content:flex-end;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px}.liftsc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;display:flex}.liftsc img{display:block;width:100%;max-width:none;height:auto;margin:auto;flex:none}.liftbar .btn{background:#fff;color:#111;border-color:#fff}
 .lv1{background:#dff3e4;color:#1d6b35}.lv2{background:#dde8fb;color:#1f4fa3}.lv3{background:#e6e6e6;color:#111}.lv4{background:#222;color:#fff}
@@ -891,17 +891,17 @@ function skiLayer(id,m,hl,mi){
   const norm=t=>String(t||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim(),H1=new Set((hl||[]).map(norm));
   const path=a=>{let d='M'+a[0]+' '+a[1];for(let i=2;i<a.length;i+=2)d+='L'+a[i]+' '+a[i+1];return d};
   let areas='',lines='',hls='',lifts='',labels='';const best={},tot={};
-  m.runs.forEach(r=>{const [n,dc,isA,gl,segs]=r,c=SKC[dc]||SKC[0],on=n&&H1.has(norm(n));
+  m.runs.forEach(r=>{const [n,dc,isA,gl0,segs]=r,gl=gl0||/glade|trees|woods|forest/i.test(n||''),c=SKC[dc]||SKC[0],on=n&&H1.has(norm(n));
     segs.forEach(a=>{if(a.length<4)return;
-      if(isA){areas+=`<path d="${path(a)}Z" fill="${c}" fill-opacity=".07" stroke="${c}" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>`;return}
+      if(isA){areas+=`<path d="${path(a)}Z" fill="${c}" fill-opacity="${gl?.12:.07}" stroke="${c}" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>`;return}
       if(on)hls+=`<path d="${path(a)}" class="hlp"/>`;
       lines+=`<path d="${path(a)}" stroke="${c}" class="rl${dc===4?' dbl':''}${gl?' gl':''}"/>`;
       if(n){let L=0,bi=2,bl=0;for(let i=2;i<a.length;i+=2){const l=Math.hypot(a[i]-a[i-2],a[i+1]-a[i-1]);L+=l;if(l>bl){bl=l;bi=i}}
         tot[n]=(tot[n]||0)+L;
-        if(!best[n]||L>best[n].L)best[n]={L,x:(a[bi]+a[bi-2])/2,y:(a[bi+1]+a[bi-1])/2,ang:Math.atan2(a[bi+1]-a[bi-1],a[bi]-a[bi-2])*180/Math.PI,c,on}}})});
+        if(!best[n]||L>best[n].L)best[n]={gl,L,x:(a[bi]+a[bi-2])/2,y:(a[bi+1]+a[bi-1])/2,ang:Math.atan2(a[bi+1]-a[bi-1],a[bi]-a[bi-2])*180/Math.PI,c,on}}})});
   const names=Object.keys(best).sort((x,y)=>tot[y]-tot[x]),n1=Math.max(6,Math.round(names.length*.05)),n2=Math.max(14,Math.round(names.length*.2)),top1=new Set(names.slice(0,n1)),top2=new Set(names.slice(n1,n2));
   names.forEach(n=>{const b=best[n];let ang=b.ang;if(ang>90)ang-=180;if(ang<-90)ang+=180;const cl=b.on?'L0':top1.has(n)?'L1':top2.has(n)?'L1 L1b':'L2';
-    labels+=`<text class="${cl}" x="${b.x.toFixed(0)}" y="${b.y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${b.x.toFixed(0)} ${b.y.toFixed(0)})" fill="${b.c}">${xe(n)}</text>`});
+    labels+=`<text class="${cl}${b.gl?' tg':''}" x="${b.x.toFixed(0)}" y="${b.y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${b.x.toFixed(0)} ${b.y.toFixed(0)})" fill="${b.c}">${xe(n)}</text>`});
   m.lifts.forEach(l=>{const [n,t,segs]=l,small=/carpet|rope|platter|tow|j-bar|zip/i.test(t+' '+n);segs.forEach(a=>{if(a.length<4)return;const e=a.length;
     lifts+=`<path d="${path(a)}" class="lf${small?' sm':''}"/>${small?'':`<circle cx="${a[0]}" cy="${a[1]}" r="1" class="ld"/><circle cx="${a[e-2]}" cy="${a[e-1]}" r="1" class="ld"/>`}`;
     if(n&&!small){const i=Math.max(2,Math.floor(e/4)*2),x=(a[i-2]+a[i])/2,y=(a[i-1]+a[i+1])/2;let ang=Math.atan2(a[e-1]-a[1],a[e-2]-a[0])*180/Math.PI;if(ang>90)ang-=180;if(ang<-90)ang+=180;
@@ -935,7 +935,7 @@ async function skiMapBox(id){const box=document.getElementById('skimapbox');if(!
     fr.innerHTML=skiWrap(id,m,i,hl)+(unlocked?'':`<div class="skilock"><p><b>Zoom in and use it on the lift</b><br><span class="small">Every run and lift on a painted mountain, with your top runs highlighted. Part of the full guide.</span></p>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free</button>`}</div>`);
     const w=fr.querySelector('.skiwrap');requestAnimationFrame(()=>skiScale(w,1));if(unlocked)w.onclick=()=>{skiViewer(id,m,i,hl);track('skimap-open-'+id,1)}};
   box.innerHTML=`<div class="panel skimap"><div class="skihead"><h3 style="margin:0">The Nick Curates map</h3><span class="small muted">Works with no signal</span></div><p class="small muted" style="margin:4px 0 10px">Every run and lift on a painted mountain. ${hl.length?'Your top runs are highlighted in gold. ':''}Tap to zoom, and more run names appear as you go.</p>${tabs}<div class="skifr"></div>
-   <div class="skileg"><span><i style="background:#1f8a3b"></i>Green</span><span><i style="background:#1f5fd1"></i>Blue</span><span><i style="background:#111"></i>Black</span><span><i class="dash"></i>Double black</span><span><i style="background:#b3261e"></i>Lift</span>${hl.length?'<span><i style="background:#e8b04b"></i>Your runs</span>':''}</div>
+   <div class="skileg"><span><i style="background:#1f8a3b"></i>Green</span><span><i style="background:#1f5fd1"></i>Blue</span><span><i style="background:#111"></i>Black</span><span><i class="dash"></i>Double black</span><span><i class="dots"></i>Tree run</span><span><i style="background:#b3261e"></i>Lift</span>${hl.length?'<span><i style="background:#e8b04b"></i>Your runs</span>':''}</div>
    <p class="small muted" style="margin:8px 0 0">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, organized by <a href="https://openskimap.org" target="_blank" rel="noopener">OpenSkiMap</a>. Elevation from USGS and other public sources via AWS Terrain Tiles. Painted by Nick Curates. Not the official resort map. Always follow posted signs, closures and ski patrol. <a href="#sources">Credits</a></p></div>`;
   show(0);box.querySelectorAll('[data-skitab]').forEach(b=>b.onclick=()=>{box.querySelector('[data-skitab].on')?.classList.remove('on');b.classList.add('on');show(+b.dataset.skitab)})}
 /* ===== Trail maps for the lift (1.1) ===== */
