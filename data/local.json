@@ -520,6 +520,46 @@
     "t": "Coffee",
     "d": "Cold brew flights and pour overs at Belleview Station."
    }
+  ],
+  "washington-park-west": [
+   {
+    "n": "Wash Perk Coffee House",
+    "t": "Coffee",
+    "d": "The neighborhood coffee house."
+   }
+  ],
+  "west-highland": [
+   {
+    "n": "Café Zuri",
+    "t": "Coffee",
+    "d": "A European style cafe known for its walnut cake."
+   }
+  ],
+  "baker": [
+   {
+    "n": "Rebel Bread",
+    "t": "Cafe",
+    "d": "Daily pastries and coffee from Huckleberry beans."
+   }
+  ],
+  "whittier": [
+   {
+    "n": "Whittier Café",
+    "t": "Coffee",
+    "d": "The neighborhood’s corner coffee shop."
+   }
+  ],
+  "university": [
+   {
+    "n": "Kaladi Coffee Roasters",
+    "t": "Coffee",
+    "d": "A longtime Denver roaster near campus."
+   },
+   {
+    "n": "La Belle Rosette",
+    "t": "Espresso and wine",
+    "d": "An espresso and wine bar with a sommelier."
+   }
   ]
  },
  "golf": {
@@ -862,10 +902,17 @@
     "t": "Public, City of Denver",
     "d": "A Donald Ross design where Ben Hogan won in 1948."
    }
+  ],
+  "wellshire": [
+   {
+    "n": "Wellshire Golf Course",
+    "t": "Public, City of Denver",
+    "d": "A Donald Ross design where Ben Hogan won in 1948."
+   }
   ]
  },
  "loc": {
-  "Wellshire Golf Course": "Wellshire",
+  "Wellshire Golf Course": "wellshire",
   "Overland Park Golf Course": "Overland",
   "Harvard Gulch Golf Course": "Rosedale",
   "Kennedy Golf Course": "southeast Denver",
@@ -887,7 +934,13 @@
   "Sojourners": "Virginia Vale",
   "Pole Creek Golf Club": "Tabernash",
   "Dalton Ranch Golf Club": "Durango",
-  "Hillcrest Golf Course": "Durango"
+  "Hillcrest Golf Course": "Durango",
+  "Wash Perk Coffee House": "washington-park-west",
+  "Café Zuri": "west-highland",
+  "Rebel Bread": "baker",
+  "Whittier Café": "whittier",
+  "Kaladi Coffee Roasters": "university",
+  "La Belle Rosette": "university"
  },
  "near": {
   "evergreen": [

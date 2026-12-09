@@ -1929,6 +1929,205 @@
      "d": "Nineteen floors up at the Kimpton Claret, with views from the Front Range to Cherry Creek Reservoir."
     }
    ]
+  },
+  "washington-park-west": {
+   "facts": [
+    "Washington Park West sits between South Broadway and Washington Park.",
+    "Most homes are bungalows, Cape Cods and Queen Anne Victorians, with newer builds mixed in.",
+    "Lincoln Elementary is one of the city’s top performing schools.",
+    "South Broadway’s bars, shops and rooftops are a short walk west."
+   ],
+   "eat": [
+    {
+     "n": "Restaurant Olivia",
+     "t": "Italian",
+     "d": "Handmade pasta and warm hospitality on Downing."
+    },
+    {
+     "n": "Candlelight Tavern",
+     "t": "Bar",
+     "d": "One of Denver’s oldest bars, with a great basic bar burger."
+    },
+    {
+     "n": "Bruno’s Italian Bistro",
+     "t": "Italian",
+     "d": "A family owned neighborhood Italian spot."
+    },
+    {
+     "n": "Hey Bangkok!",
+     "t": "Thai",
+     "d": "Neighborhood Thai."
+    }
+   ]
+  },
+  "west-highland": {
+   "facts": [
+    "West Highland sits west of Highland and south of Berkeley in northwest Denver.",
+    "Highland Square, around 32nd Avenue and Lowell Boulevard, is the neighborhood hub.",
+    "Sloan’s Lake Park is just southwest.",
+    "The Highlands Farmers Market runs on Sundays in summer."
+   ],
+   "eat": [
+    {
+     "n": "El Camino Community Tavern",
+     "t": "Mexican",
+     "d": "A Highland Square favorite for tacos and margaritas."
+    },
+    {
+     "n": "Trattoria Stella",
+     "t": "Italian",
+     "d": "A neighborhood trattoria."
+    },
+    {
+     "n": "Blue Pan Pizza",
+     "t": "Pizza",
+     "d": "Detroit style pizza."
+    },
+    {
+     "n": "The Counter at Odell’s",
+     "t": "Seasonal",
+     "d": "Bagels by day, a chef’s counter by night."
+    },
+    {
+     "n": "Three Dogs Tavern",
+     "t": "Sports bar",
+     "d": "The neighborhood sports bar."
+    }
+   ]
+  },
+  "wellshire": {
+   "facts": [
+    "Wellshire sits in south Denver between University and Colorado boulevards.",
+    "Wellshire Golf Course is a Donald Ross design where Ben Hogan won in 1948.",
+    "The High Line Canal Trail skirts the golf course and Skeel Reservoir.",
+    "Slavens K-8 School serves the neighborhood."
+   ],
+   "eat": [
+    {
+     "n": "Osteria Alberico",
+     "t": "Italian",
+     "d": "Rustic Italian from the Frasca team, just across University."
+    }
+   ]
+  },
+  "baker": {
+   "facts": [
+    "Baker sits between Washington Park West and the I-25 corridor, around South Broadway.",
+    "The Landmark Mayan Theatre has shown films since 1930.",
+    "A protected bike lane on Broadway connects to the Cherry Creek Trail.",
+    "Light rail and bus lines connect to downtown."
+   ],
+   "eat": [
+    {
+     "n": "MAKfam",
+     "t": "Chinese",
+     "d": "Chinese comfort food with big, bold flavor."
+    },
+    {
+     "n": "The Denver Biscuit Company",
+     "t": "Breakfast",
+     "d": "Big biscuit sandwiches on South Broadway."
+    },
+    {
+     "n": "La Forêt",
+     "t": "French",
+     "d": "French plates and brunch, with the Vaultaire speakeasy downstairs."
+    },
+    {
+     "n": "Retrograde",
+     "t": "Cocktail bar",
+     "d": "A hidden lounge tucked inside Sweet Action ice cream."
+    },
+    {
+     "n": "Skylark Lounge",
+     "t": "Bar",
+     "d": "A South Broadway music and pool bar."
+    }
+   ]
+  },
+  "whittier": {
+   "facts": [
+    "Whittier sits northeast of downtown, between Five Points and City Park.",
+    "It is named for poet and abolitionist John Greenleaf Whittier.",
+    "Many homes are Victorians, Queen Annes and Denver Squares more than a century old.",
+    "The L Line light rail ends at 30th and Downing, on the neighborhood’s edge."
+   ],
+   "eat": [
+    {
+     "n": "Luchador Taco & More",
+     "t": "Mexican",
+     "d": "Mexican and Peruvian cooking."
+    }
+   ]
+  },
+  "city-park-west": {
+   "facts": [
+    "City Park West sits directly west of City Park, across York Street.",
+    "East Colfax Avenue forms its southern edge.",
+    "Hospitals and medical centers fill much of the north end.",
+    "Colfax bus rapid transit construction is scheduled through late 2027."
+   ],
+   "eat": [
+    {
+     "n": "White Pie",
+     "t": "Pizza",
+     "d": "New Haven style pizza."
+    },
+    {
+     "n": "Noodles By Nina",
+     "t": "Chinese",
+     "d": "Hand pulled Chinese noodles, on 5280’s 2026 list of Denver’s best."
+    },
+    {
+     "n": "Vine Street Pub & Brewery",
+     "t": "Brewpub",
+     "d": "A Mountain Sun pub with house beers."
+    },
+    {
+     "n": "Tight End",
+     "t": "Sports bar",
+     "d": "Denver’s only gay sports bar, with heated patios."
+    }
+   ]
+  },
+  "university": {
+   "facts": [
+    "The University of Denver campus is a 125 acre arboretum with more than 2,100 trees.",
+    "The University of Denver light rail station serves the campus.",
+    "Chamberlin Observatory is next door in Observatory Park.",
+    "The Harvard Gulch Trail runs past DeBoer Park."
+   ],
+   "eat": [
+    {
+     "n": "The Pioneer",
+     "t": "Tacos",
+     "d": "Tacos and a rooftop patio by campus."
+    },
+    {
+     "n": "Pete’s University Park Cafe",
+     "t": "Diner",
+     "d": "A Greek diner breakfast."
+    },
+    {
+     "n": "Jerusalem Restaurant",
+     "t": "Middle Eastern",
+     "d": "A longtime late night favorite near DU."
+    },
+    {
+     "n": "Stadium Inn",
+     "t": "Bar",
+     "d": "The DU student bar."
+    }
+   ]
+  },
+  "washington-virginia-vale": {
+   "facts": [
+    "Washington Virginia Vale runs roughly between Alameda Avenue, Quebec Street and Cherry Creek Drive South.",
+    "Four Mile House, built in 1859, is the oldest standing structure in Denver.",
+    "George Washington High School is in the neighborhood.",
+    "Garland Park and Cook Park are neighborhood favorites."
+   ],
+   "eat": []
   }
  },
  "towns": {
@@ -3680,6 +3879,47 @@
    "university-hills",
    "virginia-village",
    "greenwood-village"
+  ],
+  "washington-park-west": [
+   "washington-park",
+   "platt-park",
+   "baker"
+  ],
+  "west-highland": [
+   "highland-lohi",
+   "sunnyside",
+   "berkeley",
+   "sloan-lake"
+  ],
+  "wellshire": [
+   "university-hills",
+   "university-park",
+   "englewood"
+  ],
+  "baker": [
+   "platt-park",
+   "washington-park-west",
+   "capitol-hill"
+  ],
+  "whittier": [
+   "five-points",
+   "city-park",
+   "city-park-west"
+  ],
+  "city-park-west": [
+   "uptown-north-capitol-hill",
+   "city-park",
+   "cheesman-park"
+  ],
+  "university": [
+   "university-park",
+   "observatory-park",
+   "platt-park"
+  ],
+  "washington-virginia-vale": [
+   "virginia-village",
+   "lowry",
+   "cherry-creek"
   ]
  },
  "loc": {
@@ -3736,6 +3976,30 @@
   "Water Grill Denver": "downtown-denver",
   "Saverina": "southmoor-park",
   "Los Chingones DTC": "southmoor-park",
-  "Halo Rooftop Bar": "southmoor-park"
+  "Halo Rooftop Bar": "southmoor-park",
+  "Restaurant Olivia": "washington-park-west",
+  "Candlelight Tavern": "washington-park-west",
+  "Bruno’s Italian Bistro": "washington-park-west",
+  "Hey Bangkok!": "washington-park-west",
+  "El Camino Community Tavern": "west-highland",
+  "Trattoria Stella": "west-highland",
+  "Blue Pan Pizza": "west-highland",
+  "The Counter at Odell’s": "west-highland",
+  "Three Dogs Tavern": "west-highland",
+  "Osteria Alberico": "wellshire",
+  "MAKfam": "baker",
+  "The Denver Biscuit Company": "baker",
+  "La Forêt": "baker",
+  "Retrograde": "baker",
+  "Skylark Lounge": "baker",
+  "Luchador Taco & More": "whittier",
+  "White Pie": "city-park-west",
+  "Noodles By Nina": "city-park-west",
+  "Vine Street Pub & Brewery": "city-park-west",
+  "Tight End": "city-park-west",
+  "The Pioneer": "university",
+  "Pete’s University Park Cafe": "university",
+  "Jerusalem Restaurant": "university",
+  "Stadium Inn": "university"
  }
 }

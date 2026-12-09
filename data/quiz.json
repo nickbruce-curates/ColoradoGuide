@@ -844,6 +844,103 @@
     1,
     3
    ]
+  },
+  "washington-park-west": {
+   "tags": [
+    "walk",
+    "parks",
+    "sfh"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "west-highland": {
+   "tags": [
+    "walk",
+    "sfh",
+    "quiet",
+    "parks"
+   ],
+   "price": [
+    3,
+    3
+   ]
+  },
+  "wellshire": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "golf",
+    "space"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "baker": {
+   "tags": [
+    "walk",
+    "arts",
+    "sfh",
+    "condo"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "whittier": {
+   "tags": [
+    "walk",
+    "sfh",
+    "arts",
+    "downtown"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "city-park-west": {
+   "tags": [
+    "walk",
+    "condo",
+    "arts",
+    "downtown",
+    "parks"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "university": {
+   "tags": [
+    "walk",
+    "condo",
+    "sfh",
+    "arts"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "washington-virginia-vale": {
+   "tags": [
+    "space",
+    "sfh",
+    "condo",
+    "parks",
+    "quiet"
+   ],
+   "price": [
+    1,
+    2
+   ]
   }
  }
 }
