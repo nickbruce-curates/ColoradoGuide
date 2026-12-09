@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-09",
  "photos": [
   {
    "src": "img/me/doorway.jpg",
@@ -29,6 +29,24 @@
    "category": "me"
   },
   {
+   "src": "img/me/82f7f925.jpg",
+   "caption": "LoDo",
+   "source": "82F7F925",
+   "pinned": false,
+   "w": 900,
+   "h": 1200,
+   "category": "food"
+  },
+  {
+   "src": "img/me/3579f955.jpg",
+   "caption": "LoDo",
+   "source": "3579F955",
+   "pinned": false,
+   "w": 900,
+   "h": 1200,
+   "category": "food"
+  },
+  {
    "src": "img/me/024edf94.jpg",
    "caption": "Downtown Denver",
    "source": "024EDF94",
@@ -44,6 +62,15 @@
    "pinned": false,
    "w": 768,
    "h": 1024,
+   "category": "me"
+  },
+  {
+   "src": "img/me/fimg_817.jpg",
+   "caption": "Arrowhead Golf Club",
+   "source": "FIMG_817",
+   "pinned": false,
+   "w": 900,
+   "h": 1200,
    "category": "me"
   },
   {
