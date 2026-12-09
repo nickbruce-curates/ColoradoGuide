@@ -1,0 +1,737 @@
+{
+ "version": "2026-12-07",
+ "updated": "2026-12-07",
+ "shows": [
+  {
+   "d": "2026-12-07",
+   "v": "fillmore",
+   "a": "Trippie Redd",
+   "g": [
+    "hiphop"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "v": "mission",
+   "a": "Parker McCollum",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2026-12-07",
+   "v": "red",
+   "a": "Christmas in Color",
+   "g": [
+    "classical"
+   ],
+   "end": "2027-01-02",
+   "note": "Holiday light show, nightly from 5:30 pm except Christmas Day. Not a concert."
+  },
+  {
+   "d": "2026-12-08",
+   "v": "fillmore",
+   "a": "DragonForce",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "v": "ball",
+   "a": "Jonas Brothers",
+   "g": [
+    "pop"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "v": "bellyup",
+   "a": "The Drunken Hearts",
+   "g": [
+    "country",
+    "jam"
+   ]
+  },
+  {
+   "d": "2026-12-09",
+   "v": "boulderth",
+   "a": "Father John Misty",
+   "g": [
+    "indie"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "v": "bellyup",
+   "a": "nimino",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "v": "mission",
+   "a": "Malcolm Todd",
+   "g": [
+    "indie",
+    "pop"
+   ]
+  },
+  {
+   "d": "2026-12-10",
+   "v": "paramount",
+   "a": "Clay Walker",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "v": "boettcher",
+   "a": "A Colorado Christmas",
+   "g": [
+    "classical"
+   ],
+   "end": "2026-12-13"
+  },
+  {
+   "d": "2026-12-11",
+   "v": "cervantes",
+   "a": "Lespecial",
+   "g": [
+    "jam"
+   ],
+   "end": "2026-12-12"
+  },
+  {
+   "d": "2026-12-11",
+   "v": "fillmore",
+   "a": "Beltran",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "v": "fox",
+   "a": "Steely Dead",
+   "g": [
+    "jam"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "v": "globe",
+   "a": "Genevieve Artadi",
+   "g": [
+    "jazz"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "v": "mission",
+   "a": "nimino",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-11",
+   "v": "summit",
+   "a": "Spafford",
+   "g": [
+    "jam"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "v": "boulderth",
+   "a": "Ripe",
+   "g": [
+    "jam",
+    "pop"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "v": "fillmore",
+   "a": "Beartooth",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "v": "fox",
+   "a": "Big Richard",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "v": "gothic",
+   "a": "Railbenders",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "v": "mission",
+   "a": "LYNY",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-12",
+   "v": "summit",
+   "a": "Drop Dead, Gorgeous",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "v": "mission",
+   "a": "Trivium and In Flames",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "v": "ogden",
+   "a": "Dead Poet Society",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2026-12-13",
+   "v": "summit",
+   "a": "Miss May I",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2026-12-14",
+   "v": "dazzle",
+   "a": "Annie Booth Trio: A Charlie Brown Christmas",
+   "g": [
+    "jazz",
+    "classical"
+   ],
+   "end": "2026-12-24"
+  },
+  {
+   "d": "2026-12-16",
+   "v": "boulderth",
+   "a": "Face Vocal Band",
+   "g": [
+    "pop"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "v": "boettcher",
+   "a": "Holiday Brass",
+   "g": [
+    "classical"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "v": "globe",
+   "a": "Patterson Hood",
+   "g": [
+    "rock",
+    "country"
+   ]
+  },
+  {
+   "d": "2026-12-17",
+   "v": "mission",
+   "a": "Dexter and The Moonrocks",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "v": "bellyup",
+   "a": "Diplo",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "v": "bluebird",
+   "a": "Atomga",
+   "g": [
+    "jazz",
+    "jam"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "v": "cervantes",
+   "a": "Bronwyn Keith-Hynes",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2026-12-18",
+   "v": "fox",
+   "a": "The Grouch & Eligh with Brother Ali",
+   "g": [
+    "hiphop"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "v": "bluebird",
+   "a": "Emma Ruth Rundle",
+   "g": [
+    "indie"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "v": "boettcher",
+   "a": "Too Hot to Handel",
+   "g": [
+    "classical",
+    "jazz"
+   ],
+   "end": "2026-12-20"
+  },
+  {
+   "d": "2026-12-19",
+   "v": "boulderth",
+   "a": "Dead Floyd",
+   "g": [
+    "jam"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "v": "fillmore",
+   "a": "Tech N9ne",
+   "g": [
+    "hiphop"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "v": "mission",
+   "a": "Ahee",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-19",
+   "v": "paramount",
+   "a": "Face Vocal Band",
+   "g": [
+    "pop"
+   ],
+   "end": "2026-12-20"
+  },
+  {
+   "d": "2026-12-19",
+   "v": "summit",
+   "a": "Breathe Carolina",
+   "g": [
+    "edm",
+    "pop"
+   ]
+  },
+  {
+   "d": "2026-12-20",
+   "v": "bluebird",
+   "a": "JD McPherson",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2026-12-22",
+   "v": "boettcher",
+   "a": "The Muppet Christmas Carol in Concert",
+   "g": [
+    "classical"
+   ],
+   "end": "2026-12-23"
+  },
+  {
+   "d": "2026-12-26",
+   "v": "bellyup",
+   "a": "Cloonee",
+   "g": [
+    "edm"
+   ],
+   "end": "2026-12-27"
+  },
+  {
+   "d": "2026-12-28",
+   "v": "bellyup",
+   "a": "SOFI TUKKER",
+   "g": [
+    "edm",
+    "pop"
+   ],
+   "end": "2026-12-29"
+  },
+  {
+   "d": "2026-12-30",
+   "v": "bellyup",
+   "a": "LCD Soundsystem",
+   "g": [
+    "indie",
+    "edm"
+   ],
+   "end": "2027-01-02"
+  },
+  {
+   "d": "2026-12-30",
+   "v": "boulderth",
+   "a": "The Infamous Stringdusters",
+   "g": [
+    "country",
+    "jam"
+   ],
+   "end": "2026-12-31"
+  },
+  {
+   "d": "2026-12-30",
+   "v": "ogden",
+   "a": "Umphrey’s McGee",
+   "g": [
+    "jam"
+   ],
+   "end": "2027-01-01"
+  },
+  {
+   "d": "2026-12-31",
+   "v": "cervantes",
+   "a": "Neal Francis",
+   "g": [
+    "jazz",
+    "jam"
+   ]
+  },
+  {
+   "d": "2026-12-31",
+   "v": "fillmore",
+   "a": "The Polish Ambassador with Mark Farina",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-31",
+   "v": "fox",
+   "a": "BoomBox",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2026-12-31",
+   "v": "mission",
+   "a": "Pretty Lights",
+   "g": [
+    "edm"
+   ],
+   "end": "2027-01-02"
+  },
+  {
+   "d": "2026-12-31",
+   "v": "ophelias",
+   "a": "Bearracuda New Year’s Eve",
+   "g": [
+    "edm",
+    "pop"
+   ],
+   "note": "Queer dance party, 21 and over."
+  },
+  {
+   "d": "2026-12-31",
+   "v": "summit",
+   "a": "Emo Nite",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2027-01-04",
+   "v": "bellyup",
+   "a": "Neal Francis",
+   "g": [
+    "jazz",
+    "jam"
+   ]
+  },
+  {
+   "d": "2027-01-05",
+   "v": "bellyup",
+   "a": "The Disco Biscuits",
+   "g": [
+    "jam",
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-07",
+   "v": "ogden",
+   "a": "The Disco Biscuits",
+   "g": [
+    "jam",
+    "edm"
+   ],
+   "end": "2027-01-09"
+  },
+  {
+   "d": "2027-01-08",
+   "v": "cervantes",
+   "a": "Adam Deitch",
+   "g": [
+    "jam"
+   ],
+   "end": "2027-01-09"
+  },
+  {
+   "d": "2027-01-09",
+   "v": "fox",
+   "a": "Fred Wesley",
+   "g": [
+    "jazz"
+   ]
+  },
+  {
+   "d": "2027-01-09",
+   "v": "ophelias",
+   "a": "Somatoast",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-11",
+   "v": "bellyup",
+   "a": "The Temptations",
+   "g": [
+    "jazz"
+   ]
+  },
+  {
+   "d": "2027-01-13",
+   "v": "paramount",
+   "a": "The Temptations",
+   "g": [
+    "jazz"
+   ]
+  },
+  {
+   "d": "2027-01-14",
+   "v": "bellyup",
+   "a": "NGHTMRE",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-15",
+   "v": "fillmore",
+   "a": "Railroad Earth",
+   "g": [
+    "jam",
+    "country"
+   ]
+  },
+  {
+   "d": "2027-01-16",
+   "v": "globe",
+   "a": "Jauntee",
+   "g": [
+    "jam"
+   ]
+  },
+  {
+   "d": "2027-01-16",
+   "v": "gothic",
+   "a": "Mustard Plug",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2027-01-16",
+   "v": "mission",
+   "a": "Effin",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-16",
+   "v": "ogden",
+   "a": "Fruition",
+   "g": [
+    "country",
+    "jam"
+   ]
+  },
+  {
+   "d": "2027-01-17",
+   "v": "mission",
+   "a": "Ian Asher",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-17",
+   "v": "ogden",
+   "a": "Portugal. The Man",
+   "g": [
+    "indie"
+   ]
+  },
+  {
+   "d": "2027-01-18",
+   "v": "bellyup",
+   "a": "Portugal. The Man",
+   "g": [
+    "indie"
+   ]
+  },
+  {
+   "d": "2027-01-22",
+   "v": "bellyup",
+   "a": "LeAnn Rimes",
+   "g": [
+    "country",
+    "pop"
+   ]
+  },
+  {
+   "d": "2027-01-22",
+   "v": "bluebird",
+   "a": "The Lone Bellow",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2027-01-22",
+   "v": "cervantes",
+   "a": "Lotus",
+   "g": [
+    "jam",
+    "edm"
+   ],
+   "end": "2027-01-23"
+  },
+  {
+   "d": "2027-01-22",
+   "v": "paramount",
+   "a": "Patty Griffin and Rickie Lee Jones",
+   "g": [
+    "country",
+    "jazz"
+   ]
+  },
+  {
+   "d": "2027-01-23",
+   "v": "globe",
+   "a": "Zach Seabaugh",
+   "g": [
+    "country"
+   ]
+  },
+  {
+   "d": "2027-01-23",
+   "v": "mission",
+   "a": "Greensky Bluegrass",
+   "g": [
+    "country",
+    "jam"
+   ]
+  },
+  {
+   "d": "2027-01-28",
+   "v": "summit",
+   "a": "The Flatliners",
+   "g": [
+    "rock"
+   ]
+  },
+  {
+   "d": "2027-01-29",
+   "v": "bellyup",
+   "a": "Marshmello",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-29",
+   "v": "cervantes",
+   "a": "Paul Wall",
+   "g": [
+    "hiphop"
+   ]
+  },
+  {
+   "d": "2027-01-29",
+   "v": "fillmore",
+   "a": "Dark Star Orchestra",
+   "g": [
+    "jam"
+   ],
+   "end": "2027-01-30"
+  },
+  {
+   "d": "2027-01-29",
+   "v": "mission",
+   "a": "STS9",
+   "g": [
+    "jam",
+    "edm"
+   ],
+   "end": "2027-01-30"
+  },
+  {
+   "d": "2027-01-29",
+   "v": "ogden",
+   "a": "Jason Ross",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-30",
+   "v": "bellyup",
+   "a": "ZHU",
+   "g": [
+    "edm"
+   ]
+  },
+  {
+   "d": "2027-01-31",
+   "v": "summit",
+   "a": "TesseracT",
+   "g": [
+    "rock"
+   ]
+  }
+ ]
+}
