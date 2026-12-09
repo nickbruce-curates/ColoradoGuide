@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07",
+ "version": "2026-12-09",
  "note": "Hours change. Check before you go.",
  "coffee": {
   "cherry-creek": [
@@ -513,6 +513,13 @@
     "t": "Coffee",
     "d": "Neighborhood café on South Holly."
    }
+  ],
+  "southmoor-park": [
+   {
+    "n": "Corvus Coffee Roasters, DTC",
+    "t": "Coffee",
+    "d": "Cold brew flights and pour overs at Belleview Station."
+   }
   ]
  },
  "golf": {
@@ -843,6 +850,18 @@
     "t": "Public, City of Durango",
     "d": "Affordable city course on the mesa above downtown."
    }
+  ],
+  "southmoor-park": [
+   {
+    "n": "Kennedy Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Three nines, a par 3 course, a lit range and mini golf."
+   },
+   {
+    "n": "Wellshire Golf Course",
+    "t": "Public, City of Denver",
+    "d": "A Donald Ross design where Ben Hogan won in 1948."
+   }
   ]
  },
  "loc": {
@@ -858,7 +877,7 @@
   "Lake Valley Golf Club": "Niwot",
   "Boulder Country Club": "Gunbarrel",
   "Corvus Coffee Roasters": "South Broadway",
-  "Corvus Coffee Roasters, DTC": "the Tech Center",
+  "Corvus Coffee Roasters, DTC": "southmoor-park",
   "Thump Coffee": "cheesman-park",
   "Devil’s Food Bakery & Cookery": "washington-park",
   "Olive & Finch": "cherry-creek",

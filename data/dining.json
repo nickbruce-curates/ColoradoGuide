@@ -1,5 +1,5 @@
 {
- "version": "2026-12-07",
+ "version": "2026-12-09",
  "note": "Restaurants change. Call ahead or check hours before you go.",
  "places": {
   "belcaro": {
@@ -1899,6 +1899,36 @@
      "d": "A downtown Longmont favorite."
     }
    ]
+  },
+  "southmoor-park": {
+   "facts": [
+    "Southmoor Park sits in southeast Denver along I-25, between Hampden Avenue and Belleview Avenue.",
+    "Most single family homes date to the 1960s, many on lots up to a third of an acre.",
+    "The Southmoor and Belleview light rail stations make downtown an easy ride.",
+    "Belleview Station has restaurants, a hotel rooftop bar and a Sunday farmers market from May to October."
+   ],
+   "eat": [
+    {
+     "n": "Saverina",
+     "t": "Italian",
+     "d": "House made pasta and sourdough pizza in the Kimpton Claret Hotel."
+    },
+    {
+     "n": "Los Chingones DTC",
+     "t": "Mexican",
+     "d": "Troy Guard’s taqueria with a seasonal patio and a chef’s counter."
+    },
+    {
+     "n": "Le French",
+     "t": "French",
+     "d": "A French cafe at Belleview Station."
+    },
+    {
+     "n": "Halo Rooftop Bar",
+     "t": "Rooftop bar",
+     "d": "Nineteen floors up at the Kimpton Claret, with views from the Front Range to Cherry Creek Reservoir."
+    }
+   ]
   }
  },
  "towns": {
@@ -3645,6 +3675,11 @@
   ],
   "copper-mountain": [
    "breckenridge"
+  ],
+  "southmoor-park": [
+   "university-hills",
+   "virginia-village",
+   "greenwood-village"
   ]
  },
  "loc": {
@@ -3685,7 +3720,7 @@
   "Edgewater Public Market": "edgewater",
   "Joyride Brewing": "edgewater",
   "Odell Brewing Sloan’s Lake": "sloan-lake",
-  "Le French": "Belleview Station",
+  "Le French": "southmoor-park",
   "Lucina Eatery & Bar": "north-park-hill",
   "Penelope Wong’s Yuan Wonton": "north-park-hill",
   "Spinelli’s Market": "south-park-hill",
@@ -3698,6 +3733,9 @@
   "Del Frisco’s Double Eagle Steakhouse": "greenwood-village",
   "Shanahan’s Steakhouse": "the Tech Center",
   "Rosetta Hall": "boulder",
-  "Water Grill Denver": "downtown-denver"
+  "Water Grill Denver": "downtown-denver",
+  "Saverina": "southmoor-park",
+  "Los Chingones DTC": "southmoor-park",
+  "Halo Rooftop Bar": "southmoor-park"
  }
 }
