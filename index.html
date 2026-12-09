@@ -335,6 +335,18 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .mich span{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:#b11f24;color:#fff}
 .hl2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
 .brand span{display:inline!important;padding-left:0!important;border-left:0!important}
+.qtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+@media(min-width:700px){.qtiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}}
+.qtile{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:14px;background:#16233a;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:12px 13px;isolation:isolate;transition:transform .15s}
+.qtile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s ease}
+.qtile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,14,26,0) 25%,color-mix(in srgb,var(--c) 40%,rgba(8,14,26,.88)) 100%)}
+.qtile:hover img{transform:scale(1.05)}.qtile:active{transform:scale(.98)}
+.qtile b{font-size:17px;line-height:1.15;font-weight:600;color:#fff}
+.qtile .qmeta{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.qhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0}.qhead h2{margin:0}.qall{flex:none;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.resume{margin-top:14px}.rchips{display:flex;gap:8px;overflow-x:auto;padding:6px 0 2px;scrollbar-width:none}.rchips::-webkit-scrollbar{display:none}
+.rchips a{flex:none;white-space:nowrap;padding:8px 14px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+@media(min-width:700px) and (max-width:999px){.qtiles{gap:10px}.qtile{aspect-ratio:1/1;padding:10px}.qtile b{font-size:15px}.qtile .qmeta{font-size:9.5px;letter-spacing:.06em}}
 </style>
 </head>
 <body>
@@ -452,18 +464,27 @@ function filmTag(){const t=matchMedia('(max-aspect-ratio:1/1)').matches;return `
 function seasonCard(){const mo=new Date().getMonth(),w=mo>=10||mo<=3;
   const c=w?{h:'#lift',img:'img/hero/ski-maps.jpg',tag:'Ski season',t:'Ski & ride maps',d:'Painted trail maps for 17 mountains. Every run and lift, and they open on the chairlift with no signal.',go:'Open the maps'}
            :{h:'#match-trails',img:'img/hero/my-log.jpg',tag:'Trail season',t:'Trails',d:'Hikes, runs, mountain bike trails and road rides matched to how you like to get outside.',go:'Find my trail'};
-  return `<section class="band" style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:16px">Right now in Colorado</h2><div class="hl2"><a class="mxcard ph season" href="${c.h}" style="--c:var(--glacier)"><img src="${c.img}" alt="" decoding="async"><span class="tag">${c.tag}</span><h3>${c.t}</h3><p>${c.d}</p><span class="mxgo">${c.go} →</span></a><a class="mxcard ph season" href="#match-eat" style="--c:var(--coral)"><img src="img/film/eat.jpg" alt="" loading="lazy" decoding="async"><span class="tag">Find my match</span><h3>Restaurants</h3><p>From Colorado’s MICHELIN starred tasting menus to the best steak and pizza in town, matched to your night.</p><span class="mxgo">Find my table →</span></a></div></div></section>`}
+  return `<section class="band" style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:16px">Right now in Colorado</h2><div class="hl2"><a class="mxcard ph season" href="${c.h}" style="--c:var(--glacier)"><img src="${c.img}" alt="" decoding="async"><span class="tag">${c.tag}</span><h3>${c.t}</h3><p>${c.d}</p><span class="mxgo">${c.go} →</span></a><a class="mxcard ph season" href="#match-show" style="--c:#0e7490"><img src="img/film/show-wide.jpg" alt="" loading="lazy" decoding="async"><span class="tag">This month</span><h3>Shows</h3><p>Real shows on Colorado stages this month, from Red Rocks to the jazz clubs, matched to your sound.</p><span class="mxgo">Find my show →</span></a></div></div></section>`}
+const MXPH={quiz:['img/film/homes.jpg','var(--gold)'],ski:['img/film/ski.jpg','var(--glacier)'],trails:['img/film/trails.jpg','var(--pine)'],eat:['img/film/eat.jpg','var(--coral)'],coffee:['img/film/coffee.jpg','#8a5a3b'],show:['img/film/show.jpg','#0e7490'],lounge:['img/film/lounge.jpg','var(--plum)'],golf:['img/me/golf.jpg','#2f6b3a']};
+function mxCards(){const c=[{k:'quiz',p:'quiz',t:'Neighborhoods',d:`${['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][QS.length]||QS.length} quick questions to find the Colorado neighborhoods that fit how you live.`,n:QS.length},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,n:MX[k].questions.length}))];return c.sort((a,b)=>ABC(a.t,b.t))}
+const mxDone=c=>c.p==='quiz'?quiz.step>=QS.length:!!(mstate[c.p]&&MX[c.p]&&mstate[c.p].step>=MX[c.p].questions.length);
+const MXRES={quiz:'Your neighborhood matches',ski:'Your mountain matches',trails:'Your trail matches',eat:'Your restaurant matches',coffee:'Your coffee matches',show:'Your show matches',lounge:'Your bar matches',golf:'Your golf matches'};
+function homeTiles(){if(!MX||!MX.order)return '';const cs=mxCards();
+  const tile=c=>`<a class="qtile" href="#${c.k}" style="--c:${MXPH[c.p][1]}"><img src="${MXPH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="qmeta">${mxDone(c)?'Your results':c.n+' questions'}</span><b>${esc(c.t)}</b></a>`;
+  const tools=`<a class="qtile tool" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">17 mountains</span><b>Ski &amp; ride maps</b></a><a class="qtile tool" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">${Object.keys(MYLOG).length?Object.keys(MYLOG).length+' logged':'Your season'}</span><b>My Colorado log</b></a>`;
+  const done=cs.filter(mxDone),sv=(store.get('ng-saved',[])||[]).length;
+  const resume=(done.length||sv)?`<div class="resume"><span class="small muted">Pick up where you left off</span><div class="rchips">${done.slice(0,4).map(c=>`<a href="#${c.k}">${MXRES[c.p]} →</a>`).join('')}${sv?`<a href="#saved">My shortlist (${sv}) →</a>`:''}</div></div>`:'';
+  return `<section class="band qband"><div class="wrap"><div class="sec-head qhead"><h2>Find my match</h2><a class="qall" href="#match">All matches →</a></div><p class="muted" style="margin:6px 0 0">Pick one. A few quick questions, then picks that fit you.</p>${resume}<div class="qtiles">${cs.map(tile).join('')}${tools}</div></div></section>`}
 function home(){
   const ms=M.metro,S=sky();window._phase=S.k;
   return `<section class="hero film">${filmTag()}<div class="film-shade"></div><div class="wrap">
   <p class="eyebrow">Nick Curates · Colorado</p>
   <h1>Welcome to Colorado</h1>
   <p style="max-width:52ch">79 places worth knowing, from the coffee to the trails. Find the ones that fit you.</p>
-  <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#denver">Explore Denver</a></div>
+  <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#explore">Explore Colorado</a></div>
   </div></section>
-  <section class="band"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to begin?</h2><p class="muted" style="margin:0">Eight quick quizzes for neighborhoods, mountains, trails, restaurants, shows, coffee, bars and golf, matched to how you live.</p></div><a class="btn" href="#match">Find my match</a></div></div></section>
+  ${homeTiles()}
   ${seasonCard()}
-  ${homeTools()}
 `;
 }
 
@@ -840,9 +861,7 @@ function mxScore(m,a){
   }).filter(Boolean).sort((x,y)=>(x.miss-y.miss)||y.s-x.s||x.it.name.localeCompare(y.it.name)).filter((r,i,a)=>!r.miss||a.filter(z=>!z.miss).length<3);
 }
 function matchHub(){
-  const PH={quiz:['img/film/homes.jpg','var(--gold)','Neighborhoods'],ski:['img/film/ski.jpg','var(--glacier)','Ski & snowboard'],trails:['img/film/trails.jpg','var(--pine)','Trails'],eat:['img/film/eat.jpg','var(--coral)','Restaurants'],coffee:['img/film/coffee.jpg','#8a5a3b','Coffee'],show:['img/film/show.jpg','#0e7490','Live music'],lounge:['img/film/lounge.jpg','var(--plum)','Lounges'],golf:['img/me/golf.jpg','#2f6b3a','Golf']};
-  const done=c=>c.p==='quiz'?quiz.step>=QS.length:(mstate[c.p]&&MX[c.p]&&mstate[c.p].step>=MX[c.p].questions.length);
-  const cards=[{k:'quiz',p:'quiz',t:'Neighborhoods',d:`${['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][QS.length]||QS.length} quick questions to find the Colorado neighborhoods that fit how you live.`,ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];cards.sort((a,b)=>ABC(a.t,b.t));
+  const PH=MXPH,done=mxDone,cards=mxCards();
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, picks that fit you. Choose what you’re looking for.</p>
   <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async">${done(c)?'<span class="tag"><span class="mxdone" style="margin:0">Your results</span></span>':''}<h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div><div class="mxhub" style="margin-top:22px"><a class="mxcard ph" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><h3>My Colorado log <span data-logcnt>${Object.keys(MYLOG).length?'('+Object.keys(MYLOG).length+')':''}</span></h3><p>Runs you’ve ridden, trails you’ve done, courses you’ve played. Share your season with friends.</p><span class="mxgo">Open my log →</span></a><a class="mxcard ph" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><h3>Ski & ride maps</h3><p>Painted trail maps for 17 mountains. They open instantly on the chairlift, even with no signal.</p><span class="mxgo">Open the maps →</span></a></div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
 }
@@ -1136,7 +1155,7 @@ function areaBlock(id){
   ${rid&&DN.runs&&DN.runs[rid]?`<div class="dn"><h3>Runs worth your time</h3>${runList(rid,a)}</div>`:''}`;
 }
 
-function census2Panel(p){const c=p.census2;return `<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4><div class="big2"><div><b>${fmt(c.residents)}</b><small>Residents</small></div><div><b>${esc(c.home)}</b><small>Median owner home value (Census)</small></div></div><p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. U.S. Census Bureau, American Community Survey.</p></div>`}
+function census2Panel(p){const c=p.census2;return `<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4><div class="big2"><div><b>${fmt(c.residents)}</b><small>Residents</small></div>${c.home?`${c.home?`<div><b>${esc(c.home)}</b><small>Median owner home value (Census)</small></div>`:`<div><b>n/a</b><small>Home value not published for an area this small</small></div>`}`:`<div><b>n/a</b><small>Home value not published for an area this small</small></div>`}</div><p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. U.S. Census Bureau, American Community Survey.</p></div>`}
 function deeperPanel(p){return ''}
 const AGENT={name:'Nick Bruce',first:'Nick',title:'Real estate agent, Compass',photo:'img/agent.jpg',phone:'720.829.8938',tel:'+17208298938',
  disclosure:'Nick Bruce is a licensed real estate broker in Colorado affiliated with Compass, Colorado license FA100092528. Compass Colorado, LLC d/b/a Compass is a licensed real estate broker and abides by equal housing opportunity laws. Equal Housing Opportunity.'};
@@ -1167,7 +1186,7 @@ function statCards(id){
 }
 function homeTools(){
   if(!ST.cities.length)return '';
-  return `<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Spin the Front Range</h2><p class="muted" style="margin:8px 0 0">Tap the needle and see where it lands, then swipe through that city’s Census numbers.</p></div></div>
+  return `<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Spin the Front Range</h2><p class="muted" style="margin:8px 0 0">Not sure where to look? Spin the needle, then swipe through that city’s Census numbers.</p></div></div>
   <div class="spin"><div class="dial" id="dial" role="button" tabindex="0" aria-label="Spin the needle to pick a city">${dialSvg()}<div class="needle" id="needle" style="transform:rotate(${spinDeg}deg)"><svg viewBox="0 0 400 400" aria-hidden="true"><path d="M200 22 L215 200 L200 218 L185 200 Z" fill="#fff" stroke="#16233a" stroke-width="3" style="filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))"/></svg></div><button class="spinbtn" data-spin aria-label="Spin">SPIN</button></div>
   <div><h3 id="spinname" style="margin:0 0 10px">${esc(CITY(spinCity)?.name||'')}</h3><div id="statbox">${statCards(spinCity)}</div>
   <p class="small muted" style="margin:14px 0 6px">Or pick any place:</p><div class="cchips" id="cchips">${ST.cities.map(c=>`<button data-city2="${c.id}" class="${c.id===spinCity?'on':''}">${esc(c.name)}</button>`).join('')}</div></div></div>
@@ -1184,10 +1203,10 @@ function doSpin(){
 }
 
 function exploreView(){
-  const c=[['denver','Denver neighborhoods','32 neighborhoods, from Cherry Creek to Berkeley.','cherry-creek'],['metro','Metro & Front Range','25 towns, from Longmont to Castle Rock.','boulder'],['mountains','Mountain towns','13 mountain towns, from Evergreen to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park'],['living','Living in Colorado','Denver and Boulder: climate, schools, food, music, shopping and the year’s events.','highland-lohi']];
+  const nS=k=>G.profiles.filter(p=>p.section===k).length;const c=[['denver','Denver neighborhoods',nS('denver')+' neighborhoods, from Baker to Wellshire.','cherry-creek'],['metro','Metro & Front Range',nS('metro')+' towns, from Longmont to Castle Rock.','boulder'],['mountains','Mountain towns',nS('mountains')+' mountain towns, from Evergreen to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park'],['living','Living in Colorado','Denver and Boulder: climate, schools, food, music, shopping and the year’s events.','highland-lohi']];
   const ms=M.metro;if(ms&&ms.stats&&ms.stats.length)c.push(['market','The market right now','Metro detached median '+ms.stats[0][1]+' ('+String(ms.stats[0][2]).replace(/\.$/,'')+'). Pick a neighborhood to see its numbers.','img/film/homes.jpg']);
-  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Explore</div><h1>Explore Colorado</h1><p class="lede">Seventy places, from Denver to the mountain towns. Where do you want to start?</p>
-  <div class="exgrid">${c.map(x=>`<a class="excard" href="#${x[0]}"><img src="${x[3].includes('/')?x[3]:'img/n/'+x[3]+'-s.jpg'}" alt="" loading="lazy"><div><h3>${esc(x[1])}</h3><p class="muted">${esc(x[2])}</p></div></a>`).join('')}</div></div></section>${shortlistSets()}`;
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Explore</div><h1>Explore Colorado</h1><p class="lede">${G.profiles.length} places, from Denver to the mountain towns. Where do you want to start?</p>
+  <div class="exgrid">${c.map(x=>`<a class="excard" href="#${x[0]}"><img src="${x[3].includes('/')?x[3]:'img/n/'+x[3]+'-s.jpg'}" alt="" loading="lazy"><div><h3>${esc(x[1])}</h3><p class="muted">${esc(x[2])}</p></div></a>`).join('')}</div></div></section>${homeTools()}${shortlistSets()}`;
 }
 window.updCnt=updCnt;function updCnt(){const n=(store.get('ng-saved',[])||[]).length;document.querySelectorAll('.cnt').forEach(c=>{c.hidden=!n;c.textContent=n})}
 const ABK=s=>String(s||'').replace(/^the\s+/i,'').trim();const ABC=(a,b)=>ABK(a).localeCompare(ABK(b),'en',{sensitivity:'base',numeric:true});
@@ -1216,7 +1235,7 @@ function route(){
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
   else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Nick Curates app</h1><p class="lede">The full guide lives in the app: all 79 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Now on the App Store.</strong> Search Nick Curates on the App Store, or tap below.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="https://apps.apple.com/app/id6842746401">Open the App Store</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
-  else if(h==='explore'){app.innerHTML=exploreView()}
+  else if(h==='explore'){app.innerHTML=exploreView();bindDeck()}
   else if(h==='match'){app.innerHTML=matchHub()}
   else if(h.startsWith('match-')){app.innerHTML=matchView(h.slice(6))}
   else if(h==='mylog'){app.innerHTML=myLogView()}
