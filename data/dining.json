@@ -1,0 +1,4005 @@
+{
+ "version": "2026-12-09",
+ "note": "Restaurants change. Call ahead or check hours before you go.",
+ "places": {
+  "belcaro": {
+   "facts": [
+    "Belcaro takes its name from the 1930s estate of U.S. Senator Lawrence Phipps. The mansion now belongs to the University of Denver.",
+    "It sits between Cherry Creek and Washington Park, so the city’s best shopping and its best park are both minutes away.",
+    "Interior streets are quiet and lots run large, which is why rebuilds and estate homes keep showing up here.",
+    "Belcaro Park and the Cherry Creek Trail are close by for walks, runs and rides."
+   ],
+   "eat": [
+    {
+     "n": "Quality Italian",
+     "t": "Italian steakhouse",
+     "d": "A big, lively Cherry Creek room. Get the chicken parm pizza for the table."
+    },
+    {
+     "n": "Alteño",
+     "t": "Modern Mexican",
+     "d": "Coastal Mexican food and a serious agave list on Cherry Creek North’s busiest corner."
+    },
+    {
+     "n": "Little Ollie’s",
+     "t": "Chinese",
+     "d": "A Cherry Creek favorite for more than twenty years, with a sister spot in Aspen."
+    },
+    {
+     "n": "Le Colonial",
+     "t": "French Vietnamese",
+     "d": "A lush, transporting room with shaking beef and great cocktails."
+    },
+    {
+     "n": "Cherry Creek Grill",
+     "t": "American",
+     "d": "The dependable neighborhood grill everyone in Cherry Creek ends up at."
+    },
+    {
+     "n": "True Food Kitchen",
+     "t": "Healthy American",
+     "d": "An easy, healthy lunch after a morning of shopping."
+    }
+   ]
+  },
+  "bonnie-brae": {
+   "facts": [
+    "Bonnie Brae was laid out in the 1920s with curving streets that break from Denver’s grid, which still makes it feel tucked away.",
+    "The tiny business strip at University and Ellsworth is home to Bonnie Brae Ice Cream, a neighborhood institution.",
+    "Washington Park is a few blocks west and the University of Denver is a short drive south.",
+    "Homes range from brick Tudors and cottages to newer custom builds."
+   ],
+   "eat": [
+    {
+     "n": "Bonnie Brae Ice Cream",
+     "t": "Ice cream",
+     "d": "The summer evening walk every family in the neighborhood makes."
+    },
+    {
+     "n": "Campus Lounge",
+     "t": "Sports bar",
+     "d": "A neighborhood sports bar on University with real history and a good burger."
+    },
+    {
+     "n": "Devil’s Food Bakery & Cookery",
+     "t": "Bakery and brunch",
+     "d": "Old South Gaylord’s sweet spot for pastries and a relaxed brunch."
+    },
+    {
+     "n": "Reivers Bar & Grill",
+     "t": "Bar and grill",
+     "d": "A Wash Park watering hole known for burgers and a busy patio."
+    }
+   ]
+  },
+  "capitol-hill": {
+   "facts": [
+    "Capitol Hill grew up around the Colorado State Capitol, whose dome is covered in real gold leaf.",
+    "It is one of Denver’s densest neighborhoods, full of historic mansions turned apartments and mid century high rises.",
+    "Colfax Avenue runs along its edge, long known for music venues, diners and late nights.",
+    "The Molly Brown House Museum, home of the Titanic survivor, is on Pennsylvania Street."
+   ],
+   "eat": [
+    {
+     "n": "Potager",
+     "t": "Seasonal American",
+     "d": "One of Denver’s original farm to table rooms, with a garden patio."
+    },
+    {
+     "n": "DiFranco’s",
+     "t": "Italian deli and pasta",
+     "d": "Fresh pasta and sandwiches at a casual counter spot."
+    },
+    {
+     "n": "City O’ City",
+     "t": "Vegetarian",
+     "d": "Plant based comfort food and a great brunch on 13th Avenue."
+    },
+    {
+     "n": "Shish Kabob Grill",
+     "t": "Middle Eastern",
+     "d": "A modest spot across from the Capitol for kabobs and falafel."
+    },
+    {
+     "n": "Charlie Brown’s Bar & Grill",
+     "t": "Piano bar",
+     "d": "A Capitol Hill dive with a nightly piano and sing along regulars."
+    }
+   ]
+  },
+  "central-park": {
+   "facts": [
+    "Central Park is built on the site of Denver’s old Stapleton International Airport, which closed in 1995.",
+    "The neighborhood’s namesake park is one of the largest in the city, and the old control tower still stands nearby.",
+    "Pools, trails and pocket parks are spread through each section, so most homes are a short walk from green space.",
+    "Eastbridge and Northfield are the main spots for restaurants and shopping."
+   ],
+   "eat": [
+    {
+     "n": "Cattivella",
+     "t": "Wood fired Italian",
+     "d": "Chef Elise Wiggins’ Italian kitchen in Eastbridge Town Center."
+    },
+    {
+     "n": "Texas de Brazil",
+     "t": "Brazilian steakhouse",
+     "d": "All you can eat churrasco for a big group dinner."
+    },
+    {
+     "n": "Lowry Beer Garden",
+     "t": "Beer garden",
+     "d": "A big, family friendly patio a short drive south in Lowry."
+    },
+    {
+     "n": "Annette",
+     "t": "Seasonal American",
+     "d": "Chef Caroline Glover’s wood fired cooking at nearby Stanley Marketplace."
+    },
+    {
+     "n": "Stanley Beer Hall",
+     "t": "Beer hall",
+     "d": "Inside Stanley Marketplace, with room for the whole crew."
+    },
+    {
+     "n": "Snooze, an A.M. Eatery",
+     "t": "Breakfast",
+     "d": "The Denver breakfast chain that started the pancake flights."
+    }
+   ]
+  },
+  "cheesman-park": {
+   "facts": [
+    "Cheesman Park was once Denver’s first city cemetery, which is why locals tell ghost stories about it.",
+    "The park’s Greek Revival pavilion frames one of the best mountain views in the city.",
+    "Denver Botanic Gardens sits on its east edge, with summer concerts on the lawn.",
+    "Most housing is apartments, condos and historic homes, so it is one of the most walkable areas in Denver."
+   ],
+   "eat": [
+    {
+     "n": "Angelo’s Taverna",
+     "t": "Italian and oysters",
+     "d": "Pizza, pasta and dollar oysters on Sixth Avenue."
+    },
+    {
+     "n": "Pablo’s Coffee",
+     "t": "Coffee",
+     "d": "A local roaster that’s been on Sixth Avenue for years."
+    },
+    {
+     "n": "Pete’s Kitchen",
+     "t": "Diner",
+     "d": "The classic Colfax diner for a late night breakfast burrito."
+    },
+    {
+     "n": "Cuba Cuba Café & Bar",
+     "t": "Cuban",
+     "d": "Mojitos and plantains in a bright little house near the Capitol."
+    }
+   ]
+  },
+  "cherry-creek": {
+   "facts": [
+    "Cherry Creek Shopping Center opened in 1990 and is Colorado’s premier mall, with Neiman Marcus and Nordstrom.",
+    "Cherry Creek North has about sixteen walkable blocks of boutiques, galleries, spas and restaurants.",
+    "The Cherry Creek Arts Festival takes over the streets every Fourth of July weekend.",
+    "The Cherry Creek Trail runs right through it, a paved path that connects to downtown."
+   ],
+   "eat": [
+    {
+     "n": "Matsuhisa",
+     "t": "Japanese",
+     "d": "Nobu Matsuhisa’s Denver outpost. The yellowtail jalapeño never misses."
+    },
+    {
+     "n": "Le Bilboquet",
+     "t": "French",
+     "d": "Upper East Side style bistro with a scene on the patio."
+    },
+    {
+     "n": "North Italia",
+     "t": "Italian",
+     "d": "Handmade pasta and pizza, and a reliable girls’ night or date spot."
+    },
+    {
+     "n": "La Merise",
+     "t": "French bistro",
+     "d": "A charming bistro in the heart of Cherry Creek North."
+    },
+    {
+     "n": "Blue Island Oyster Bar",
+     "t": "Seafood",
+     "d": "Colorado’s best known oyster bar, flagship opened in 2017."
+    }
+   ]
+  },
+  "city-park": {
+   "facts": [
+    "City Park is one of Denver’s largest parks at about 330 acres, with lakes, a golf course and views of the skyline and mountains together.",
+    "The Denver Zoo and the Denver Museum of Nature & Science are both inside the park.",
+    "City Park Jazz brings free Sunday concerts to the pavilion every summer.",
+    "The surrounding streets mix historic homes, bungalows and Colfax energy."
+   ],
+   "eat": [
+    {
+     "n": "Lucina Eatery & Bar",
+     "t": "Latin American",
+     "d": "Soulful, colorful cooking that locals pick for anniversaries."
+    },
+    {
+     "n": "Xiquita",
+     "t": "Modern Mexican",
+     "d": "From the Lucina team, with a creative menu and great mezcal."
+    },
+    {
+     "n": "Tacos Tequila Whiskey",
+     "t": "Tacos",
+     "d": "Street tacos and a lively bar on Colfax."
+    },
+    {
+     "n": "Magic Noodle House",
+     "t": "Noodles",
+     "d": "Hand pulled noodles on 17th Avenue, new in late 2025."
+    },
+    {
+     "n": "Pete’s Satire Lounge",
+     "t": "Bar and Mexican",
+     "d": "A Colfax bar since the 1950s with green chile and character."
+    },
+    {
+     "n": "Spinelli’s Market",
+     "t": "Deli",
+     "d": "A Park Hill neighborhood market and deli for picnic supplies."
+    }
+   ]
+  },
+  "congress-park": {
+   "facts": [
+    "Congress Park is named for its park, which has one of Denver’s few outdoor public pools.",
+    "Brick bungalows and foursquares line the streets, many over a century old.",
+    "The Botanic Gardens and Cheesman Park sit on its western edge.",
+    "Colfax Avenue on the north end brings restaurants and coffee within a few blocks."
+   ],
+   "eat": [
+    {
+     "n": "Bastien’s Restaurant",
+     "t": "Steakhouse",
+     "d": "A mid century Colfax steakhouse famous for its sugar steak."
+    },
+    {
+     "n": "The Denver Biscuit Company",
+     "t": "Southern breakfast",
+     "d": "Giant biscuit sandwiches. Go early on weekends."
+    },
+    {
+     "n": "Fat Sully’s",
+     "t": "Pizza",
+     "d": "Huge New York slices on Colfax."
+    },
+    {
+     "n": "Sweet Cooie’s",
+     "t": "Ice cream and diner",
+     "d": "An old school soda fountain on 12th Avenue."
+    }
+   ]
+  },
+  "cory-merrill": {
+   "facts": [
+    "Cory-Merrill is named for two schools, Cory Elementary and Merrill Middle School, which anchor the neighborhood.",
+    "It sits just south of Bonnie Brae and east of the University of Denver, with Interstate 25 along its south edge.",
+    "Mid century ranches are steadily giving way to modern rebuilds.",
+    "The Platt Park and South Pearl dining scene is a quick drive west."
+   ],
+   "eat": [
+    {
+     "n": "Sushi Den",
+     "t": "Japanese",
+     "d": "A Denver legend on South Pearl since 1984, with fish flown in from Japan."
+    },
+    {
+     "n": "Izakaya Den",
+     "t": "Japanese small plates",
+     "d": "Sushi Den’s sister across the street, with a rooftop."
+    },
+    {
+     "n": "Kizaki",
+     "t": "Omakase",
+     "d": "The Kizaki brothers’ intimate sushi counter on South Pearl."
+    },
+    {
+     "n": "Margot",
+     "t": "Seasonal",
+     "d": "A former pop up turned South Pearl favorite."
+    },
+    {
+     "n": "Duffeyroll Bakery & Cafe",
+     "t": "Bakery",
+     "d": "Cinnamon rolls that have been a Denver habit for decades."
+    },
+    {
+     "n": "Campus Lounge",
+     "t": "Sports bar",
+     "d": "The University Boulevard sports bar near DU."
+    }
+   ]
+  },
+  "country-club": {
+   "facts": [
+    "Country Club is built around the Denver Country Club, founded in 1887, one of the oldest in the West.",
+    "It holds some of the city’s grandest historic homes, and several streets are designated historic districts.",
+    "Speer Boulevard and the Cherry Creek path border it to the north, with Cherry Creek North next door.",
+    "The tree canopy here is among the most mature in Denver."
+   ],
+   "eat": [
+    {
+     "n": "Barolo Grill",
+     "t": "Northern Italian",
+     "d": "A Sixth Avenue throwback with a fireplace and one of the best wine programs in Colorado."
+    },
+    {
+     "n": "Cafe Mercato",
+     "t": "Italian",
+     "d": "A Cherry Creek trattoria for a relaxed weeknight dinner."
+    },
+    {
+     "n": "Hillstone",
+     "t": "American",
+     "d": "The Hillstone formula done right, steps from Country Club."
+    },
+    {
+     "n": "The Cherry Cricket",
+     "t": "Burgers",
+     "d": "A Cherry Creek burger institution since 1945. Build your own."
+    },
+    {
+     "n": "Viale Pizza & Kitchen",
+     "t": "Pizza",
+     "d": "Neighborhood pizza in Cherry Creek. The salted caramel cheesecake is a must."
+    },
+    {
+     "n": "Machete Tequila + Tacos",
+     "t": "Tacos",
+     "d": "Lively Cherry Creek taco spot with a patio."
+    }
+   ]
+  },
+  "downtown-denver": {
+   "facts": [
+    "Larimer Square is Denver’s oldest block, saved from demolition in the 1960s by preservationist Dana Crawford.",
+    "Union Station first opened in 1881 and reopened in 2014 as a hotel, food hall and transit hub.",
+    "16th Street reopened in 2025 after a full rebuild, about a mile and a quarter of wider walks with the free 16th Street FreeRide shuttle.",
+    "Coors Field, Ball Arena and Empower Field at Mile High are all within a short walk or ride."
+   ],
+   "eat": [
+    {
+     "n": "Tavernetta",
+     "t": "Italian",
+     "d": "Frasca Hospitality’s Italian room next to Union Station."
+    },
+    {
+     "n": "Rioja",
+     "t": "Mediterranean",
+     "d": "Jennifer Jasinski’s Larimer Square anchor, still one of the best."
+    },
+    {
+     "n": "Guard and Grace",
+     "t": "Steakhouse",
+     "d": "Troy Guard’s modern steakhouse downtown. A business dinner favorite."
+    },
+    {
+     "n": "Brutø",
+     "t": "Wood fired tasting menu",
+     "d": "A Michelin starred counter in the Dairy Block."
+    },
+    {
+     "n": "Mercantile Dining & Provision",
+     "t": "Seasonal",
+     "d": "Alex Seidel’s market and restaurant inside Union Station."
+    }
+   ]
+  },
+  "five-points": {
+   "facts": [
+    "Five Points was called the Harlem of the West for the jazz clubs that drew Duke Ellington and Billie Holiday.",
+    "Welton Street is the historic heart, home to the Blair-Caldwell African American Research Library nearby.",
+    "Victorian homes sit next to new townhomes and apartments as the area keeps changing.",
+    "It borders RiNo, so breweries and murals are a short walk away."
+   ],
+   "eat": [
+    {
+     "n": "Rougarou",
+     "t": "Southern",
+     "d": "Louisiana inspired food and cocktails in a moody room."
+    },
+    {
+     "n": "Pig and Tiger",
+     "t": "Taiwanese",
+     "d": "Westword’s pick for best new restaurant. Get the fried chicken."
+    },
+    {
+     "n": "Café Tres",
+     "t": "Cuban bakery",
+     "d": "Laminated pastelitos with more layers than you can count."
+    },
+    {
+     "n": "Mimosas",
+     "t": "Brunch",
+     "d": "Turquoise walls, a covered patio and the namesake drink."
+    },
+    {
+     "n": "Rosenberg’s Bagels & Delicatessen",
+     "t": "Deli",
+     "d": "New York style bagels that turned Denver into a bagel town."
+    },
+    {
+     "n": "Welton Street Cafe",
+     "t": "Soul food",
+     "d": "A family run Five Points institution for fried chicken and fish."
+    }
+   ]
+  },
+  "hale": {
+   "facts": [
+    "Hale is named for Hale Parkway, a landscaped boulevard that runs through the neighborhood.",
+    "The 9+CO redevelopment, on the old University of Colorado medical campus at 9th and Colorado, brings shops, restaurants and homes.",
+    "Homes are mostly brick bungalows, Tudors and ranches on quiet blocks.",
+    "Cherry Creek and Lowry are each a few minutes away."
+   ],
+   "eat": [
+    {
+     "n": "La Fillette Bakery",
+     "t": "French bakery",
+     "d": "Macarons and croissants on Eighth Avenue."
+    },
+    {
+     "n": "Snooze, 9th & Colorado",
+     "t": "Breakfast",
+     "d": "The 9th and Colorado location of the Denver breakfast favorite."
+    },
+    {
+     "n": "Cucina Bella",
+     "t": "Italian",
+     "d": "A neighborhood Italian spot near Lowry."
+    },
+    {
+     "n": "Le Colonial",
+     "t": "French Vietnamese",
+     "d": "Cherry Creek’s dramatic French Vietnamese room, ten minutes south."
+    },
+    {
+     "n": "Spinelli’s Market",
+     "t": "Deli",
+     "d": "A neighborhood market and deli in Park Hill."
+    }
+   ]
+  },
+  "highland-lohi": {
+   "facts": [
+    "The Highland Bridge pedestrian bridge connects LoHi to downtown over Interstate 25.",
+    "LoHi has one of Denver’s densest collections of restaurants and rooftops.",
+    "Highland Square and Tennyson Street hold more shops and dining a little farther west.",
+    "Homes run from Victorians and cottages to modern townhomes with skyline views."
+   ],
+   "eat": [
+    {
+     "n": "Linger",
+     "t": "Global street food",
+     "d": "A rooftop in a former mortuary, from the Root Down team."
+    },
+    {
+     "n": "El Five",
+     "t": "Mediterranean",
+     "d": "Tapas and a fifth floor view of the skyline at sunset."
+    },
+    {
+     "n": "Root Down",
+     "t": "Seasonal",
+     "d": "Justin Cucci’s original, in an old gas station on Federal."
+    },
+    {
+     "n": "Duo",
+     "t": "Seasonal American",
+     "d": "A LoHi farm to table pioneer for twenty years. The fried chicken is a must."
+    },
+    {
+     "n": "Bar Dough",
+     "t": "Italian",
+     "d": "Wood fired pizza and pasta on 32nd Avenue."
+    }
+   ]
+  },
+  "hilltop": {
+   "facts": [
+    "Hilltop sits on a gentle rise above Cherry Creek, with some of Denver’s largest residential lots.",
+    "Cranmer Park has a mountain view platform and a sundial that has been a landmark since the 1940s.",
+    "Homes range from mid century ranches to large modern estates.",
+    "Cherry Creek North is about five minutes away."
+   ],
+   "eat": [
+    {
+     "n": "Matsuhisa",
+     "t": "Japanese",
+     "d": "Nobu Matsuhisa’s Cherry Creek outpost."
+    },
+    {
+     "n": "Alteño",
+     "t": "Modern Mexican",
+     "d": "Coastal Mexican and agave on Cherry Creek North."
+    },
+    {
+     "n": "North Italia",
+     "t": "Italian",
+     "d": "Easy, crowd pleasing pasta and pizza in Cherry Creek."
+    },
+    {
+     "n": "La Fillette Bakery",
+     "t": "French bakery",
+     "d": "Macarons and croissants a short drive north."
+    }
+   ]
+  },
+  "jefferson-park": {
+   "facts": [
+    "Jefferson Park sits right next to Empower Field at Mile High, home of the Denver Broncos.",
+    "It is one of Denver’s smallest neighborhoods, with townhomes and condos replacing older houses.",
+    "Highland, Sloan’s Lake and downtown are each a few minutes away.",
+    "Jefferson Park itself is a small neighborhood green with skyline views."
+   ],
+   "eat": [
+    {
+     "n": "Little Man Ice Cream",
+     "t": "Ice cream",
+     "d": "The giant milk can on 16th Street. Expect a line on summer nights."
+    },
+    {
+     "n": "Odell Brewing Sloan’s Lake",
+     "t": "Brewery",
+     "d": "Odell’s Denver brewhouse a few blocks from the lake."
+    },
+    {
+     "n": "Highland Tap & Burger",
+     "t": "Burgers",
+     "d": "A neighborhood sports bar with a great burger."
+    },
+    {
+     "n": "Avanti Food & Beverage",
+     "t": "Food hall",
+     "d": "A two story food hall with a rooftop skyline view."
+    }
+   ]
+  },
+  "lowry": {
+   "facts": [
+    "Lowry was Lowry Air Force Base until 1994. The old hangars and buildings now hold homes, schools and shops.",
+    "The Wings Over the Rockies Air and Space Museum is in the former Hangar 1.",
+    "Parks, trails and the Great Lawn are spread through the neighborhood.",
+    "The Lowry Town Center has restaurants, coffee and a grocery."
+   ],
+   "eat": [
+    {
+     "n": "Lowry Beer Garden",
+     "t": "Beer garden",
+     "d": "A huge patio with games, built for families and groups."
+    },
+    {
+     "n": "Cucina Bella",
+     "t": "Italian",
+     "d": "A neighborhood Italian spot next to Lowry."
+    },
+    {
+     "n": "Annette",
+     "t": "Seasonal American",
+     "d": "Wood fired cooking at Stanley Marketplace, minutes away."
+    },
+    {
+     "n": "Stanley Beer Hall",
+     "t": "Beer hall",
+     "d": "The anchor of Stanley Marketplace."
+    },
+    {
+     "n": "La Fillette Bakery",
+     "t": "French bakery",
+     "d": "Macarons and croissants on Eighth Avenue."
+    },
+    {
+     "n": "Snooze, 9th & Colorado",
+     "t": "Breakfast",
+     "d": "Weekend breakfast a short drive west."
+    }
+   ]
+  },
+  "montclair": {
+   "facts": [
+    "Montclair was founded as its own town in 1885 by Baron Walter von Richthofen, a relative of the Red Baron.",
+    "The Richthofen Castle still stands on Richthofen Place.",
+    "Montclair Park and the Molkery, a historic dairy building, are neighborhood landmarks.",
+    "Wide streets and mature trees make it one of east Denver’s quietest areas."
+   ],
+   "eat": [
+    {
+     "n": "La Fillette Bakery",
+     "t": "French bakery",
+     "d": "Macarons and croissants nearby."
+    },
+    {
+     "n": "Cucina Bella",
+     "t": "Italian",
+     "d": "Neighborhood Italian near Lowry."
+    },
+    {
+     "n": "Lowry Beer Garden",
+     "t": "Beer garden",
+     "d": "A big patio for groups, five minutes south."
+    },
+    {
+     "n": "Bistro Vendôme",
+     "t": "French",
+     "d": "A Denver French classic, now in Park Hill, with a garden for brunch."
+    },
+    {
+     "n": "Spinelli’s Market",
+     "t": "Deli",
+     "d": "A neighborhood market in Park Hill."
+    }
+   ]
+  },
+  "north-park-hill": {
+   "facts": [
+    "Park Hill’s parkways, including Montview Boulevard, were part of Denver’s City Beautiful plan.",
+    "The former Park Hill Golf Course became city land in 2025. It is open by day as Park Hill Park, with plans to make it Denver’s fourth largest park.",
+    "Homes are mostly brick bungalows, Tudors and foursquares.",
+    "City Park and the Denver Zoo are a few minutes away."
+   ],
+   "eat": [
+    {
+     "n": "Lucina Eatery & Bar",
+     "t": "Latin American",
+     "d": "Soulful, colorful cooking a few minutes south."
+    },
+    {
+     "n": "Spinelli’s Market",
+     "t": "Deli",
+     "d": "Park Hill’s neighborhood market and deli."
+    },
+    {
+     "n": "Bistro Vendôme",
+     "t": "French",
+     "d": "French classics and a garden brunch."
+    },
+    {
+     "n": "Penelope Wong’s Yuan Wonton",
+     "t": "Chinese dumplings",
+     "d": "Chef Penelope Wong’s dumplings in North Park Hill."
+    },
+    {
+     "n": "The Denver Biscuit Company",
+     "t": "Southern breakfast",
+     "d": "Giant biscuit sandwiches on Colfax."
+    },
+    {
+     "n": "Xiquita",
+     "t": "Modern Mexican",
+     "d": "The Lucina team’s Mexican spot near City Park."
+    }
+   ]
+  },
+  "observatory-park": {
+   "facts": [
+    "Observatory Park is named for the University of Denver’s Chamberlin Observatory, built in 1894.",
+    "Public viewing nights let you look through the original telescope.",
+    "The University of Denver campus is right next door.",
+    "Homes include grand early 1900s houses and newer custom builds."
+   ],
+   "eat": [
+    {
+     "n": "Kizaki",
+     "t": "Omakase",
+     "d": "Intimate omakase on South Pearl."
+    },
+    {
+     "n": "Margot",
+     "t": "Seasonal",
+     "d": "A South Pearl favorite."
+    },
+    {
+     "n": "Campus Lounge",
+     "t": "Sports bar",
+     "d": "The DU neighborhood bar."
+    },
+    {
+     "n": "Bonnie Brae Ice Cream",
+     "t": "Ice cream",
+     "d": "The neighborhood’s favorite treat."
+    },
+    {
+     "n": "Izakaya Den",
+     "t": "Japanese small plates",
+     "d": "A rooftop on South Pearl."
+    }
+   ]
+  },
+  "platt-park": {
+   "facts": [
+    "Platt Park’s first boom came in the 1890s when a tramway ran down South Pearl Street.",
+    "The South Pearl Street Farmers Market runs on summer Sundays.",
+    "The old Fleming Mansion, the Colorado Potters Guild and the Denver Folklore Center are all here.",
+    "The Louisiana and Pearl light rail station makes downtown an easy ride."
+   ],
+   "eat": [
+    {
+     "n": "Sushi Den",
+     "t": "Japanese",
+     "d": "A Denver legend on South Pearl since 1984."
+    },
+    {
+     "n": "Izakaya Den",
+     "t": "Japanese small plates",
+     "d": "The rooftop sister to Sushi Den."
+    },
+    {
+     "n": "Kizaki",
+     "t": "Omakase",
+     "d": "The Kizaki brothers’ sushi counter."
+    },
+    {
+     "n": "Margot",
+     "t": "Seasonal",
+     "d": "Shares a home with Kizaki on South Pearl."
+    },
+    {
+     "n": "Duffeyroll Bakery & Cafe",
+     "t": "Bakery",
+     "d": "Denver’s famous cinnamon rolls."
+    },
+    {
+     "n": "Stella’s Coffee Haus",
+     "t": "Coffee",
+     "d": "A rambling house turned coffee shop on Pearl."
+    }
+   ]
+  },
+  "rino": {
+   "facts": [
+    "RiNo, short for River North Art District, is about a mile of murals, breweries and converted warehouses.",
+    "The RiNo Promenade along the South Platte keeps adding parks and trails.",
+    "The 38th and Blake A Line station connects to Union Station and the airport.",
+    "Lofts and new condos dominate, with some older homes on the edges."
+   ],
+   "eat": [
+    {
+     "n": "Hop Alley",
+     "t": "Chinese",
+     "d": "Tommy Lee’s modern Chinese in a former soy sauce factory."
+    },
+    {
+     "n": "Cart-Driver",
+     "t": "Pizza",
+     "d": "Wood fired pizza and oysters in a shipping container."
+    },
+    {
+     "n": "Safta",
+     "t": "Israeli",
+     "d": "Alon Shaya’s Israeli cooking at the Source Hotel."
+    },
+    {
+     "n": "Cimera",
+     "t": "Rooftop",
+     "d": "The Source Hotel rooftop finally has a restaurant to match the view."
+    },
+    {
+     "n": "Denver Central Market",
+     "t": "Food hall",
+     "d": "A market hall with something for everyone."
+    },
+    {
+     "n": "Los Chingones",
+     "t": "Mexican",
+     "d": "A lively taco spot with a big rooftop."
+    }
+   ]
+  },
+  "riverfront-park": {
+   "facts": [
+    "Riverfront Park was rail yards until the 1990s. It is now high rises, parks and the Millennium Bridge.",
+    "Commons Park and Confluence Park sit at the edge, where Cherry Creek meets the South Platte.",
+    "Union Station is a short walk for trains to the airport and the mountains.",
+    "Most homes are condos and apartments with skyline and mountain views."
+   ],
+   "eat": [
+    {
+     "n": "Woodie Fisher Kitchen & Bar",
+     "t": "American",
+     "d": "In the neighborhood’s oldest building, a former firehouse."
+    },
+    {
+     "n": "Ultreia",
+     "t": "Spanish and Portuguese",
+     "d": "Pintxos inside Union Station."
+    },
+    {
+     "n": "Snooze, Union Station",
+     "t": "Breakfast",
+     "d": "The Union Station location of the pancake favorite."
+    },
+    {
+     "n": "Chez Maggy",
+     "t": "French brasserie",
+     "d": "Ludo Lefebvre’s brasserie at the Thompson Denver."
+    },
+    {
+     "n": "Water Grill Denver",
+     "t": "Seafood",
+     "d": "A big seafood room in LoDo with a raw bar."
+    },
+    {
+     "n": "Pigtrain Coffee",
+     "t": "Coffee",
+     "d": "The coffee stop inside Union Station."
+    }
+   ]
+  },
+  "south-park-hill": {
+   "facts": [
+    "South Park Hill has a designated historic district with homes from the early 1900s.",
+    "Montview Boulevard and the 23rd Avenue parkway give it a classic Denver feel.",
+    "The Park Hill Branch Library is a Carnegie library that opened in 1920.",
+    "City Park is right next door."
+   ],
+   "eat": [
+    {
+     "n": "Bistro Vendôme",
+     "t": "French",
+     "d": "A French classic with a garden brunch."
+    },
+    {
+     "n": "Spinelli’s Market",
+     "t": "Deli",
+     "d": "The neighborhood market."
+    },
+    {
+     "n": "Lucina Eatery & Bar",
+     "t": "Latin American",
+     "d": "A local anniversary favorite."
+    },
+    {
+     "n": "Penelope Wong’s Yuan Wonton",
+     "t": "Chinese dumplings",
+     "d": "Dumplings from a Food Network champion."
+    },
+    {
+     "n": "Xiquita",
+     "t": "Modern Mexican",
+     "d": "Creative Mexican near City Park."
+    },
+    {
+     "n": "The Denver Biscuit Company",
+     "t": "Southern breakfast",
+     "d": "Biscuit sandwiches on Colfax."
+    }
+   ]
+  },
+  "sunnyside": {
+   "facts": [
+    "Sunnyside is home to The Wolf’s Tailor, Colorado’s first restaurant with two Michelin stars.",
+    "Tennyson Street and 44th Avenue hold its shops and restaurants.",
+    "Homes are mostly early 1900s bungalows and cottages, with some new builds.",
+    "Highland and Berkeley sit right next door."
+   ],
+   "eat": [
+    {
+     "n": "The Wolf’s Tailor",
+     "t": "Tasting menu",
+     "d": "Two Michelin stars in a Sunnyside house. Book well ahead."
+    },
+    {
+     "n": "Hey Kiddo",
+     "t": "Modern Asian",
+     "d": "From the Wolf’s Tailor team, on Tennyson."
+    },
+    {
+     "n": "Bao Tennyson",
+     "t": "Bao",
+     "d": "Steamed buns on Tennyson, new in 2025."
+    },
+    {
+     "n": "American Lore",
+     "t": "American",
+     "d": "A new Tennyson Street spot, opened in 2026."
+    },
+    {
+     "n": "The Counter at Odell’s",
+     "t": "Seasonal",
+     "d": "A standout chef’s counter in West Highland."
+    }
+   ]
+  },
+  "university-hills": {
+   "facts": [
+    "University Hills grew up after World War II with ranch homes on generous lots.",
+    "The University Hills Shopping Center on Colorado Boulevard has groceries and everyday errands.",
+    "The Colorado and Yale light rail stations are close for trips downtown.",
+    "Bible Park and the High Line Canal Trail are nearby for green space."
+   ],
+   "eat": [
+    {
+     "n": "Sushi Den",
+     "t": "Japanese",
+     "d": "South Pearl’s legend, ten minutes west."
+    },
+    {
+     "n": "Kizaki",
+     "t": "Omakase",
+     "d": "Special occasion sushi on South Pearl."
+    },
+    {
+     "n": "Campus Lounge",
+     "t": "Sports bar",
+     "d": "The DU neighborhood bar."
+    },
+    {
+     "n": "Duffeyroll Bakery & Cafe",
+     "t": "Bakery",
+     "d": "Cinnamon rolls on South Pearl."
+    },
+    {
+     "n": "Le French",
+     "t": "French",
+     "d": "A French cafe near Belleview Station in the Tech Center."
+    }
+   ]
+  },
+  "university-park": {
+   "facts": [
+    "University Park surrounds the University of Denver, so it has a lively college town feel.",
+    "The Ritchie Center and its Magness Arena host DU hockey, one of the best programs in the country.",
+    "Homes range from historic houses to new builds and rentals near campus.",
+    "The University light rail station makes downtown an easy ride."
+   ],
+   "eat": [
+    {
+     "n": "Campus Lounge",
+     "t": "Sports bar",
+     "d": "The DU sports bar on University."
+    },
+    {
+     "n": "Kizaki",
+     "t": "Omakase",
+     "d": "Intimate sushi on South Pearl."
+    },
+    {
+     "n": "Margot",
+     "t": "Seasonal",
+     "d": "A South Pearl favorite."
+    },
+    {
+     "n": "Bonnie Brae Ice Cream",
+     "t": "Ice cream",
+     "d": "The neighborhood treat."
+    },
+    {
+     "n": "Izakaya Den",
+     "t": "Japanese",
+     "d": "The South Pearl rooftop."
+    },
+    {
+     "n": "Stella’s Coffee Haus",
+     "t": "Coffee",
+     "d": "A coffee house to study or meet."
+    }
+   ]
+  },
+  "uptown-north-capitol-hill": {
+   "facts": [
+    "Uptown’s official name is North Capitol Hill, and 17th Avenue is its restaurant row.",
+    "Many blocks are lined with Victorian homes, some converted to condos and offices.",
+    "Hospitals and downtown jobs are within a short walk.",
+    "City Park is a few blocks east."
+   ],
+   "eat": [
+    {
+     "n": "Ace Eat Serve",
+     "t": "Asian",
+     "d": "Asian plates and ping pong tables on 17th."
+    },
+    {
+     "n": "Olive & Finch",
+     "t": "Cafe",
+     "d": "Breakfast through dinner on 17th Avenue."
+    },
+    {
+     "n": "Magic Noodle House",
+     "t": "Noodles",
+     "d": "Hand pulled noodles, new in late 2025."
+    },
+    {
+     "n": "Tavern Uptown",
+     "t": "Sports bar",
+     "d": "A rooftop sports bar on 17th."
+    },
+    {
+     "n": "Snarf’s Sandwiches",
+     "t": "Sandwiches",
+     "d": "Toasted subs from a Colorado classic."
+    }
+   ]
+  },
+  "virginia-village": {
+   "facts": [
+    "Virginia Village sits in southeast Denver around Colorado Boulevard and Evans.",
+    "Most homes are 1950s ranches, many being updated or expanded.",
+    "Cherry Creek Trail runs along its north edge and Garland Park is a neighborhood favorite.",
+    "It offers some of the better value in southeast Denver."
+   ],
+   "eat": [
+    {
+     "n": "Le French",
+     "t": "French",
+     "d": "A French cafe in the Tech Center."
+    },
+    {
+     "n": "Campus Lounge",
+     "t": "Sports bar",
+     "d": "The DU neighborhood bar on University."
+    },
+    {
+     "n": "Sushi Den",
+     "t": "Japanese",
+     "d": "South Pearl’s legend, a short drive west."
+    },
+    {
+     "n": "Cherry Creek Grill",
+     "t": "American",
+     "d": "Reliable dinner in Cherry Creek."
+    },
+    {
+     "n": "Duffeyroll Bakery & Cafe",
+     "t": "Bakery",
+     "d": "Cinnamon rolls on South Pearl."
+    }
+   ]
+  },
+  "washington-park": {
+   "facts": [
+    "Washington Park covers more than 150 acres, with two lakes and a famous flower garden.",
+    "Its garden is modeled on the gardens at George Washington’s Mount Vernon.",
+    "The 1913 boathouse on Smith Lake is one of the most photographed spots in Denver.",
+    "The park loop is a favorite for runners, walkers and volleyball."
+   ],
+   "eat": [
+    {
+     "n": "Homegrown Tap & Dough",
+     "t": "Pizza",
+     "d": "Wood fired pizza and local beer on South Gaylord."
+    },
+    {
+     "n": "Devil’s Food Bakery & Cookery",
+     "t": "Bakery and brunch",
+     "d": "Pastries and brunch on Old South Gaylord."
+    },
+    {
+     "n": "Reivers Bar & Grill",
+     "t": "Bar and grill",
+     "d": "Burgers and a patio near the park."
+    },
+    {
+     "n": "Carmine’s on Penn",
+     "t": "Family style Italian",
+     "d": "Big platters meant for sharing."
+    },
+    {
+     "n": "Pete’s Central One",
+     "t": "Greek",
+     "d": "A decades old Greek spot near the park."
+    }
+   ]
+  },
+  "arvada": {
+   "facts": [
+    "Olde Town Arvada has brick storefronts, a central square and a G Line commuter rail stop to Union Station.",
+    "Arvada was where Colorado’s first documented gold discovery happened, at Ralston Creek in 1850.",
+    "The Arvada Center for the Arts and Humanities runs theater, galleries and summer concerts.",
+    "Majestic View Nature Center and Ralston Creek Trail give it easy outdoor access."
+   ],
+   "eat": [
+    {
+     "n": "School House Kitchen & Libations",
+     "t": "American",
+     "d": "A former schoolhouse in Olde Town with a big whiskey list."
+    },
+    {
+     "n": "Lot One",
+     "t": "Contemporary American",
+     "d": "A Five Parks favorite for birthdays and date night."
+    },
+    {
+     "n": "Homegrown Tap & Dough",
+     "t": "Pizza",
+     "d": "Wood fired pizza in Olde Town."
+    },
+    {
+     "n": "Teocalli Cocina",
+     "t": "Mexican",
+     "d": "Modern Mexican and margaritas in Olde Town."
+    },
+    {
+     "n": "Stone Cellar Bistro",
+     "t": "Bistro",
+     "d": "A cozy Olde Town spot where the team treats you like a regular."
+    },
+    {
+     "n": "The Bluegrass",
+     "t": "Sandwiches and brunch",
+     "d": "Some of the best sandwiches in Olde Town."
+    }
+   ]
+  },
+  "aurora": {
+   "facts": [
+    "Aurora is Colorado’s third largest city and one of its most diverse, with more than 160 languages spoken.",
+    "The Anschutz Medical Campus, home to UCHealth and Children’s Hospital Colorado, is one of the region’s biggest employers.",
+    "Stanley Marketplace, in a former aircraft plant, is a destination for food and shopping.",
+    "Cherry Creek State Park and Aurora Reservoir give it lake and trail access."
+   ],
+   "eat": [
+    {
+     "n": "Annette",
+     "t": "Seasonal American",
+     "d": "Chef Caroline Glover’s James Beard winning restaurant at Stanley Marketplace."
+    },
+    {
+     "n": "La Plaza Colorado",
+     "t": "Mexican food hall",
+     "d": "A huge market on Colfax that feels like Mexico City."
+    },
+    {
+     "n": "Rosie’s Diner",
+     "t": "Diner",
+     "d": "A 1950s style diner, a local classic for families."
+    },
+    {
+     "n": "Helga’s Haus & Bier Garden",
+     "t": "German",
+     "d": "Schnitzel, sausages and a beer garden."
+    },
+    {
+     "n": "The French Press",
+     "t": "Breakfast",
+     "d": "A favorite Aurora breakfast and lunch spot."
+    },
+    {
+     "n": "Stanley Beer Hall",
+     "t": "Beer hall",
+     "d": "The big hall inside Stanley Marketplace."
+    }
+   ]
+  },
+  "boulder": {
+   "facts": [
+    "Boulder’s Flatirons are tilted slabs of sandstone that tower over Chautauqua Park.",
+    "The city has protected more than 45,000 acres of open space around it.",
+    "Pearl Street Mall is four car free blocks of shops, restaurants and street performers.",
+    "The University of Colorado brings more than 35,000 students and a big research economy."
+   ],
+   "eat": [
+    {
+     "n": "Frasca Food and Wine",
+     "t": "Northern Italian",
+     "d": "A James Beard award winner on Pearl Street, one of Colorado’s best."
+    },
+    {
+     "n": "Flagstaff House",
+     "t": "Fine dining",
+     "d": "Mountainside views over Boulder and a legendary wine list."
+    },
+    {
+     "n": "Blackbelly",
+     "t": "Butcher and restaurant",
+     "d": "Chef Hosea Rosenberg’s whole animal kitchen and butcher shop."
+    },
+    {
+     "n": "Oak at Fourteenth",
+     "t": "Seasonal",
+     "d": "A Pearl Street favorite for a polished dinner."
+    },
+    {
+     "n": "The Buff Restaurant",
+     "t": "Breakfast",
+     "d": "The Boulder breakfast institution near campus."
+    },
+    {
+     "n": "Boulder Dushanbe Teahouse",
+     "t": "Teahouse",
+     "d": "A hand carved gift from Boulder’s sister city in Tajikistan."
+    },
+    {
+     "n": "Jax Fish House Boulder",
+     "t": "Seafood",
+     "d": "Oysters and seafood on Pearl Street."
+    }
+   ]
+  },
+  "broomfield": {
+   "facts": [
+    "Broomfield is both a city and a county, the newest county in Colorado, created in 2001.",
+    "It sits halfway between Denver and Boulder along US 36.",
+    "Interlocken and the Flatiron Crossing area hold major employers and shopping.",
+    "Neighborhoods like Anthem have pools, trails and mountain views."
+   ],
+   "eat": [
+    {
+     "n": "Benihana",
+     "t": "Japanese teppanyaki",
+     "d": "A fun group dinner, especially for kids."
+    },
+    {
+     "n": "The Camper",
+     "t": "Breakfast",
+     "d": "A cheerful brunch spot for groups."
+    },
+    {
+     "n": "740 Front",
+     "t": "American",
+     "d": "In historic downtown Louisville, ten minutes away."
+    },
+    {
+     "n": "Flatz Restaurant and Lounge",
+     "t": "American",
+     "d": "A neighborhood bar and grill."
+    },
+    {
+     "n": "Rosetta Hall",
+     "t": "Food hall",
+     "d": "Boulder’s food hall with a rooftop."
+    }
+   ]
+  },
+  "castle-rock": {
+   "facts": [
+    "Castle Rock is named for the butte above town, topped by a lit star every holiday season.",
+    "The historic downtown has restaurants and shops along Wilcox and Perry Streets.",
+    "The Outlets at Castle Rock are among the largest outlet malls in the area.",
+    "It is about halfway between Denver and Colorado Springs on Interstate 25."
+   ],
+   "eat": [
+    {
+     "n": "Scileppi’s at The Old Stone Church",
+     "t": "Italian",
+     "d": "Italian in a restored 1888 church. Ask for the Confessional table."
+    },
+    {
+     "n": "Great Divide Brewery & Roadhouse",
+     "t": "Brewery",
+     "d": "Great Divide beer and a full kitchen on Wilcox Street."
+    },
+    {
+     "n": "Champagne Velvet Proper Kitchen and Bar",
+     "t": "American",
+     "d": "A historic beer name with a modern kitchen."
+    },
+    {
+     "n": "Union Bistro",
+     "t": "American",
+     "d": "A long time downtown favorite."
+    },
+    {
+     "n": "Provision",
+     "t": "Cocktail bar",
+     "d": "Dozens of cocktails and a black book of classics."
+    },
+    {
+     "n": "Savina’s Mexican Kitchen",
+     "t": "Mexican",
+     "d": "Highly rated local Mexican."
+    }
+   ]
+  },
+  "cherry-hills-village": {
+   "facts": [
+    "Cherry Hills Village is home to Cherry Hills Country Club, which has hosted the U.S. Open and the PGA Championship.",
+    "It is one of Colorado’s most exclusive enclaves, with large estates and horse properties.",
+    "The village has no commercial district, so dining is in nearby Englewood, Greenwood Village and Cherry Creek.",
+    "The High Line Canal Trail winds through it."
+   ],
+   "eat": [
+    {
+     "n": "Le French",
+     "t": "French",
+     "d": "A French cafe near Belleview Station, minutes away."
+    },
+    {
+     "n": "One Barrel American Bistro & Wine Bar",
+     "t": "Bistro",
+     "d": "A neighborhood wine bar in Englewood."
+    },
+    {
+     "n": "Ocean Prime DTC",
+     "t": "Seafood and steak",
+     "d": "A Tech Center special occasion spot."
+    },
+    {
+     "n": "Matsuhisa",
+     "t": "Japanese",
+     "d": "Cherry Creek’s top sushi."
+    },
+    {
+     "n": "Barolo Grill",
+     "t": "Northern Italian",
+     "d": "A Sixth Avenue classic."
+    }
+   ]
+  },
+  "englewood": {
+   "facts": [
+    "South Broadway through Englewood has a growing stretch of bars, restaurants and vintage shops.",
+    "Swedish Medical Center and Craig Hospital make it a healthcare hub.",
+    "CityCenter Englewood sits on the light rail line, a quick ride downtown.",
+    "Homes are mostly smaller post war houses, which keeps prices lower than nearby Denver neighborhoods."
+   ],
+   "eat": [
+    {
+     "n": "One Barrel American Bistro & Wine Bar",
+     "t": "Bistro",
+     "d": "A neighborhood bistro and wine bar."
+    },
+    {
+     "n": "Western Sky Bar & Taproom",
+     "t": "Bar",
+     "d": "A South Broadway hangout."
+    },
+    {
+     "n": "Breakfast on Broadway",
+     "t": "Breakfast",
+     "d": "Weekend brunch on South Broadway."
+    },
+    {
+     "n": "Moe’s Original BBQ",
+     "t": "Barbecue",
+     "d": "Southern barbecue and live music on South Broadway."
+    },
+    {
+     "n": "Englewood Grand",
+     "t": "Bar",
+     "d": "A friendly neighborhood bar on South Broadway."
+    }
+   ]
+  },
+  "golden": {
+   "facts": [
+    "Golden was the capital of the Colorado Territory from 1862 to 1867.",
+    "It is home to the Colorado School of Mines and the Coors Brewery.",
+    "Clear Creek runs through downtown, with a whitewater park and trail.",
+    "Lookout Mountain rises right above town, with Buffalo Bill’s grave at the top."
+   ],
+   "eat": [
+    {
+     "n": "Bridgewater Grill",
+     "t": "American",
+     "d": "At the Golden Hotel, on the creek."
+    },
+    {
+     "n": "Sherpa House Restaurant & Culture Center",
+     "t": "Nepalese",
+     "d": "Some of the best Nepalese food in the state."
+    },
+    {
+     "n": "Miners Saloon",
+     "t": "Tavern",
+     "d": "Old West feel on Washington Avenue."
+    },
+    {
+     "n": "Babes Tea Room",
+     "t": "Afternoon tea",
+     "d": "Afternoon tea in downtown Golden."
+    },
+    {
+     "n": "Woody’s Wood Fired Pizza",
+     "t": "Pizza",
+     "d": "A family pizza spot downtown."
+    }
+   ]
+  },
+  "lakewood": {
+   "facts": [
+    "Lakewood is Colorado’s fifth largest city and stretches from Sloan’s Lake to the foothills.",
+    "Belmar replaced an old mall with a walkable downtown of shops, restaurants and homes.",
+    "Casa Bonita, made famous by South Park, reopened in 2023 under the show’s creators.",
+    "Red Rocks Amphitheatre and Bear Creek Lake Park are just to the west."
+   ],
+   "eat": [
+    {
+     "n": "Casa Bonita",
+     "t": "Mexican and spectacle",
+     "d": "Cliff divers and a pink palace, reborn under the South Park creators."
+    },
+    {
+     "n": "Jus Cookins",
+     "t": "Soul food",
+     "d": "A longtime Lakewood favorite for fried chicken and catfish."
+    },
+    {
+     "n": "Westfax Brewing",
+     "t": "Brewery",
+     "d": "A neighborhood brewery on West Colfax."
+    },
+    {
+     "n": "Yard House",
+     "t": "American",
+     "d": "A huge beer list at Belmar."
+    },
+    {
+     "n": "Ted’s Montana Grill",
+     "t": "American",
+     "d": "Bison burgers and steaks at Belmar."
+    }
+   ]
+  },
+  "parker": {
+   "facts": [
+    "Parker’s Mainstreet has a historic core with restaurants, a summer concert series and the PACE Center for the arts.",
+    "The Cherry Creek Regional Trail runs north through Parker toward Denver.",
+    "Neighborhoods range from master planned communities to acreage with horse property.",
+    "Denver International Airport is about 30 minutes away via E-470."
+   ],
+   "eat": [
+    {
+     "n": "Parker Garage",
+     "t": "American",
+     "d": "In a historic landmark building on Mainstreet."
+    },
+    {
+     "n": "West Main Taproom + Grill",
+     "t": "American",
+     "d": "54 Colorado taps, one for each 14er."
+    },
+    {
+     "n": "Wolf Peach Public House",
+     "t": "American",
+     "d": "A polished spot for a special night out."
+    },
+    {
+     "n": "Black+Haus Tavern",
+     "t": "Cocktails",
+     "d": "More than 150 whiskies in downtown Parker."
+    },
+    {
+     "n": "India’s Kitchen",
+     "t": "Indian",
+     "d": "A Parker favorite for Indian food."
+    },
+    {
+     "n": "The Douglas Kitchen & Cocktails",
+     "t": "Steakhouse",
+     "d": "Steaks and cocktails in Parker."
+    }
+   ]
+  },
+  "berkeley": {
+   "facts": [
+    "Berkeley Lake and Rocky Mountain Lake parks sit on either end of the neighborhood.",
+    "Tennyson Street between 38th and 46th is the main strip for restaurants, galleries and shops.",
+    "Regis University borders it to the north.",
+    "It is one of the fastest ways out of Denver to I-70 and the mountains."
+   ],
+   "eat": [
+    {
+     "n": "Hey Kiddo",
+     "t": "Modern Asian",
+     "d": "From the team behind the two Michelin star Wolf’s Tailor."
+    },
+    {
+     "n": "Hops & Pie",
+     "t": "Pizza and beer",
+     "d": "Creative pizzas and a deep beer list on Tennyson."
+    },
+    {
+     "n": "Bao Tennyson",
+     "t": "Bao",
+     "d": "Steamed buns, new in 2025."
+    },
+    {
+     "n": "American Lore",
+     "t": "American",
+     "d": "A new Tennyson Street spot, opened in 2026."
+    }
+   ]
+  },
+  "sloan-lake": {
+   "facts": [
+    "Sloan’s Lake is the largest lake in Denver.",
+    "The Colorado Dragon Boat Festival takes over the lake every summer.",
+    "The former St. Anthony hospital site has been redeveloped with homes, shops and restaurants.",
+    "Edgewater’s small town strip sits on the west shore."
+   ],
+   "eat": [
+    {
+     "n": "Odell Brewing Sloan’s Lake",
+     "t": "Brewery",
+     "d": "Odell’s Denver brewhouse a few blocks from the lake."
+    },
+    {
+     "n": "Joyride Brewing",
+     "t": "Brewery",
+     "d": "A rooftop patio in Edgewater facing the lake."
+    },
+    {
+     "n": "Edgewater Public Market",
+     "t": "Food hall",
+     "d": "Food stalls and bars on Sheridan Boulevard."
+    },
+    {
+     "n": "Alamo Drafthouse Sloans Lake",
+     "t": "Dinner and a movie",
+     "d": "A full menu delivered to your theater seat."
+    }
+   ]
+  },
+  "wheat-ridge": {
+   "facts": [
+    "Wheat Ridge was once known as Carnation City for its flower growers.",
+    "Crown Hill Park has a lake and a wildlife sanctuary.",
+    "The Clear Creek Trail runs east to west through town.",
+    "Lots are often larger than in nearby Denver neighborhoods at similar prices."
+   ],
+   "eat": [
+    {
+     "n": "Colorado Plus Brew Pub",
+     "t": "Brewpub",
+     "d": "Dozens of Colorado beers on tap and good pub food."
+    },
+    {
+     "n": "Brewery Rickoli",
+     "t": "Brewery",
+     "d": "A neighborhood brewery on Wadsworth."
+    }
+   ]
+  },
+  "edgewater": {
+   "facts": [
+    "Edgewater is less than one square mile.",
+    "It has its own police department and city services despite its size.",
+    "Sloan’s Lake Park is right across Sheridan Boulevard.",
+    "Edgewater Public Market brought food stalls and bars to the main strip."
+   ],
+   "eat": [
+    {
+     "n": "Edgewater Public Market",
+     "t": "Food hall",
+     "d": "Food stalls and bars on Sheridan."
+    },
+    {
+     "n": "Joyride Brewing",
+     "t": "Brewery",
+     "d": "A rooftop patio facing the lake."
+    }
+   ]
+  },
+  "littleton": {
+   "facts": [
+    "Historic downtown Littleton dates to the 1870s and keeps a small town Main Street feel.",
+    "Hudson Gardens is a 30 acre botanical garden along the South Platte.",
+    "Littleton Public Schools is a separate district from Jeffco and Douglas County.",
+    "The light rail stations downtown and at Mineral reach Denver in about half an hour."
+   ],
+   "eat": [
+    {
+     "n": "Breckenridge Brewery Farm House",
+     "t": "Brewery",
+     "d": "A sprawling farmhouse brewery with a huge lawn."
+    },
+    {
+     "n": "Romano’s Italian Restaurant",
+     "t": "Italian",
+     "d": "A longtime family Italian spot."
+    },
+    {
+     "n": "Smokin Fins",
+     "t": "Seafood and sushi",
+     "d": "Seafood and sushi on Main Street."
+    },
+    {
+     "n": "The Melting Pot",
+     "t": "Fondue",
+     "d": "A fun date or celebration dinner."
+    }
+   ]
+  },
+  "ken-caryl": {
+   "facts": [
+    "Ken Caryl Ranch sets aside thousands of acres of private open space and trails for residents.",
+    "Red rock formations here are part of the same geology as Red Rocks Amphitheatre.",
+    "It is unincorporated, governed by Jefferson County with a metro district for services.",
+    "South Valley Park and Deer Creek Canyon are minutes away."
+   ],
+   "eat": [
+    {
+     "n": "The Fort",
+     "t": "Historic Western",
+     "d": "A recreated 1830s adobe fort in Morrison serving game and history."
+    },
+    {
+     "n": "Breckenridge Brewery Farm House",
+     "t": "Brewery",
+     "d": "A farmhouse brewery in Littleton."
+    },
+    {
+     "n": "Romano’s Italian Restaurant",
+     "t": "Italian",
+     "d": "A family Italian spot nearby."
+    }
+   ]
+  },
+  "highlands-ranch": {
+   "facts": [
+    "Highlands Ranch is unincorporated, run by Douglas County with a metro district and community association.",
+    "The Highlands Ranch Backcountry Wilderness Area covers about 8,200 acres.",
+    "The historic Highlands Ranch Mansion is open for events and tours.",
+    "Park Meadows mall and Lone Tree are next door."
+   ],
+   "eat": [
+    {
+     "n": "Old Blinking Light",
+     "t": "Southwestern",
+     "d": "A Highlands Ranch favorite for green chile and margaritas."
+    },
+    {
+     "n": "NBX Asian Cuisine",
+     "t": "Asian",
+     "d": "A highly rated Asian spot in nearby Lone Tree."
+    },
+    {
+     "n": "Seasons 52",
+     "t": "American",
+     "d": "A reliable dinner at Park Meadows."
+    }
+   ]
+  },
+  "centennial": {
+   "facts": [
+    "Centennial incorporated in 2001, making it one of Colorado’s youngest cities.",
+    "The Denver Tech Center sits along its northwest edge.",
+    "Centennial Airport is one of the busiest general aviation airports in the country.",
+    "Most of the city is served by the Cherry Creek and Littleton school districts."
+   ],
+   "eat": [
+    {
+     "n": "Blue Island Oyster Bar",
+     "t": "Seafood",
+     "d": "Oysters and seafood close to home."
+    },
+    {
+     "n": "2 Penguins Tap and Grill",
+     "t": "Bar and grill",
+     "d": "A neighborhood sports bar."
+    },
+    {
+     "n": "Le French",
+     "t": "French",
+     "d": "French cafe near Belleview Station."
+    }
+   ]
+  },
+  "lone-tree": {
+   "facts": [
+    "Lone Tree is home to Park Meadows, one of Colorado’s largest malls.",
+    "Sky Ridge Medical Center is a major employer.",
+    "The light rail line extends to RidgeGate Parkway.",
+    "The Bluffs Regional Park trail has big views of the Front Range."
+   ],
+   "eat": [
+    {
+     "n": "NBX Asian Cuisine",
+     "t": "Asian",
+     "d": "A Westword top 100 pick in Lone Tree."
+    },
+    {
+     "n": "Seasons 52",
+     "t": "American",
+     "d": "A reliable dinner at Park Meadows."
+    },
+    {
+     "n": "Old Blinking Light",
+     "t": "Southwestern",
+     "d": "Green chile and margaritas in Highlands Ranch."
+    }
+   ]
+  },
+  "greenwood-village": {
+   "facts": [
+    "Fiddler’s Green Amphitheatre hosts summer concerts in the middle of the Tech Center.",
+    "Much of the Denver Tech Center sits within the city.",
+    "Most homes are served by the Cherry Creek School District.",
+    "The High Line Canal Trail winds through the west side."
+   ],
+   "eat": [
+    {
+     "n": "Ocean Prime DTC",
+     "t": "Seafood and steak",
+     "d": "A Tech Center special occasion spot."
+    },
+    {
+     "n": "Shanahan’s Steakhouse",
+     "t": "Steakhouse",
+     "d": "Mike Shanahan’s steakhouse in the Tech Center."
+    },
+    {
+     "n": "Del Frisco’s Double Eagle Steakhouse",
+     "t": "Steakhouse",
+     "d": "A classic big steakhouse in the Tech Center."
+    },
+    {
+     "n": "Le French",
+     "t": "French",
+     "d": "A French cafe at Belleview Station."
+    }
+   ]
+  },
+  "westminster": {
+   "facts": [
+    "Standley Lake is a regional park with boating and some of the best sunset views in the metro.",
+    "The B Line commuter rail stops at Westminster Station.",
+    "Westminster Castle, built in the 1890s, is a city landmark.",
+    "The city has thousands of acres of open space and trails."
+   ],
+   "eat": [
+    {
+     "n": "The 1up",
+     "t": "Arcade bar",
+     "d": "Retro arcade games and a bar, opened in 2025."
+    },
+    {
+     "n": "Hideaway Steakhouse",
+     "t": "Steakhouse",
+     "d": "A special occasion steak dinner with a loyal following."
+    },
+    {
+     "n": "Kachina Southwestern Grill",
+     "t": "Southwestern",
+     "d": "Southwest flavors at the Westin in Westminster, and a brunch people drive for."
+    },
+    {
+     "n": "Windfall Brewing Co.",
+     "t": "Brewery",
+     "d": "A neighborhood brewery with pinball and a dog friendly crowd."
+    }
+   ]
+  },
+  "thornton": {
+   "facts": [
+    "The N Line commuter rail connects Thornton to Union Station.",
+    "Thornton has grown from about 55,000 people in 1990 to nearly 150,000.",
+    "Much of its newer housing is north of 120th Avenue.",
+    "The city runs many parks and recreation centers."
+   ],
+   "eat": []
+  },
+  "louisville": {
+   "facts": [
+    "Louisville has been named one of America’s best places to live by Money magazine several times.",
+    "It started as a coal mining town in the 1870s.",
+    "The 2021 Marshall Fire destroyed hundreds of homes here, and many rebuilt homes are now finished.",
+    "Boulder is about 15 minutes away and Denver about 30."
+   ],
+   "eat": [
+    {
+     "n": "740 Front",
+     "t": "American",
+     "d": "One of Colorado’s most historic restaurants, on Front Street."
+    },
+    {
+     "n": "Moxie Bread Co.",
+     "t": "Bakery",
+     "d": "Fresh bread and pastries on Main Street."
+    },
+    {
+     "n": "Lucky Pie Pizza & Taphouse",
+     "t": "Pizza",
+     "d": "A family favorite on Main Street."
+    },
+    {
+     "n": "Empire Lounge & Restaurant",
+     "t": "American",
+     "d": "Dinner and live music on Main Street."
+    },
+    {
+     "n": "Waterloo",
+     "t": "Bar and grill",
+     "d": "A downtown neighborhood hangout."
+    },
+    {
+     "n": "Huckleberry",
+     "t": "Breakfast",
+     "d": "A Main Street breakfast and lunch spot."
+    }
+   ]
+  },
+  "lafayette": {
+   "facts": [
+    "Lafayette was founded in 1888 by Mary Miller and named for her late husband.",
+    "Waneka Lake Park is a favorite for paddling and walks.",
+    "Public Road is the heart of downtown.",
+    "It shares Boulder Valley schools with Boulder and Louisville."
+   ],
+   "eat": [
+    {
+     "n": "The Post Brewing Co.",
+     "t": "Fried chicken and beer",
+     "d": "The original location, known for its fried chicken."
+    },
+    {
+     "n": "Acreage by Stem Ciders",
+     "t": "Cidery",
+     "d": "A cidery on a hill with mountain views."
+    },
+    {
+     "n": "Odd13 Brewing",
+     "t": "Brewery",
+     "d": "A Lafayette brewery with hazy IPAs."
+    }
+   ]
+  },
+  "superior": {
+   "facts": [
+    "Superior sits right on US 36 between Denver and Boulder.",
+    "The Rock Creek neighborhood makes up much of the town.",
+    "Many homes were lost in the 2021 Marshall Fire and have since been rebuilt.",
+    "A new downtown area keeps adding restaurants and homes."
+   ],
+   "eat": [
+    {
+     "n": "740 Front",
+     "t": "American",
+     "d": "Historic dining in Louisville, five minutes away."
+    },
+    {
+     "n": "Moxie Bread Co.",
+     "t": "Bakery",
+     "d": "Bread and pastries in Louisville."
+    },
+    {
+     "n": "Lucky Pie Pizza & Taphouse",
+     "t": "Pizza",
+     "d": "A Louisville family favorite."
+    }
+   ]
+  },
+  "erie": {
+   "facts": [
+    "Erie began as a coal mining town in the 1870s.",
+    "It has one of the highest median household incomes in the metro.",
+    "Erie straddles Boulder and Weld counties.",
+    "Briggs Street is the historic main street."
+   ],
+   "eat": []
+  },
+  "longmont": {
+   "facts": [
+    "Longmont runs its own fiber internet service, NextLight.",
+    "The St. Vrain Greenway trail runs along the river through town.",
+    "Downtown Main Street has shops, restaurants and events.",
+    "Several well known breweries started here."
+   ],
+   "eat": [
+    {
+     "n": "Left Hand Brewing",
+     "t": "Brewery",
+     "d": "Home of the famous nitro milk stout."
+    },
+    {
+     "n": "Oskar Blues Grill & Brew",
+     "t": "Brewpub",
+     "d": "Oskar Blues’ Longmont brewpub."
+    },
+    {
+     "n": "Georgia Boys BBQ",
+     "t": "Barbecue",
+     "d": "Southern barbecue that started in Longmont."
+    },
+    {
+     "n": "Pumphouse Brewery & Restaurant",
+     "t": "Brewpub",
+     "d": "A downtown Longmont favorite."
+    }
+   ]
+  },
+  "southmoor-park": {
+   "facts": [
+    "Southmoor Park sits in southeast Denver along I-25, between Hampden Avenue and Belleview Avenue.",
+    "Most single family homes date to the 1960s, many on lots up to a third of an acre.",
+    "The Southmoor and Belleview light rail stations make downtown an easy ride.",
+    "Belleview Station has restaurants, a hotel rooftop bar and a Sunday farmers market from May to October."
+   ],
+   "eat": [
+    {
+     "n": "Saverina",
+     "t": "Italian",
+     "d": "House made pasta and sourdough pizza in the Kimpton Claret Hotel."
+    },
+    {
+     "n": "Los Chingones DTC",
+     "t": "Mexican",
+     "d": "Troy Guard’s taqueria with a seasonal patio and a chef’s counter."
+    },
+    {
+     "n": "Le French",
+     "t": "French",
+     "d": "A French cafe at Belleview Station."
+    },
+    {
+     "n": "Halo Rooftop Bar",
+     "t": "Rooftop bar",
+     "d": "Nineteen floors up at the Kimpton Claret, with views from the Front Range to Cherry Creek Reservoir."
+    }
+   ]
+  },
+  "washington-park-west": {
+   "facts": [
+    "Washington Park West sits between South Broadway and Washington Park.",
+    "Most homes are bungalows, Cape Cods and Queen Anne Victorians, with newer builds mixed in.",
+    "Lincoln Elementary is one of the city’s top performing schools.",
+    "South Broadway’s bars, shops and rooftops are a short walk west."
+   ],
+   "eat": [
+    {
+     "n": "Restaurant Olivia",
+     "t": "Italian",
+     "d": "Handmade pasta and warm hospitality on Downing."
+    },
+    {
+     "n": "Candlelight Tavern",
+     "t": "Bar",
+     "d": "One of Denver’s oldest bars, with a great basic bar burger."
+    },
+    {
+     "n": "Bruno’s Italian Bistro",
+     "t": "Italian",
+     "d": "A family owned neighborhood Italian spot."
+    },
+    {
+     "n": "Hey Bangkok!",
+     "t": "Thai",
+     "d": "Neighborhood Thai."
+    }
+   ]
+  },
+  "west-highland": {
+   "facts": [
+    "West Highland sits west of Highland and south of Berkeley in northwest Denver.",
+    "Highland Square, around 32nd Avenue and Lowell Boulevard, is the neighborhood hub.",
+    "Sloan’s Lake Park is just southwest.",
+    "The Highlands Farmers Market runs on Sundays in summer."
+   ],
+   "eat": [
+    {
+     "n": "El Camino Community Tavern",
+     "t": "Mexican",
+     "d": "A Highland Square favorite for tacos and margaritas."
+    },
+    {
+     "n": "Trattoria Stella",
+     "t": "Italian",
+     "d": "A neighborhood trattoria."
+    },
+    {
+     "n": "Blue Pan Pizza",
+     "t": "Pizza",
+     "d": "Detroit style pizza."
+    },
+    {
+     "n": "The Counter at Odell’s",
+     "t": "Seasonal",
+     "d": "Bagels by day, a chef’s counter by night."
+    },
+    {
+     "n": "Three Dogs Tavern",
+     "t": "Sports bar",
+     "d": "The neighborhood sports bar."
+    }
+   ]
+  },
+  "wellshire": {
+   "facts": [
+    "Wellshire sits in south Denver between University and Colorado boulevards.",
+    "Wellshire Golf Course is a Donald Ross design where Ben Hogan won in 1948.",
+    "The High Line Canal Trail skirts the golf course and Skeel Reservoir.",
+    "Slavens K-8 School serves the neighborhood."
+   ],
+   "eat": [
+    {
+     "n": "Osteria Alberico",
+     "t": "Italian",
+     "d": "Rustic Italian from the Frasca team, just across University."
+    }
+   ]
+  },
+  "baker": {
+   "facts": [
+    "Baker sits between Washington Park West and the I-25 corridor, around South Broadway.",
+    "The Landmark Mayan Theatre has shown films since 1930.",
+    "A protected bike lane on Broadway connects to the Cherry Creek Trail.",
+    "Light rail and bus lines connect to downtown."
+   ],
+   "eat": [
+    {
+     "n": "MAKfam",
+     "t": "Chinese",
+     "d": "Chinese comfort food with big, bold flavor."
+    },
+    {
+     "n": "The Denver Biscuit Company",
+     "t": "Breakfast",
+     "d": "Big biscuit sandwiches on South Broadway."
+    },
+    {
+     "n": "La Forêt",
+     "t": "French",
+     "d": "French plates and brunch, with the Vaultaire speakeasy downstairs."
+    },
+    {
+     "n": "Retrograde",
+     "t": "Cocktail bar",
+     "d": "A hidden lounge tucked inside Sweet Action ice cream."
+    },
+    {
+     "n": "Skylark Lounge",
+     "t": "Bar",
+     "d": "A South Broadway music and pool bar."
+    }
+   ]
+  },
+  "whittier": {
+   "facts": [
+    "Whittier sits northeast of downtown, between Five Points and City Park.",
+    "It is named for poet and abolitionist John Greenleaf Whittier.",
+    "Many homes are Victorians, Queen Annes and Denver Squares more than a century old.",
+    "The L Line light rail ends at 30th and Downing, on the neighborhood’s edge."
+   ],
+   "eat": [
+    {
+     "n": "Luchador Taco & More",
+     "t": "Mexican",
+     "d": "Mexican and Peruvian cooking."
+    }
+   ]
+  },
+  "city-park-west": {
+   "facts": [
+    "City Park West sits directly west of City Park, across York Street.",
+    "East Colfax Avenue forms its southern edge.",
+    "Hospitals and medical centers fill much of the north end.",
+    "Colfax bus rapid transit construction is scheduled through late 2027."
+   ],
+   "eat": [
+    {
+     "n": "White Pie",
+     "t": "Pizza",
+     "d": "New Haven style pizza."
+    },
+    {
+     "n": "Noodles By Nina",
+     "t": "Chinese",
+     "d": "Hand pulled Chinese noodles, on 5280’s 2026 list of Denver’s best."
+    },
+    {
+     "n": "Vine Street Pub & Brewery",
+     "t": "Brewpub",
+     "d": "A Mountain Sun pub with house beers."
+    },
+    {
+     "n": "Tight End",
+     "t": "Sports bar",
+     "d": "Denver’s only gay sports bar, with heated patios."
+    }
+   ]
+  },
+  "university": {
+   "facts": [
+    "The University of Denver campus is a 125 acre arboretum with more than 2,100 trees.",
+    "The University of Denver light rail station serves the campus.",
+    "Chamberlin Observatory is next door in Observatory Park.",
+    "The Harvard Gulch Trail runs past DeBoer Park."
+   ],
+   "eat": [
+    {
+     "n": "The Pioneer",
+     "t": "Tacos",
+     "d": "Tacos and a rooftop patio by campus."
+    },
+    {
+     "n": "Pete’s University Park Cafe",
+     "t": "Diner",
+     "d": "A Greek diner breakfast."
+    },
+    {
+     "n": "Jerusalem Restaurant",
+     "t": "Middle Eastern",
+     "d": "A longtime late night favorite near DU."
+    },
+    {
+     "n": "Stadium Inn",
+     "t": "Bar",
+     "d": "The DU student bar."
+    }
+   ]
+  },
+  "washington-virginia-vale": {
+   "facts": [
+    "Washington Virginia Vale runs roughly between Alameda Avenue, Quebec Street and Cherry Creek Drive South.",
+    "Four Mile House, built in 1859, is the oldest standing structure in Denver.",
+    "George Washington High School is in the neighborhood.",
+    "Garland Park and Cook Park are neighborhood favorites."
+   ],
+   "eat": []
+  }
+ },
+ "towns": {
+  "aspen": {
+   "facts": [
+    "Aspen Snowmass is four mountains on one ticket: Aspen Mountain, Aspen Highlands, Buttermilk and Snowmass.",
+    "Buttermilk hosts X Games Aspen, back Jan. 29 to 31, 2027 as the first stop of the new X Games League.",
+    "The Aspen Music Festival and the Food & Wine Classic fill the summers.",
+    "Aspen sits at about 7,900 feet, and the airport takes direct flights from several major cities."
+   ],
+   "eat": [
+    {
+     "n": "Matsuhisa Aspen",
+     "t": "Japanese",
+     "d": "Nobu Matsuhisa’s original Colorado outpost, in a Victorian house."
+    },
+    {
+     "n": "Element 47",
+     "t": "Fine dining",
+     "d": "The Little Nell’s flagship, with one of the great wine cellars in the West."
+    },
+    {
+     "n": "Ajax Tavern",
+     "t": "Alpine American",
+     "d": "Slopeside at the base of the gondola. The truffle fries are famous."
+    },
+    {
+     "n": "Cache Cache",
+     "t": "French bistro",
+     "d": "An Aspen institution for a polished dinner."
+    },
+    {
+     "n": "White House Tavern",
+     "t": "American",
+     "d": "A tiny historic house with lines out the door for the chicken sandwich."
+    },
+    {
+     "n": "Little Ollie’s",
+     "t": "Chinese",
+     "d": "The Aspen sister to the Cherry Creek favorite."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Cloud Nine Alpine Bistro",
+     "t": "On mountain",
+     "d": "Champagne lunch at Aspen Highlands that turns into a dance party."
+    },
+    {
+     "n": "J-Bar at Hotel Jerome",
+     "t": "Hotel bar",
+     "d": "A historic hotel bar, home of the Aspen Crud."
+    },
+    {
+     "n": "Bad Harriet",
+     "t": "Speakeasy",
+     "d": "A hidden lounge downstairs at Hotel Jerome."
+    },
+    {
+     "n": "Ajax Tavern patio",
+     "t": "Après",
+     "d": "The see and be seen patio at the base of the gondola."
+    },
+    {
+     "n": "Chair 9",
+     "t": "Après lounge",
+     "d": "The Little Nell’s lively après bar."
+    },
+    {
+     "n": "W Aspen Wet Deck",
+     "t": "Rooftop",
+     "d": "A rooftop pool deck with mountain views."
+    }
+   ],
+   "resort": "aspen"
+  },
+  "breckenridge": {
+   "facts": [
+    "Breckenridge was founded in 1859 as a gold mining town, and its downtown has one of Colorado’s largest historic districts.",
+    "Imperial Express is one of the highest chairlifts in North America.",
+    "The BreckConnect Gondola is free and links town to the base of Peaks 7 and 8.",
+    "Main Street sits at about 9,600 feet."
+   ],
+   "eat": [
+    {
+     "n": "Hearthstone",
+     "t": "Mountain American",
+     "d": "A restored 1886 Victorian with a great elk dish."
+    },
+    {
+     "n": "Aurum Food & Wine",
+     "t": "Seasonal",
+     "d": "A polished downtown dinner spot."
+    },
+    {
+     "n": "Briar Rose Chophouse",
+     "t": "Steakhouse",
+     "d": "A historic chophouse on Lincoln Avenue."
+    },
+    {
+     "n": "Mi Casa",
+     "t": "Mexican",
+     "d": "A Breck favorite for margaritas and Mexican."
+    },
+    {
+     "n": "Breckenridge Brewery",
+     "t": "Brewpub",
+     "d": "The original Breckenridge Brewery pub."
+    },
+    {
+     "n": "Columbine Café",
+     "t": "Breakfast",
+     "d": "A busy local breakfast spot."
+    }
+   ],
+   "apres": [
+    {
+     "n": "TBar",
+     "t": "Après",
+     "d": "Slopeside at Peak 8, known for its draft margaritas."
+    },
+    {
+     "n": "Gold Pan Saloon",
+     "t": "Saloon",
+     "d": "One of the oldest bars west of the Mississippi."
+    },
+    {
+     "n": "Rocky Mountain Underground",
+     "t": "Après",
+     "d": "Ski bar and gear brand on Main Street."
+    },
+    {
+     "n": "Après Handcrafted Libations",
+     "t": "Craft bar",
+     "d": "Craft cocktails and Colorado beer on Main."
+    },
+    {
+     "n": "Ollie’s Pub & Grub",
+     "t": "Pub",
+     "d": "A lively pub with a dance floor."
+    },
+    {
+     "n": "Ten Mile Station",
+     "t": "On mountain",
+     "d": "Mid mountain lodge on Peak 9 with a sunny deck."
+    }
+   ],
+   "resort": "breck"
+  },
+  "copper-mountain": {
+   "facts": [
+    "Copper Mountain’s terrain sorts itself naturally, with easier runs on the west side and advanced terrain on the east.",
+    "The U.S. Ski Team trains on Copper’s speed center early each season.",
+    "Woodward Copper is a famous freestyle training center.",
+    "The resort is about 75 miles from Denver along I-70."
+   ],
+   "eat": [
+    {
+     "n": "Eagle BBQ",
+     "t": "Barbecue",
+     "d": "Slopeside smoked meats in Center Village."
+    },
+    {
+     "n": "Sauce on Copper",
+     "t": "Italian",
+     "d": "Italian classics close to the lifts."
+    },
+    {
+     "n": "CB Grille",
+     "t": "Fine dining",
+     "d": "Copper’s polished dinner across the covered bridge."
+    },
+    {
+     "n": "Incline Bar & Grill",
+     "t": "American",
+     "d": "A Center Village bar and grill."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Jack’s Slopeside Grill",
+     "t": "Après",
+     "d": "A great deck to watch everyone finish the day."
+    },
+    {
+     "n": "Downhill Duke’s",
+     "t": "Après",
+     "d": "The outdoor après spot in the village."
+    },
+    {
+     "n": "Endo’s Adrenaline Café",
+     "t": "Après",
+     "d": "High energy bar for a younger crowd."
+    },
+    {
+     "n": "Incline Bar & Grill",
+     "t": "Après",
+     "d": "Happy hour and live music on weekends."
+    }
+   ],
+   "resort": "copper"
+  },
+  "crested-butte": {
+   "facts": [
+    "Crested Butte’s Elk Avenue is lined with brightly painted Victorian buildings from its mining days.",
+    "It calls itself the Last Great Colorado Ski Town and is famous for extreme terrain.",
+    "In summer it is known as the wildflower capital of Colorado.",
+    "Gunnison airport is about 30 miles away."
+   ],
+   "eat": [
+    {
+     "n": "Soupçon",
+     "t": "French",
+     "d": "Intimate French dining in an old miner’s cabin."
+    },
+    {
+     "n": "Secret Stash",
+     "t": "Pizza",
+     "d": "A beloved pizza spot with funky decor."
+    },
+    {
+     "n": "Marchitelli’s Gourmet Noodle",
+     "t": "Italian",
+     "d": "Homestyle Italian on Elk Avenue."
+    },
+    {
+     "n": "Bonez",
+     "t": "Tequila and tacos",
+     "d": "Tequila bar and tacos on Elk Avenue."
+    },
+    {
+     "n": "Garlic Mike’s",
+     "t": "Italian",
+     "d": "A riverside Italian favorite."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Montanya Distillers",
+     "t": "Distillery",
+     "d": "Award winning rum and creative cocktails."
+    },
+    {
+     "n": "The Eldo Brewery",
+     "t": "Brewpub",
+     "d": "A local bar with a deck and live music."
+    },
+    {
+     "n": "Talk of the Town",
+     "t": "Dive bar",
+     "d": "A classic local dive."
+    },
+    {
+     "n": "Kochevar’s Saloon",
+     "t": "Saloon",
+     "d": "A historic saloon on Elk Avenue."
+    }
+   ],
+   "resort": "crestedbutte"
+  },
+  "keystone": {
+   "facts": [
+    "Keystone has three mountains, Dercum, North Peak and the Outback.",
+    "It is known for night skiing and family friendly programs.",
+    "Kidtopia programming runs all season for families.",
+    "Keystone is about 90 minutes from Denver."
+   ],
+   "eat": [
+    {
+     "n": "Alpenglow Stube",
+     "t": "Fine dining",
+     "d": "One of the highest fine dining restaurants in the country, at the top of North Peak."
+    },
+    {
+     "n": "Keystone Ranch",
+     "t": "Mountain American",
+     "d": "A 1930s ranch house for a special dinner."
+    },
+    {
+     "n": "Ski Tip Lodge",
+     "t": "Mountain American",
+     "d": "A historic stagecoach stop turned inn."
+    },
+    {
+     "n": "Kickapoo Tavern",
+     "t": "American",
+     "d": "Known for some of the best burgers in Summit County."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Kickapoo Tavern",
+     "t": "Après",
+     "d": "Keystone’s best known après spot."
+    },
+    {
+     "n": "Snake River Saloon",
+     "t": "Saloon",
+     "d": "A longtime local saloon with live music."
+    },
+    {
+     "n": "The Goat Soup & Whiskey",
+     "t": "Bar",
+     "d": "A roadhouse with live music."
+    },
+    {
+     "n": "Inxpot",
+     "t": "Coffee and après",
+     "d": "Coffee by day, drinks by night."
+    }
+   ],
+   "resort": "keystone"
+  },
+  "purgatory": {
+   "facts": [
+    "Purgatory sits about 25 miles north of Durango on the San Juan Skyway.",
+    "New for 2026/27, the Colorado Couloir lift opens about 40 acres of steep expert terrain.",
+    "The Durango and Silverton Narrow Gauge Railroad has run since 1882.",
+    "Mesa Verde National Park is about an hour from Durango.",
+    "Durango’s historic Main Avenue holds most of the dining."
+   ],
+   "eat": [
+    {
+     "n": "Ore House",
+     "t": "Steakhouse",
+     "d": "A Durango steakhouse institution."
+    },
+    {
+     "n": "Seasons of Durango",
+     "t": "Seasonal",
+     "d": "Local ingredients and a strong wine list."
+    },
+    {
+     "n": "The Mahogany Grille",
+     "t": "American",
+     "d": "At the historic Strater Hotel."
+    },
+    {
+     "n": "James Ranch Grill",
+     "t": "Farm to table",
+     "d": "A working ranch with a burger to match."
+    },
+    {
+     "n": "Ska Brewing",
+     "t": "Brewery",
+     "d": "A Durango brewery with a beer garden."
+    },
+    {
+     "n": "Steamworks Brewing",
+     "t": "Brewpub",
+     "d": "A downtown brewpub."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Purgy’s",
+     "t": "Après",
+     "d": "Purgatory’s flagship base lodge restaurant and bar."
+    },
+    {
+     "n": "Dante’s",
+     "t": "On mountain",
+     "d": "Mountain views from the deck."
+    },
+    {
+     "n": "Diamond Belle Saloon",
+     "t": "Saloon",
+     "d": "Ragtime piano at the Strater Hotel."
+    },
+    {
+     "n": "Olde Schoolhouse Saloon",
+     "t": "Saloon",
+     "d": "A charming saloon on the way back to town."
+    }
+   ],
+   "resort": "purgatory"
+  },
+  "steamboat-springs": {
+   "facts": [
+    "Steamboat calls itself Ski Town USA and has sent a remarkable number of athletes to the Winter Olympics.",
+    "Its light, dry snow is trademarked as Champagne Powder.",
+    "Strawberry Park Hot Springs is a short drive from town.",
+    "Steamboat is about three hours from Denver."
+   ],
+   "eat": [
+    {
+     "n": "Café Diva",
+     "t": "Seasonal",
+     "d": "A polished dinner at the base area."
+    },
+    {
+     "n": "Laundry Kitchen & Cocktails",
+     "t": "Small plates",
+     "d": "Shared plates downtown."
+    },
+    {
+     "n": "Mambo Italiano",
+     "t": "Italian",
+     "d": "A downtown Italian favorite."
+    },
+    {
+     "n": "Back Door Grill",
+     "t": "Burgers",
+     "d": "Creative burgers downtown."
+    },
+    {
+     "n": "Aurum Food & Wine",
+     "t": "Seasonal",
+     "d": "River views downtown."
+    },
+    {
+     "n": "Low Country Kitchen",
+     "t": "Southern",
+     "d": "Southern comfort food."
+    }
+   ],
+   "apres": [
+    {
+     "n": "T Bar",
+     "t": "Après",
+     "d": "The last true ski bar at the base."
+    },
+    {
+     "n": "Double Diamonds Bar",
+     "t": "Après",
+     "d": "Voted North America’s best après bar by USA Today readers."
+    },
+    {
+     "n": "Slopeside Grill",
+     "t": "Après",
+     "d": "Ski right to the patio."
+    },
+    {
+     "n": "Sunpie’s Bistro",
+     "t": "Dive",
+     "d": "A riverside dive in the best way."
+    },
+    {
+     "n": "Apres Burger Bistro",
+     "t": "Après",
+     "d": "A historic bar steps from the slopes."
+    }
+   ],
+   "resort": "steamboat"
+  },
+  "telluride": {
+   "facts": [
+    "Telluride’s free public gondola connects downtown to Mountain Village in about 13 minutes.",
+    "The town sits in a box canyon surrounded by 13,000 foot peaks.",
+    "Bridal Veil Falls, at the end of the canyon, is Colorado’s tallest free falling waterfall.",
+    "Summer brings the Telluride Film Festival and Bluegrass Festival."
+   ],
+   "eat": [
+    {
+     "n": "Allred’s",
+     "t": "Fine dining",
+     "d": "At the gondola’s midway station with huge views."
+    },
+    {
+     "n": "La Marmotte",
+     "t": "French",
+     "d": "Classic French in a historic icehouse."
+    },
+    {
+     "n": "221 South Oak",
+     "t": "Seasonal",
+     "d": "Chef Eliza Gavin’s intimate house restaurant."
+    },
+    {
+     "n": "New Sheridan Chop House",
+     "t": "Steakhouse",
+     "d": "In the historic New Sheridan Hotel."
+    },
+    {
+     "n": "Brown Dog Pizza",
+     "t": "Pizza",
+     "d": "Award winning Detroit style pizza."
+    },
+    {
+     "n": "Alpino Vino",
+     "t": "On mountain",
+     "d": "One of the highest restaurants in North America."
+    }
+   ],
+   "apres": [
+    {
+     "n": "New Sheridan Bar",
+     "t": "Saloon",
+     "d": "A historic bar since 1895."
+    },
+    {
+     "n": "There",
+     "t": "Cocktails",
+     "d": "Small plates and cocktails."
+    },
+    {
+     "n": "Last Dollar Saloon",
+     "t": "Saloon",
+     "d": "The Buck, a classic local bar."
+    },
+    {
+     "n": "Smuggler’s Brewpub",
+     "t": "Brewpub",
+     "d": "A downtown brewpub."
+    },
+    {
+     "n": "Telluride Distilling",
+     "t": "Distillery",
+     "d": "Après on the slope in Mountain Village."
+    }
+   ],
+   "resort": "telluride"
+  },
+  "vail": {
+   "facts": [
+    "Vail Mountain covers more than 5,300 acres, including seven legendary back bowls and Blue Sky Basin.",
+    "The resort opened in 1962, founded by veterans of the 10th Mountain Division.",
+    "The village was designed to feel like a Tyrolean alpine town.",
+    "Vail is about two hours from Denver on I-70."
+   ],
+   "eat": [
+    {
+     "n": "Sweet Basil",
+     "t": "Seasonal",
+     "d": "A Vail Village icon since 1977."
+    },
+    {
+     "n": "Mountain Standard",
+     "t": "Wood fired",
+     "d": "Sweet Basil’s sister, by the creek."
+    },
+    {
+     "n": "La Tour",
+     "t": "French",
+     "d": "Classic French in Vail Village."
+    },
+    {
+     "n": "Matsuhisa Vail",
+     "t": "Japanese",
+     "d": "Nobu Matsuhisa’s Vail outpost."
+    },
+    {
+     "n": "Elway’s Vail",
+     "t": "Steakhouse",
+     "d": "The Vail edition of the Denver steakhouse."
+    },
+    {
+     "n": "The 10th",
+     "t": "On mountain",
+     "d": "A sit down lunch at Mid-Vail, named for the 10th Mountain Division."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Garfinkel’s",
+     "t": "Après",
+     "d": "A locally owned Lionshead favorite with a big deck."
+    },
+    {
+     "n": "Pepi’s Bar",
+     "t": "Après",
+     "d": "A classic since the early days of Vail."
+    },
+    {
+     "n": "The Red Lion",
+     "t": "Après",
+     "d": "A Bridge Street institution with live music."
+    },
+    {
+     "n": "Root & Flower",
+     "t": "Wine bar",
+     "d": "Wine and cocktails in a cozy room."
+    },
+    {
+     "n": "Frost",
+     "t": "Hotel bar",
+     "d": "The bar at The Sebastian."
+    },
+    {
+     "n": "Bully Ranch",
+     "t": "Après",
+     "d": "Mudslides at the Sonnenalp."
+    }
+   ],
+   "resort": "vail"
+  },
+  "winter-park": {
+   "facts": [
+    "Winter Park has been owned by the City and County of Denver since it opened in 1940.",
+    "The Winter Park Express train runs from Union Station right to the base, Thursday through Sunday in ski season.",
+    "Mary Jane is famous for its moguls.",
+    "It is about 90 minutes from Denver over Berthoud Pass."
+   ],
+   "eat": [
+    {
+     "n": "Deno’s Mountain Bistro",
+     "t": "American",
+     "d": "An elegant spot on Main Street."
+    },
+    {
+     "n": "Hernando’s Pizza Pub",
+     "t": "Pizza",
+     "d": "Walls covered in signed dollar bills."
+    },
+    {
+     "n": "The Ditch on 40",
+     "t": "Green chile",
+     "d": "Colorado green chile done right."
+    },
+    {
+     "n": "Sunspot Mountaintop Lodge",
+     "t": "On mountain",
+     "d": "Mountaintop dining at nearly 11,000 feet."
+    },
+    {
+     "n": "Pepperoni’s",
+     "t": "Pizza",
+     "d": "A family friendly tavern with live music."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Sunspot Mountaintop Après",
+     "t": "On mountain",
+     "d": "Alpenglow après at the top of the gondola."
+    },
+    {
+     "n": "Randi’s Grill & Pub",
+     "t": "Pub",
+     "d": "A cozy Irish pub."
+    },
+    {
+     "n": "Stoney’s",
+     "t": "Après",
+     "d": "A big patio in the base village."
+    },
+    {
+     "n": "Hideaway Park Brewery",
+     "t": "Brewery",
+     "d": "A tiny, bustling local taproom."
+    },
+    {
+     "n": "The Foundry Cinema and Bowl",
+     "t": "Fun",
+     "d": "Movies, bowling and a full bar."
+    }
+   ],
+   "resort": "winterpark"
+  },
+  "evergreen": {
+   "facts": [
+    "Evergreen Lake freezes into one of the largest outdoor skating areas in Colorado.",
+    "Elk often wander right through town.",
+    "Bear Creek runs through downtown.",
+    "Alderfer/Three Sisters Park has trails and views."
+   ],
+   "eat": [
+    {
+     "n": "Keys on the Green",
+     "t": "American",
+     "d": "At the Evergreen Golf Course, overlooking the lake."
+    },
+    {
+     "n": "Lariat Lodge Brewing",
+     "t": "Brewery",
+     "d": "Local beer and pizza."
+    },
+    {
+     "n": "Cactus Jack’s Saloon",
+     "t": "Saloon",
+     "d": "A historic saloon with live music."
+    },
+    {
+     "n": "Little Bear Saloon",
+     "t": "Music venue",
+     "d": "A legendary music bar."
+    },
+    {
+     "n": "Muddy Buck Coffee",
+     "t": "Coffee",
+     "d": "A local coffee favorite."
+    }
+   ],
+   "apres": []
+  },
+  "idaho-springs": {
+   "facts": [
+    "Gold was discovered here in 1859, starting Colorado’s gold rush.",
+    "Indian Hot Springs has natural geothermal caves.",
+    "Mount Blue Sky, one of Colorado’s highest paved roads, starts here.",
+    "Loveland and Echo Mountain are each less than 30 minutes away."
+   ],
+   "eat": [
+    {
+     "n": "Beau Jo’s Pizza",
+     "t": "Colorado style pizza",
+     "d": "Thick crust pizza you dip in honey."
+    },
+    {
+     "n": "Tommyknocker Brewery",
+     "t": "Brewpub",
+     "d": "A Miner Street brewpub."
+    },
+    {
+     "n": "Westbound & Down Brewing",
+     "t": "Brewery",
+     "d": "Award winning beer and food."
+    },
+    {
+     "n": "Two Brothers Deli",
+     "t": "Deli",
+     "d": "Sandwiches for the drive."
+    },
+    {
+     "n": "Smokin’ Yards BBQ",
+     "t": "Barbecue",
+     "d": "Smoked meats on Miner Street."
+    }
+   ],
+   "apres": [
+    {
+     "n": "Tommyknocker Brewery",
+     "t": "Brewpub",
+     "d": "Après for Loveland skiers."
+    },
+    {
+     "n": "Westbound & Down Brewing",
+     "t": "Brewery",
+     "d": "Beer and a patio."
+    }
+   ]
+  },
+  "georgetown": {
+   "facts": [
+    "The Georgetown Loop Railroad runs between Georgetown and Silver Plume.",
+    "The Hotel de Paris Museum is a restored 1875 hotel.",
+    "Bighorn sheep are often seen near town.",
+    "Guanella Pass is a scenic drive over the mountains."
+   ],
+   "eat": [
+    {
+     "n": "The Happy Cooker",
+     "t": "Cafe",
+     "d": "A longtime Georgetown breakfast and lunch spot."
+    }
+   ],
+   "apres": []
+  }
+ },
+ "runs": {
+  "vail": [
+   {
+    "n": "Gitalong Road",
+    "l": 1,
+    "s": [
+     "long",
+     "views"
+    ],
+    "a": "Eagle’s Nest to Lionshead",
+    "d": "A long, gentle cruise with big views, perfect for a first day."
+   },
+   {
+    "n": "Born Free",
+    "l": 1,
+    "s": [
+     "groom",
+     "long"
+    ],
+    "a": "Lionshead",
+    "d": "Wide and smooth all the way to the Lionshead base."
+   },
+   {
+    "n": "Simba",
+    "l": 2,
+    "s": [
+     "groom",
+     "long"
+    ],
+    "a": "Mid-Vail",
+    "d": "A classic long blue that warms up the legs."
+   },
+   {
+    "n": "Avanti",
+    "l": 2,
+    "s": [
+     "groom"
+    ],
+    "a": "Avanti Express",
+    "d": "Steady groomers you can lap all morning."
+   },
+   {
+    "n": "Riva Ridge",
+    "l": 2,
+    "s": [
+     "long",
+     "groom",
+     "views"
+    ],
+    "a": "Top to Vail Village",
+    "d": "About four miles from top to village. It gets steeper in spots."
+   },
+   {
+    "n": "Genghis Khan",
+    "l": 2,
+    "s": [
+     "bowl",
+     "views"
+    ],
+    "a": "China Bowl",
+    "d": "A groomed way to see the back bowls."
+   },
+   {
+    "n": "Sun Down Bowl",
+    "l": 3,
+    "s": [
+     "bowl"
+    ],
+    "a": "Back bowls",
+    "d": "Wide open bowl skiing on a powder day."
+   },
+   {
+    "n": "Prima",
+    "l": 3,
+    "s": [
+     "bumps",
+     "steep"
+    ],
+    "a": "Northeast Bowl",
+    "d": "Long, steep moguls under the chair."
+   },
+   {
+    "n": "Highline",
+    "l": 4,
+    "s": [
+     "bumps",
+     "steep"
+    ],
+    "a": "Highline Express",
+    "d": "Big, relentless bumps for experts."
+   },
+   {
+    "n": "Prima Cornice",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "Northeast Bowl",
+    "d": "One of Vail’s steepest entrances."
+   }
+  ],
+  "beaver": [
+   {
+    "n": "Haymeadow",
+    "l": 1,
+    "s": [
+     "groom"
+    ],
+    "a": "Base area",
+    "d": "The beginner area right by the village."
+   },
+   {
+    "n": "Centennial",
+    "l": 2,
+    "s": [
+     "groom",
+     "long"
+    ],
+    "a": "Top to bottom",
+    "d": "A long, perfectly groomed cruiser into the village."
+   },
+   {
+    "n": "Rose Bowl",
+    "l": 3,
+    "s": [
+     "bowl",
+     "trees"
+    ],
+    "a": "Rose Bowl",
+    "d": "Pockets of trees and steeper pitches."
+   },
+   {
+    "n": "Grouse Mountain",
+    "l": 3,
+    "s": [
+     "bumps",
+     "steep"
+    ],
+    "a": "Grouse Mountain",
+    "d": "A sustained advanced pitch with bumps."
+   },
+   {
+    "n": "Birds of Prey",
+    "l": 4,
+    "s": [
+     "steep",
+     "groom"
+    ],
+    "a": "Birds of Prey",
+    "d": "The World Cup downhill course. Steep and fast."
+   }
+  ],
+  "breck": [
+   {
+    "n": "Four O’Clock",
+    "l": 1,
+    "s": [
+     "long"
+    ],
+    "a": "Peak 8 to town",
+    "d": "The easy way home, ending near town."
+   },
+   {
+    "n": "Springmeier",
+    "l": 1,
+    "s": [
+     "groom"
+    ],
+    "a": "Peak 9",
+    "d": "A wide, gentle beginner run."
+   },
+   {
+    "n": "Cashier",
+    "l": 2,
+    "s": [
+     "groom"
+    ],
+    "a": "Peak 9",
+    "d": "A friendly blue cruiser."
+   },
+   {
+    "n": "Peak 6 bowls",
+    "l": 2,
+    "s": [
+     "bowl",
+     "views"
+    ],
+    "a": "Peak 6",
+    "d": "Above treeline bowl skiing that intermediates can handle."
+   },
+   {
+    "n": "Mustang",
+    "l": 3,
+    "s": [
+     "groom"
+    ],
+    "a": "Peak 10",
+    "d": "A fast, groomed black."
+   },
+   {
+    "n": "Briar Rose",
+    "l": 3,
+    "s": [
+     "bumps"
+    ],
+    "a": "Peak 8",
+    "d": "Bumps under the Colorado SuperChair."
+   },
+   {
+    "n": "Horseshoe Bowl",
+    "l": 3,
+    "s": [
+     "bowl"
+    ],
+    "a": "Peak 8",
+    "d": "Big, open bowl turns."
+   },
+   {
+    "n": "Imperial Bowl",
+    "l": 4,
+    "s": [
+     "bowl",
+     "steep",
+     "views"
+    ],
+    "a": "Peak 8 summit",
+    "d": "Ride one of North America’s highest chairs to the top."
+   },
+   {
+    "n": "Lake Chutes",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "Peak 8",
+    "d": "Hike to steep, narrow chutes."
+   }
+  ],
+  "keystone": [
+   {
+    "n": "Schoolmarm",
+    "l": 1,
+    "s": [
+     "long",
+     "groom"
+    ],
+    "a": "Dercum Mountain",
+    "d": "A three plus mile green from the summit to the base."
+   },
+   {
+    "n": "Flying Dutchman",
+    "l": 2,
+    "s": [
+     "groom"
+    ],
+    "a": "Dercum Mountain",
+    "d": "A classic blue groomer."
+   },
+   {
+    "n": "Mozart",
+    "l": 2,
+    "s": [
+     "groom"
+    ],
+    "a": "North Peak",
+    "d": "Smooth North Peak cruising."
+   },
+   {
+    "n": "The Windows",
+    "l": 3,
+    "s": [
+     "trees"
+    ],
+    "a": "Outback",
+    "d": "Fun tree skiing in the Outback."
+   },
+   {
+    "n": "Bergman Bowl",
+    "l": 3,
+    "s": [
+     "bowl",
+     "views"
+    ],
+    "a": "Bergman Bowl",
+    "d": "Open bowl terrain off the chair."
+   },
+   {
+    "n": "Erickson Bowl",
+    "l": 3,
+    "s": [
+     "bowl"
+    ],
+    "a": "Erickson Bowl",
+    "d": "Powder day bowl laps."
+   }
+  ],
+  "copper": [
+   {
+    "n": "Coppertone",
+    "l": 1,
+    "s": [
+     "long",
+     "groom"
+    ],
+    "a": "West side",
+    "d": "A long, easy cruise on the beginner side."
+   },
+   {
+    "n": "Andy’s Encore",
+    "l": 2,
+    "s": [
+     "groom"
+    ],
+    "a": "Center",
+    "d": "A great intermediate groomer."
+   },
+   {
+    "n": "Spaulding Bowl",
+    "l": 3,
+    "s": [
+     "bowl"
+    ],
+    "a": "East side",
+    "d": "Big, open bowl skiing."
+   },
+   {
+    "n": "Copper Bowl",
+    "l": 3,
+    "s": [
+     "bowl"
+    ],
+    "a": "Back side",
+    "d": "Bowl terrain away from the crowds."
+   },
+   {
+    "n": "Enchanted Forest",
+    "l": 3,
+    "s": [
+     "trees"
+    ],
+    "a": "East side",
+    "d": "Gladed trees off the Super Bee side."
+   },
+   {
+    "n": "Tucker Mountain",
+    "l": 4,
+    "s": [
+     "steep",
+     "bowl",
+     "views"
+    ],
+    "a": "Tucker Mountain",
+    "d": "Hike or snowcat to steep, high terrain."
+   }
+  ],
+  "winterpark": [
+   {
+    "n": "Sorensen Park",
+    "l": 1,
+    "s": [
+     "groom"
+    ],
+    "a": "Base area",
+    "d": "The learning area by the base."
+   },
+   {
+    "n": "Cranmer",
+    "l": 2,
+    "s": [
+     "groom",
+     "long"
+    ],
+    "a": "Winter Park",
+    "d": "A long, wide groomer."
+   },
+   {
+    "n": "Parsenn Bowl",
+    "l": 2,
+    "s": [
+     "bowl",
+     "views"
+    ],
+    "a": "Parsenn Bowl",
+    "d": "Open bowl and tree skiing with Divide views."
+   },
+   {
+    "n": "Outhouse",
+    "l": 3,
+    "s": [
+     "bumps"
+    ],
+    "a": "Mary Jane",
+    "d": "Classic Mary Jane bumps."
+   },
+   {
+    "n": "Vasquez Cirque",
+    "l": 4,
+    "s": [
+     "steep",
+     "bowl"
+    ],
+    "a": "The Cirque",
+    "d": "Steep, big mountain terrain."
+   },
+   {
+    "n": "Eagle Wind",
+    "l": 4,
+    "s": [
+     "trees",
+     "steep"
+    ],
+    "a": "Eagle Wind",
+    "d": "Expert trees off the Panoramic area."
+   }
+  ],
+  "abasin": [
+   {
+    "n": "Molly Hogan",
+    "l": 1,
+    "s": [
+     "groom"
+    ],
+    "a": "Base area",
+    "d": "The beginner area at the base."
+   },
+   {
+    "n": "High Noon",
+    "l": 2,
+    "s": [
+     "groom"
+    ],
+    "a": "Front side",
+    "d": "A sunny groomer."
+   },
+   {
+    "n": "Montezuma Bowl",
+    "l": 3,
+    "s": [
+     "bowl",
+     "views"
+    ],
+    "a": "Back side",
+    "d": "A big back bowl with long views."
+   },
+   {
+    "n": "Pallavicini",
+    "l": 4,
+    "s": [
+     "steep",
+     "bumps"
+    ],
+    "a": "Pallavicini",
+    "d": "Legendary steep, long and bumpy."
+   },
+   {
+    "n": "The Beavers",
+    "l": 4,
+    "s": [
+     "trees",
+     "steep"
+    ],
+    "a": "The Beavers",
+    "d": "Expert trees and chutes."
+   },
+   {
+    "n": "East Wall",
+    "l": 4,
+    "s": [
+     "steep",
+     "views"
+    ],
+    "a": "East Wall",
+    "d": "Hike to big, steep lines."
+   }
+  ],
+  "steamboat": [
+   {
+    "n": "Why Not",
+    "l": 1,
+    "s": [
+     "long"
+    ],
+    "a": "Base area",
+    "d": "A long, winding beginner run."
+   },
+   {
+    "n": "Buddy’s Run",
+    "l": 2,
+    "s": [
+     "groom",
+     "views"
+    ],
+    "a": "Storm Peak",
+    "d": "A wide groomer with views of the valley."
+   },
+   {
+    "n": "Morningside",
+    "l": 3,
+    "s": [
+     "bowl"
+    ],
+    "a": "Morningside Park",
+    "d": "Open bowl and powder."
+   },
+   {
+    "n": "Shadows",
+    "l": 3,
+    "s": [
+     "trees"
+    ],
+    "a": "Storm Peak",
+    "d": "Famous aspen glades."
+   },
+   {
+    "n": "Closet",
+    "l": 3,
+    "s": [
+     "trees"
+    ],
+    "a": "Storm Peak",
+    "d": "More famous tree skiing."
+   },
+   {
+    "n": "The Chutes",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "Storm Peak",
+    "d": "Steep expert lines."
+   }
+  ],
+  "aspen": [
+   {
+    "n": "Fanny Hill",
+    "l": 1,
+    "s": [
+     "groom"
+    ],
+    "a": "Snowmass",
+    "d": "A gentle beginner run at Snowmass."
+   },
+   {
+    "n": "Big Burn",
+    "l": 2,
+    "s": [
+     "groom",
+     "views"
+    ],
+    "a": "Snowmass",
+    "d": "Wide open cruising with huge views."
+   },
+   {
+    "n": "Ruthie’s Run",
+    "l": 2,
+    "s": [
+     "groom"
+    ],
+    "a": "Aspen Mountain",
+    "d": "A classic blue on Aspen Mountain."
+   },
+   {
+    "n": "Buttermilk terrain parks",
+    "l": 2,
+    "s": [
+     "park"
+    ],
+    "a": "Buttermilk",
+    "d": "Home of the X Games."
+   },
+   {
+    "n": "Bell Mountain",
+    "l": 3,
+    "s": [
+     "bumps"
+    ],
+    "a": "Aspen Mountain",
+    "d": "Bumps and trees on Aspen Mountain."
+   },
+   {
+    "n": "Walsh’s",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "Aspen Mountain",
+    "d": "One of the steepest runs in Aspen."
+   },
+   {
+    "n": "Highland Bowl",
+    "l": 4,
+    "s": [
+     "bowl",
+     "steep",
+     "views"
+    ],
+    "a": "Aspen Highlands",
+    "d": "Hike to 12,392 feet for the run of your life."
+   },
+   {
+    "n": "Hanging Valley Wall",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "Snowmass",
+    "d": "Steep, rocky expert terrain."
+   }
+  ],
+  "crestedbutte": [
+   {
+    "n": "Paradise Bowl",
+    "l": 2,
+    "s": [
+     "bowl",
+     "views"
+    ],
+    "a": "Paradise",
+    "d": "Open terrain with views."
+   },
+   {
+    "n": "International",
+    "l": 3,
+    "s": [
+     "steep",
+     "bumps"
+    ],
+    "a": "Front side",
+    "d": "A steep classic under the lift."
+   },
+   {
+    "n": "Headwall",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "High Lift",
+    "d": "Steep, ungroomed terrain."
+   },
+   {
+    "n": "North Face",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "North Face",
+    "d": "Legendary extreme terrain."
+   },
+   {
+    "n": "Extreme Limits",
+    "l": 4,
+    "s": [
+     "steep"
+    ],
+    "a": "Extreme Limits",
+    "d": "Experts only, and they mean it."
+   }
+  ],
+  "telluride": [
+   {
+    "n": "Galloping Goose",
+    "l": 1,
+    "s": [
+     "long"
+    ],
+    "a": "Top to Mountain Village",
+    "d": "A long, gentle green with great views."
+   },
+   {
+    "n": "Prospect Bowl",
+    "l": 2,
+    "s": [
+     "bowl",
+     "views"
+    ],
+    "a": "Prospect Bowl",
+    "d": "Mellow bowl terrain."
+   },
+   {
+    "n": "See Forever",
+    "l": 2,
+    "s": [
+     "groom",
+     "views",
+     "long"
+    ],
+    "a": "Top of the mountain",
+    "d": "A long blue with views that go forever."
+   },
+   {
+    "n": "Revelation Bowl",
+    "l": 3,
+    "s": [
+     "bowl"
+    ],
+    "a": "Revelation Bowl",
+    "d": "Big, open bowl skiing."
+   },
+   {
+    "n": "The Plunge",
+    "l": 4,
+    "s": [
+     "bumps",
+     "steep"
+    ],
+    "a": "Front face",
+    "d": "Steep, long and right above town."
+   },
+   {
+    "n": "Spiral Stairs",
+    "l": 4,
+    "s": [
+     "bumps",
+     "steep"
+    ],
+    "a": "Front face",
+    "d": "Steep bumps."
+   },
+   {
+    "n": "Gold Hill Chutes",
+    "l": 4,
+    "s": [
+     "steep",
+     "views"
+    ],
+    "a": "Gold Hill",
+    "d": "Hike to steep chutes."
+   }
+  ]
+ },
+ "near": {
+  "belcaro": [
+   "cherry-creek",
+   "hilltop"
+  ],
+  "cherry-creek": [
+   "belcaro",
+   "hilltop",
+   "country-club",
+   "congress-park"
+  ],
+  "hilltop": [
+   "cherry-creek",
+   "belcaro",
+   "montclair"
+  ],
+  "country-club": [
+   "cherry-creek",
+   "congress-park",
+   "washington-park"
+  ],
+  "congress-park": [
+   "cheesman-park",
+   "city-park",
+   "cherry-creek",
+   "hale"
+  ],
+  "cheesman-park": [
+   "congress-park",
+   "capitol-hill",
+   "country-club"
+  ],
+  "capitol-hill": [
+   "uptown-north-capitol-hill",
+   "cheesman-park",
+   "downtown-denver"
+  ],
+  "uptown-north-capitol-hill": [
+   "capitol-hill",
+   "city-park",
+   "five-points"
+  ],
+  "city-park": [
+   "uptown-north-capitol-hill",
+   "congress-park",
+   "south-park-hill",
+   "five-points"
+  ],
+  "five-points": [
+   "rino",
+   "uptown-north-capitol-hill",
+   "city-park"
+  ],
+  "rino": [
+   "five-points",
+   "downtown-denver"
+  ],
+  "downtown-denver": [
+   "riverfront-park",
+   "rino",
+   "capitol-hill"
+  ],
+  "riverfront-park": [
+   "downtown-denver",
+   "highland-lohi"
+  ],
+  "highland-lohi": [
+   "sunnyside",
+   "riverfront-park",
+   "jefferson-park",
+   "berkeley"
+  ],
+  "sunnyside": [
+   "highland-lohi",
+   "berkeley"
+  ],
+  "berkeley": [
+   "sunnyside",
+   "highland-lohi",
+   "sloan-lake"
+  ],
+  "jefferson-park": [
+   "highland-lohi",
+   "sloan-lake"
+  ],
+  "edgewater": [
+   "sloan-lake",
+   "wheat-ridge"
+  ],
+  "wheat-ridge": [
+   "edgewater",
+   "arvada"
+  ],
+  "arvada": [
+   "wheat-ridge",
+   "westminster"
+  ],
+  "washington-park": [
+   "bonnie-brae",
+   "platt-park",
+   "cory-merrill",
+   "country-club"
+  ],
+  "bonnie-brae": [
+   "washington-park",
+   "cory-merrill",
+   "university-park"
+  ],
+  "cory-merrill": [
+   "bonnie-brae",
+   "platt-park",
+   "washington-park"
+  ],
+  "platt-park": [
+   "washington-park",
+   "cory-merrill"
+  ],
+  "observatory-park": [
+   "university-park",
+   "bonnie-brae",
+   "cory-merrill"
+  ],
+  "university-park": [
+   "observatory-park",
+   "bonnie-brae",
+   "platt-park"
+  ],
+  "university-hills": [
+   "university-park",
+   "virginia-village"
+  ],
+  "virginia-village": [
+   "university-hills",
+   "cory-merrill",
+   "belcaro"
+  ],
+  "hale": [
+   "montclair",
+   "congress-park",
+   "lowry"
+  ],
+  "montclair": [
+   "hale",
+   "lowry",
+   "hilltop"
+  ],
+  "lowry": [
+   "montclair",
+   "hale",
+   "central-park"
+  ],
+  "central-park": [
+   "lowry",
+   "north-park-hill",
+   "aurora"
+  ],
+  "south-park-hill": [
+   "north-park-hill",
+   "city-park"
+  ],
+  "north-park-hill": [
+   "south-park-hill",
+   "central-park",
+   "city-park"
+  ],
+  "aurora": [
+   "central-park",
+   "lowry"
+  ],
+  "englewood": [
+   "cherry-hills-village",
+   "platt-park"
+  ],
+  "cherry-hills-village": [
+   "greenwood-village",
+   "englewood",
+   "cherry-creek"
+  ],
+  "greenwood-village": [
+   "cherry-hills-village",
+   "centennial"
+  ],
+  "centennial": [
+   "greenwood-village",
+   "lone-tree",
+   "highlands-ranch"
+  ],
+  "lone-tree": [
+   "highlands-ranch",
+   "centennial"
+  ],
+  "highlands-ranch": [
+   "lone-tree",
+   "littleton",
+   "centennial"
+  ],
+  "littleton": [
+   "ken-caryl",
+   "englewood",
+   "highlands-ranch"
+  ],
+  "ken-caryl": [
+   "littleton",
+   "lakewood"
+  ],
+  "lakewood": [
+   "golden",
+   "ken-caryl",
+   "edgewater"
+  ],
+  "golden": [
+   "lakewood",
+   "arvada"
+  ],
+  "westminster": [
+   "arvada",
+   "broomfield",
+   "thornton"
+  ],
+  "thornton": [
+   "westminster",
+   "broomfield"
+  ],
+  "broomfield": [
+   "louisville",
+   "superior",
+   "westminster"
+  ],
+  "louisville": [
+   "superior",
+   "lafayette",
+   "broomfield"
+  ],
+  "superior": [
+   "louisville",
+   "broomfield",
+   "boulder"
+  ],
+  "lafayette": [
+   "louisville",
+   "erie"
+  ],
+  "erie": [
+   "lafayette",
+   "louisville",
+   "broomfield"
+  ],
+  "longmont": [
+   "boulder",
+   "erie"
+  ],
+  "boulder": [
+   "louisville",
+   "superior"
+  ],
+  "sloan-lake": [
+   "edgewater",
+   "jefferson-park",
+   "berkeley"
+  ],
+  "castle-rock": [],
+  "parker": [],
+  "keystone": [
+   "breckenridge"
+  ],
+  "copper-mountain": [
+   "breckenridge"
+  ],
+  "southmoor-park": [
+   "university-hills",
+   "virginia-village",
+   "greenwood-village"
+  ],
+  "washington-park-west": [
+   "washington-park",
+   "platt-park",
+   "baker"
+  ],
+  "west-highland": [
+   "highland-lohi",
+   "sunnyside",
+   "berkeley",
+   "sloan-lake"
+  ],
+  "wellshire": [
+   "university-hills",
+   "university-park",
+   "englewood"
+  ],
+  "baker": [
+   "platt-park",
+   "washington-park-west",
+   "capitol-hill"
+  ],
+  "whittier": [
+   "five-points",
+   "city-park",
+   "city-park-west"
+  ],
+  "city-park-west": [
+   "uptown-north-capitol-hill",
+   "city-park",
+   "cheesman-park"
+  ],
+  "university": [
+   "university-park",
+   "observatory-park",
+   "platt-park"
+  ],
+  "washington-virginia-vale": [
+   "virginia-village",
+   "lowry",
+   "cherry-creek"
+  ]
+ },
+ "loc": {
+  "740 Front": "louisville",
+  "Alteño": "cherry-creek",
+  "Quality Italian": "cherry-creek",
+  "Little Ollie’s": "cherry-creek",
+  "Le Colonial": "cherry-creek",
+  "Cherry Creek Grill": "cherry-creek",
+  "True Food Kitchen": "cherry-creek",
+  "Matsuhisa": "cherry-creek",
+  "North Italia": "cherry-creek",
+  "Cafe Mercato": "cherry-creek",
+  "Machete Tequila + Tacos": "cherry-creek",
+  "The Cherry Cricket": "cherry-creek",
+  "Viale Pizza & Kitchen": "cherry-creek",
+  "American Lore": "berkeley",
+  "Bao Tennyson": "berkeley",
+  "Hey Kiddo": "berkeley",
+  "Hops & Pie": "berkeley",
+  "Annette": "aurora",
+  "Stanley Beer Hall": "aurora",
+  "La Fillette Bakery": "hale",
+  "Snooze, 9th & Colorado": "hale",
+  "Bonnie Brae Ice Cream": "bonnie-brae",
+  "Campus Lounge": "bonnie-brae",
+  "Breckenridge Brewery Farm House": "littleton",
+  "Cucina Bella": "lowry",
+  "Lowry Beer Garden": "lowry",
+  "Devil’s Food Bakery & Cookery": "washington-park",
+  "Reivers Bar & Grill": "washington-park",
+  "Duffeyroll Bakery & Cafe": "platt-park",
+  "Izakaya Den": "platt-park",
+  "Sushi Den": "platt-park",
+  "Kizaki": "platt-park",
+  "Margot": "platt-park",
+  "Stella’s Coffee Haus": "platt-park",
+  "Edgewater Public Market": "edgewater",
+  "Joyride Brewing": "edgewater",
+  "Odell Brewing Sloan’s Lake": "sloan-lake",
+  "Le French": "southmoor-park",
+  "Lucina Eatery & Bar": "north-park-hill",
+  "Penelope Wong’s Yuan Wonton": "north-park-hill",
+  "Spinelli’s Market": "south-park-hill",
+  "Lucky Pie Pizza & Taphouse": "louisville",
+  "Moxie Bread Co.": "louisville",
+  "NBX Asian Cuisine": "lone-tree",
+  "Seasons 52": "lone-tree",
+  "Old Blinking Light": "highlands-ranch",
+  "Ocean Prime DTC": "greenwood-village",
+  "Del Frisco’s Double Eagle Steakhouse": "greenwood-village",
+  "Shanahan’s Steakhouse": "the Tech Center",
+  "Rosetta Hall": "boulder",
+  "Water Grill Denver": "downtown-denver",
+  "Saverina": "southmoor-park",
+  "Los Chingones DTC": "southmoor-park",
+  "Halo Rooftop Bar": "southmoor-park",
+  "Restaurant Olivia": "washington-park-west",
+  "Candlelight Tavern": "washington-park-west",
+  "Bruno’s Italian Bistro": "washington-park-west",
+  "Hey Bangkok!": "washington-park-west",
+  "El Camino Community Tavern": "west-highland",
+  "Trattoria Stella": "west-highland",
+  "Blue Pan Pizza": "west-highland",
+  "The Counter at Odell’s": "west-highland",
+  "Three Dogs Tavern": "west-highland",
+  "Osteria Alberico": "wellshire",
+  "MAKfam": "baker",
+  "The Denver Biscuit Company": "baker",
+  "La Forêt": "baker",
+  "Retrograde": "baker",
+  "Skylark Lounge": "baker",
+  "Luchador Taco & More": "whittier",
+  "White Pie": "city-park-west",
+  "Noodles By Nina": "city-park-west",
+  "Vine Street Pub & Brewery": "city-park-west",
+  "Tight End": "city-park-west",
+  "The Pioneer": "university",
+  "Pete’s University Park Cafe": "university",
+  "Jerusalem Restaurant": "university",
+  "Stadium Inn": "university"
+ }
+}

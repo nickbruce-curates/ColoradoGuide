@@ -1,0 +1,1007 @@
+{
+ "version": "2026-12-09",
+ "note": "Hours change. Check before you go.",
+ "coffee": {
+  "cherry-creek": [
+   {
+    "n": "Aviano Coffee",
+    "t": "Coffee",
+    "d": "Two shops in Cherry Creek North with big patios, and a dog friendly crowd."
+   },
+   {
+    "n": "Olive & Finch",
+    "t": "Cafe",
+    "d": "A bright cafe for coffee, pastries and an easy breakfast meeting."
+   }
+  ],
+  "washington-park": [
+   {
+    "n": "Wash Perk",
+    "t": "Coffee",
+    "d": "A local favorite a few blocks from the park."
+   },
+   {
+    "n": "Devil’s Food Bakery & Cookery",
+    "t": "Bakery cafe",
+    "d": "Scratch pastries and coffee on Old South Gaylord since 1999."
+   }
+  ],
+  "platt-park": [
+   {
+    "n": "Stella’s Coffee Haus",
+    "t": "Coffee",
+    "d": "A South Pearl institution since 1991, with room after room and a dog friendly patio."
+   },
+   {
+    "n": "Steam Espresso Bar",
+    "t": "Coffee",
+    "d": "The Old South Pearl espresso bar locals line up for."
+   },
+   {
+    "n": "Corvus Coffee Roasters",
+    "t": "Coffee",
+    "d": "The South Broadway flagship."
+   }
+  ],
+  "highland-lohi": [
+   {
+    "n": "Queensberry Coffee",
+    "t": "Coffee",
+    "d": "Formerly Black Eye, in a historic LoHi building."
+   },
+   {
+    "n": "Blue Sparrow Coffee",
+    "t": "Coffee",
+    "d": "Light roast espresso from one of Denver’s best roasters."
+   },
+   {
+    "n": "Sapor Coffee and Concepts",
+    "t": "Coffee",
+    "d": "Latte art worth photographing, on Speer."
+   },
+   {
+    "n": "Tony P’s Coffee House & Bakery",
+    "t": "Bakery cafe",
+    "d": "Coffee and pastries on Zuni."
+   }
+  ],
+  "berkeley": [
+   {
+    "n": "Huckleberry Roasters, Tennyson",
+    "t": "Coffee",
+    "d": "Denver roaster with a shop on Tennyson Street."
+   }
+  ],
+  "sunnyside": [
+   {
+    "n": "Huckleberry Roasters, Sunnyside",
+    "t": "Coffee",
+    "d": "The original Huckleberry shop."
+   }
+  ],
+  "downtown-denver": [
+   {
+    "n": "Little Owl Coffee",
+    "t": "Coffee",
+    "d": "A small LoDo shop serious about espresso."
+   },
+   {
+    "n": "Huckleberry Roasters, Dairy Block",
+    "t": "Coffee",
+    "d": "Huckleberry inside the Dairy Block."
+   }
+  ],
+  "five-points": [
+   {
+    "n": "Fifth Coffee House",
+    "t": "Coffee",
+    "d": "A Five Points spot built to be the neighborhood’s living room."
+   },
+   {
+    "n": "Queen City Collective Coffee",
+    "t": "Coffee",
+    "d": "Small batch roaster on Welton, steps from light rail."
+   },
+   {
+    "n": "Procession Coffee",
+    "t": "Coffee",
+    "d": "A red brick storefront near the ballpark."
+   },
+   {
+    "n": "Blue Sparrow Coffee, Five Points",
+    "t": "Coffee",
+    "d": "The flagship, cyclist friendly with a dog friendly patio."
+   }
+  ],
+  "rino": [
+   {
+    "n": "Crema Coffee House",
+    "t": "Coffee",
+    "d": "A longtime RiNo favorite on Larimer."
+   },
+   {
+    "n": "Huckleberry Roasters, RiNo",
+    "t": "Coffee",
+    "d": "Fresh roasted coffee and gluten free bakery items."
+   },
+   {
+    "n": "Coffee Sarap",
+    "t": "Coffee",
+    "d": "Filipino inspired drinks in RiNo."
+   }
+  ],
+  "capitol-hill": [
+   {
+    "n": "Pablo’s Coffee",
+    "t": "Coffee",
+    "d": "A down to earth Capitol Hill classic on Sixth Avenue."
+   },
+   {
+    "n": "Hudson Hill",
+    "t": "Cafe and bar",
+    "d": "Single origin lattes by day, cocktails by night."
+   },
+   {
+    "n": "Roostercat Coffee House",
+    "t": "Coffee",
+    "d": "A quirky, arty shop on Lincoln."
+   }
+  ],
+  "cheesman-park": [
+   {
+    "n": "Thump Coffee",
+    "t": "Coffee",
+    "d": "Thoughtfully roasted coffee at 13th and Downing."
+   },
+   {
+    "n": "Copper Door Coffee Roasters",
+    "t": "Coffee",
+    "d": "Denver’s female owned roaster, with a shop near Cheesman."
+   }
+  ],
+  "uptown-north-capitol-hill": [
+   {
+    "n": "Blue Sparrow Coffee, North Capitol Hill",
+    "t": "Coffee",
+    "d": "Coffee, waffles and breakfast burritos."
+   }
+  ],
+  "city-park": [
+   {
+    "n": "Whittier Café",
+    "t": "Coffee",
+    "d": "Denver’s African espresso bar."
+   },
+   {
+    "n": "Café Miriam",
+    "t": "Bakery cafe",
+    "d": "A bakery cafe across from City Park."
+   }
+  ],
+  "south-park-hill": [
+   {
+    "n": "Honey Hill Cafe",
+    "t": "Coffee",
+    "d": "The heart of the 23rd Avenue business district."
+   }
+  ],
+  "north-park-hill": [
+   {
+    "n": "Dandy Lion Coffee Co.",
+    "t": "Coffee",
+    "d": "Part coffee shop, part plant shop, on 38th Avenue."
+   }
+  ],
+  "montclair": [
+   {
+    "n": "Quince Coffee House",
+    "t": "Coffee",
+    "d": "A cozy converted home on Quince Street, good for working."
+   }
+  ],
+  "lowry": [
+   {
+    "n": "Copper Door Coffee Roasters, Lowry",
+    "t": "Coffee",
+    "d": "Small batch roaster with a Lowry shop."
+   }
+  ],
+  "littleton": [
+   {
+    "n": "Copper Door Coffee Roasters, Littleton",
+    "t": "Coffee",
+    "d": "The female owned roaster’s Littleton shop."
+   },
+   {
+    "n": "Corvus Coffee Roasters, Littleton",
+    "t": "Coffee",
+    "d": "Award winning Denver roaster."
+   }
+  ],
+  "arvada": [
+   {
+    "n": "Corvus Coffee Roasters, Arvada",
+    "t": "Coffee",
+    "d": "Award winning Denver roaster."
+   }
+  ],
+  "lakewood": [
+   {
+    "n": "Sweet Bloom Coffee Roasters",
+    "t": "Coffee",
+    "d": "Named among the top 100 coffee shops in North America."
+   }
+  ],
+  "wheat-ridge": [
+   {
+    "n": "Huckleberry Roasters, Wheat Ridge",
+    "t": "Coffee",
+    "d": "Huckleberry’s Wheat Ridge shop."
+   },
+   {
+    "n": "Queen City Collective Coffee, Wheat Ridge",
+    "t": "Coffee",
+    "d": "Small batch roaster with a Wheat Ridge cafe."
+   }
+  ],
+  "greenwood-village": [
+   {
+    "n": "Corvus Coffee Roasters, DTC",
+    "t": "Coffee",
+    "d": "Corvus’s Tech Center shop."
+   }
+  ],
+  "boulder": [
+   {
+    "n": "Ozo Coffee",
+    "t": "Coffee",
+    "d": "Spacious Pearl Street shop with quick service."
+   },
+   {
+    "n": "Boxcar Coffee Roasters",
+    "t": "Coffee",
+    "d": "A Boulder roaster on Pearl."
+   },
+   {
+    "n": "Trident Booksellers & Cafe",
+    "t": "Bookstore cafe",
+    "d": "Books and coffee on Pearl Street."
+   },
+   {
+    "n": "The Cup Espresso Café",
+    "t": "Coffee",
+    "d": "A downtown Boulder espresso bar."
+   }
+  ],
+  "louisville": [
+   {
+    "n": "Giovannitti Coffee Roasters",
+    "t": "Coffee",
+    "d": "A roaster on Main Street in old town."
+   }
+  ],
+  "aspen": [
+   {
+    "n": "Sant Ambroeus Coffee Bar",
+    "t": "Coffee",
+    "d": "Milanese espresso bar on Hyman Avenue."
+   },
+   {
+    "n": "Felix Roasting Co.",
+    "t": "Coffee",
+    "d": "Good looking shop on Main Street with serious coffee."
+   },
+   {
+    "n": "Gorsuch Ski Café",
+    "t": "Café",
+    "d": "Espresso and pastries at the base of Aspen Mountain."
+   }
+  ],
+  "breckenridge": [
+   {
+    "n": "The Crown",
+    "t": "Coffee",
+    "d": "Cozy Main Street hangout for coffee and a bite."
+   },
+   {
+    "n": "Unravel Coffee",
+    "t": "Coffee",
+    "d": "Bright shop inside Gravity Haus on South Park Avenue."
+   },
+   {
+    "n": "Cuppa Joe",
+    "t": "Coffee",
+    "d": "Local favorite for a quick cup before the lift."
+   }
+  ],
+  "vail": [
+   {
+    "n": "Two Arrows Coffee & Bar",
+    "t": "Coffee and cocktails",
+    "d": "Coffee by day, drinks later, on Wall Street in the Village."
+   },
+   {
+    "n": "Yeti's Grind",
+    "t": "Coffee",
+    "d": "Easy locals stop in Solaris."
+   },
+   {
+    "n": "Treff Café",
+    "t": "Café",
+    "d": "Bright café inside the Sonnenalp."
+   }
+  ],
+  "steamboat-springs": [
+   {
+    "n": "Big Iron Coffee Co.",
+    "t": "Coffee roaster",
+    "d": "Local roaster on Lincoln Avenue downtown."
+   },
+   {
+    "n": "Dusky Grouse Coffee",
+    "t": "Coffee",
+    "d": "Neighborhood shop off Mid Valley Drive."
+   },
+   {
+    "n": "Mountainbrew",
+    "t": "Coffee",
+    "d": "Longtime local coffee stop."
+   }
+  ],
+  "telluride": [
+   {
+    "n": "The Coffee Cowboy",
+    "t": "Coffee",
+    "d": "The trailer at the gondola base, plus a shop on Willow."
+   },
+   {
+    "n": "Bruno at Between the Covers",
+    "t": "Coffee and books",
+    "d": "Coffee bar inside the bookstore on Colorado Avenue."
+   },
+   {
+    "n": "Telluride Coffee Company",
+    "t": "Coffee",
+    "d": "Mountain Village stop before first chair."
+   }
+  ],
+  "crested-butte": [
+   {
+    "n": "Camp 4 Coffee",
+    "t": "Coffee roaster",
+    "d": "The tiny roaster on Elk Avenue everyone lines up for."
+   },
+   {
+    "n": "Coffee Lab",
+    "t": "Coffee",
+    "d": "In Mountaineer Square at the base of Mt. Crested Butte."
+   }
+  ],
+  "winter-park": [
+   {
+    "n": "The Perk",
+    "t": "Coffee roaster",
+    "d": "Roasts in house right on US 40."
+   },
+   {
+    "n": "Rocky Mountain Roastery",
+    "t": "Coffee roaster",
+    "d": "Roasting in Fraser since 1993."
+   },
+   {
+    "n": "Lion Head Coffee",
+    "t": "Coffee",
+    "d": "Grab and go at the transit center."
+   }
+  ],
+  "purgatory": [
+   {
+    "n": "Durango Coffee Company",
+    "t": "Coffee",
+    "d": "Main Avenue institution in downtown Durango."
+   },
+   {
+    "n": "Durango Joes",
+    "t": "Coffee",
+    "d": "Local favorite with spots all around town."
+   }
+  ],
+  "evergreen": [
+   {
+    "n": "Bivouac Coffee",
+    "t": "Coffee roaster",
+    "d": "Local roaster on Bergen Parkway."
+   },
+   {
+    "n": "Muddy Buck",
+    "t": "Coffee",
+    "d": "Inside the 1896 Evergreen Hotel downtown."
+   },
+   {
+    "n": "EverBean by the Lake",
+    "t": "Coffee",
+    "d": "Coffee with a view of Evergreen Lake."
+   }
+  ],
+  "idaho-springs": [
+   {
+    "n": "The Frothy Cup",
+    "t": "Coffee roaster",
+    "d": "Roasts in house on Miner Street."
+   }
+  ],
+  "georgetown": [
+   {
+    "n": "Georgetown Coffee and Tea",
+    "t": "Coffee",
+    "d": "Two spots in town pouring Copper Door coffee."
+   }
+  ],
+  "castle-rock": [
+   {
+    "n": "Lost Coffee",
+    "t": "Coffee",
+    "d": "A downtown staple on Perry Street."
+   },
+   {
+    "n": "Crowfoot Valley Coffee",
+    "t": "Coffee",
+    "d": "Local shop on Wilcox Street downtown."
+   },
+   {
+    "n": "Bearded Man Coffee",
+    "t": "Coffee",
+    "d": "Small, friendly shop on Perry Street."
+   }
+  ],
+  "parker": [
+   {
+    "n": "Fika Coffee House",
+    "t": "Coffee",
+    "d": "Swedish style coffee house on Mainstreet."
+   },
+   {
+    "n": "Convict Coffee",
+    "t": "Coffee",
+    "d": "Local Parker shop with a loyal following."
+   }
+  ],
+  "lone-tree": [
+   {
+    "n": "Monk & Mongoose",
+    "t": "Coffee",
+    "d": "Coffee and bites on RidgeGate Parkway."
+   },
+   {
+    "n": "Happy Crew Coffee House",
+    "t": "Coffee",
+    "d": "Nonprofit coffee house with a big heart."
+   }
+  ],
+  "thornton": [
+   {
+    "n": "Summer Moon Coffee",
+    "t": "Coffee",
+    "d": "Oak roasted coffee on Holly Street."
+   },
+   {
+    "n": "Allegro Coffee Company",
+    "t": "Coffee roaster",
+    "d": "Colorado roaster with a café at its Thornton home base."
+   }
+  ],
+  "university-park": [
+   {
+    "n": "Kaladi Coffee Roasters",
+    "t": "Coffee roaster",
+    "d": "On Evans near DU since 1995."
+   },
+   {
+    "n": "La Belle Rosette",
+    "t": "Café",
+    "d": "French café at University and Wesley."
+   },
+   {
+    "n": "INK! Coffee",
+    "t": "Coffee",
+    "d": "Reliable stop on South University."
+   }
+  ],
+  "virginia-village": [
+   {
+    "n": "Sojourners",
+    "t": "Coffee",
+    "d": "Neighborhood café on South Holly."
+   }
+  ],
+  "southmoor-park": [
+   {
+    "n": "Corvus Coffee Roasters, DTC",
+    "t": "Coffee",
+    "d": "Cold brew flights and pour overs at Belleview Station."
+   }
+  ],
+  "washington-park-west": [
+   {
+    "n": "Wash Perk Coffee House",
+    "t": "Coffee",
+    "d": "The neighborhood coffee house."
+   }
+  ],
+  "west-highland": [
+   {
+    "n": "Café Zuri",
+    "t": "Coffee",
+    "d": "A European style cafe known for its walnut cake."
+   }
+  ],
+  "baker": [
+   {
+    "n": "Rebel Bread",
+    "t": "Cafe",
+    "d": "Daily pastries and coffee from Huckleberry beans."
+   }
+  ],
+  "whittier": [
+   {
+    "n": "Whittier Café",
+    "t": "Coffee",
+    "d": "The neighborhood’s corner coffee shop."
+   }
+  ],
+  "university": [
+   {
+    "n": "Kaladi Coffee Roasters",
+    "t": "Coffee",
+    "d": "A longtime Denver roaster near campus."
+   },
+   {
+    "n": "La Belle Rosette",
+    "t": "Espresso and wine",
+    "d": "An espresso and wine bar with a sommelier."
+   }
+  ]
+ },
+ "golf": {
+  "city-park": [
+   {
+    "n": "City Park Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Redesigned 18 with skyline and mountain views."
+   }
+  ],
+  "berkeley": [
+   {
+    "n": "Willis Case Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Northwest Denver 18, one of the busiest in the city system."
+   }
+  ],
+  "university-hills": [
+   {
+    "n": "Wellshire Golf Course",
+    "t": "Public, City of Denver",
+    "d": "A Donald Ross design where Ben Hogan won in 1948."
+   }
+  ],
+  "platt-park": [
+   {
+    "n": "Overland Park Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Narrow fairways on the site of Denver’s first golf course."
+   },
+   {
+    "n": "Harvard Gulch Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Nine hole par 3, great for new golfers."
+   }
+  ],
+  "aurora": [
+   {
+    "n": "Kennedy Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Three nines, a par 3 course, a lit range and mini golf."
+   },
+   {
+    "n": "CommonGround Golf Club",
+    "t": "Public",
+    "d": "Excellent value, about 20 minutes from downtown."
+   },
+   {
+    "n": "Murphy Creek Golf Course",
+    "t": "Public, City of Aurora",
+    "d": "A links style city course in Aurora."
+   },
+   {
+    "n": "Saddle Rock Golf Course",
+    "t": "Public, City of Aurora",
+    "d": "A city course in southeast Aurora."
+   }
+  ],
+  "evergreen": [
+   {
+    "n": "Evergreen Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Denver’s own mountain course. Cooler air when it’s hot in town."
+   }
+  ],
+  "castle-rock": [
+   {
+    "n": "Castle Pines Golf Club",
+    "t": "Private",
+    "d": "#2 in Colorado and one of America’s 100 Greatest."
+   },
+   {
+    "n": "The Ridge at Castle Pines North",
+    "t": "Public",
+    "d": "A public mountain style course."
+   },
+   {
+    "n": "Sanctuary Golf Club",
+    "t": "Private",
+    "d": "#7 in Colorado, open only for charity events."
+   }
+  ],
+  "cherry-hills-village": [
+   {
+    "n": "Cherry Hills Country Club",
+    "t": "Private",
+    "d": "#3 in Colorado and a past U.S. Open host."
+   },
+   {
+    "n": "Glenmoor Country Club",
+    "t": "Private",
+    "d": "A private club in Cherry Hills Village."
+   }
+  ],
+  "parker": [
+   {
+    "n": "Colorado Golf Club",
+    "t": "Private",
+    "d": "A Coore and Crenshaw design, #4 in Colorado."
+   }
+  ],
+  "country-club": [
+   {
+    "n": "Denver Country Club",
+    "t": "Private",
+    "d": "Tree lined and minutes from Cherry Creek. #13 in Colorado."
+   }
+  ],
+  "littleton": [
+   {
+    "n": "Arrowhead Golf Club",
+    "t": "Public",
+    "d": "Set among red rocks. One of the most photographed courses anywhere."
+   },
+   {
+    "n": "Raccoon Creek Golf Course",
+    "t": "Public",
+    "d": "A Littleton public course."
+   }
+  ],
+  "golden": [
+   {
+    "n": "Fossil Trace Golf Club",
+    "t": "Public, City of Golden",
+    "d": "Dinosaur era rock formations on the back nine."
+   },
+   {
+    "n": "Applewood Golf Course",
+    "t": "Public",
+    "d": "A classic public course in Applewood."
+   }
+  ],
+  "boulder": [
+   {
+    "n": "Flatirons Golf Course",
+    "t": "Public, City of Boulder",
+    "d": "Boulder’s own 18 with Flatirons views."
+   },
+   {
+    "n": "Boulder Country Club",
+    "t": "Private",
+    "d": "Member owned since 1920 in Gunbarrel."
+   },
+   {
+    "n": "Lake Valley Golf Club",
+    "t": "Private",
+    "d": "Private, all about golf, in Niwot."
+   }
+  ],
+  "louisville": [
+   {
+    "n": "Coal Creek Golf Course",
+    "t": "Public, City of Louisville",
+    "d": "Louisville’s city course with a new restaurant, The Turn."
+   }
+  ],
+  "lafayette": [
+   {
+    "n": "Indian Peaks Golf Course",
+    "t": "Public, City of Lafayette",
+    "d": "A Hale Irwin design and one of the best public courses on the Front Range."
+   }
+  ],
+  "longmont": [
+   {
+    "n": "Ute Creek Golf Course",
+    "t": "Public, City of Longmont",
+    "d": "A Robert Trent Jones II group design."
+   },
+   {
+    "n": "Twin Peaks Golf Course",
+    "t": "Public, City of Longmont",
+    "d": "A solid everyday 18."
+   },
+   {
+    "n": "Sunset Golf Course",
+    "t": "Public, City of Longmont",
+    "d": "A historic nine with Longs Peak views."
+   },
+   {
+    "n": "The Fox Hill Club",
+    "t": "Private",
+    "d": "A private club with a championship course."
+   }
+  ],
+  "lone-tree": [
+   {
+    "n": "Lone Tree Golf Club",
+    "t": "Public, City of Lone Tree",
+    "d": "The city’s own course and clubhouse."
+   }
+  ],
+  "highlands-ranch": [
+   {
+    "n": "Highlands Ranch Golf Club",
+    "t": "Public",
+    "d": "A public course in Highlands Ranch."
+   }
+  ],
+  "westminster": [
+   {
+    "n": "Legacy Ridge Golf Course",
+    "t": "Public, City of Westminster",
+    "d": "A Westminster city course."
+   },
+   {
+    "n": "Hyland Hills Golf Course",
+    "t": "Public",
+    "d": "27 holes run by Hyland Hills Parks and Recreation."
+   }
+  ],
+  "thornton": [
+   {
+    "n": "Thorncreek Golf Course",
+    "t": "Public",
+    "d": "Thornton’s public course."
+   }
+  ],
+  "englewood": [
+   {
+    "n": "Broken Tee Golf Course",
+    "t": "Public, City of Englewood",
+    "d": "Englewood’s public course and range."
+   }
+  ],
+  "arvada": [
+   {
+    "n": "Indian Tree Golf Club",
+    "t": "Public",
+    "d": "An Arvada city course."
+   },
+   {
+    "n": "West Woods Golf Club",
+    "t": "Public",
+    "d": "27 holes in west Arvada."
+   }
+  ],
+  "erie": [
+   {
+    "n": "Colorado National Golf Club",
+    "t": "Public",
+    "d": "A public course in Erie."
+   }
+  ],
+  "broomfield": [
+   {
+    "n": "Omni Interlocken Golf Club",
+    "t": "Resort",
+    "d": "27 holes at the Omni Interlocken resort."
+   }
+  ],
+  "aspen": [
+   {
+    "n": "Aspen Golf Club",
+    "t": "Public, City of Aspen",
+    "d": "The city’s own 18 at the edge of town, open April through October."
+   }
+  ],
+  "breckenridge": [
+   {
+    "n": "Breckenridge Golf Club",
+    "t": "Public, Town of Breckenridge",
+    "d": "A town owned Jack Nicklaus design with 27 holes."
+   }
+  ],
+  "copper-mountain": [
+   {
+    "n": "Copper Creek Golf Club",
+    "t": "Resort, Copper Mountain",
+    "d": "Pete and Perry Dye design, one of the highest 18s in North America."
+   }
+  ],
+  "keystone": [
+   {
+    "n": "Keystone Ranch Golf Course",
+    "t": "Resort, Keystone",
+    "d": "Robert Trent Jones Jr. layout around an old cattle ranch."
+   },
+   {
+    "n": "The River Course at Keystone",
+    "t": "Resort, Keystone",
+    "d": "Hurdzan and Fry design along the Snake River."
+   }
+  ],
+  "crested-butte": [
+   {
+    "n": "The Club at Crested Butte",
+    "t": "Semi private, open to the public",
+    "d": "Robert Trent Jones II layout with public tee times."
+   }
+  ],
+  "steamboat-springs": [
+   {
+    "n": "Haymaker Golf Course",
+    "t": "Public, City of Steamboat Springs",
+    "d": "City owned 18 just south of town with views of the ski area."
+   }
+  ],
+  "telluride": [
+   {
+    "n": "Telluride Golf Club",
+    "t": "Private, limited guest access",
+    "d": "Members, their guests and stay and play guests at The Peaks only."
+   }
+  ],
+  "vail": [
+   {
+    "n": "Vail Golf Club",
+    "t": "Public, Vail Recreation District",
+    "d": "Town course along Gore Creek with Gore Range views. Season runs May into October."
+   }
+  ],
+  "winter-park": [
+   {
+    "n": "Pole Creek Golf Club",
+    "t": "Public, Tabernash",
+    "d": "Grand County’s only public 27 holes, about 15 minutes from the base."
+   }
+  ],
+  "purgatory": [
+   {
+    "n": "Dalton Ranch Golf Club",
+    "t": "Public, north of Durango",
+    "d": "Ken Dye design along the Animas River, the closest to Purgatory."
+   },
+   {
+    "n": "Hillcrest Golf Course",
+    "t": "Public, City of Durango",
+    "d": "Affordable city course on the mesa above downtown."
+   }
+  ],
+  "southmoor-park": [
+   {
+    "n": "Kennedy Golf Course",
+    "t": "Public, City of Denver",
+    "d": "Three nines, a par 3 course, a lit range and mini golf."
+   },
+   {
+    "n": "Wellshire Golf Course",
+    "t": "Public, City of Denver",
+    "d": "A Donald Ross design where Ben Hogan won in 1948."
+   }
+  ],
+  "wellshire": [
+   {
+    "n": "Wellshire Golf Course",
+    "t": "Public, City of Denver",
+    "d": "A Donald Ross design where Ben Hogan won in 1948."
+   }
+  ]
+ },
+ "loc": {
+  "Wellshire Golf Course": "wellshire",
+  "Overland Park Golf Course": "Overland",
+  "Harvard Gulch Golf Course": "Rosedale",
+  "Kennedy Golf Course": "southeast Denver",
+  "Castle Pines Golf Club": "Castle Pines",
+  "The Ridge at Castle Pines North": "Castle Pines",
+  "Sanctuary Golf Club": "Sedalia",
+  "Arrowhead Golf Club": "Roxborough",
+  "Applewood Golf Course": "Applewood",
+  "Lake Valley Golf Club": "Niwot",
+  "Boulder Country Club": "Gunbarrel",
+  "Corvus Coffee Roasters": "South Broadway",
+  "Corvus Coffee Roasters, DTC": "southmoor-park",
+  "Thump Coffee": "cheesman-park",
+  "Devil’s Food Bakery & Cookery": "washington-park",
+  "Olive & Finch": "cherry-creek",
+  "Rocky Mountain Roastery": "Fraser",
+  "Durango Coffee Company": "Durango",
+  "Durango Joes": "Durango",
+  "Sojourners": "Virginia Vale",
+  "Pole Creek Golf Club": "Tabernash",
+  "Dalton Ranch Golf Club": "Durango",
+  "Hillcrest Golf Course": "Durango",
+  "Wash Perk Coffee House": "washington-park-west",
+  "Café Zuri": "west-highland",
+  "Rebel Bread": "baker",
+  "Whittier Café": "whittier",
+  "Kaladi Coffee Roasters": "university",
+  "La Belle Rosette": "university"
+ },
+ "near": {
+  "evergreen": [
+   "golden"
+  ],
+  "castle-rock": [
+   "parker",
+   "lone-tree",
+   "highlands-ranch"
+  ],
+  "parker": [
+   "castle-rock"
+  ],
+  "belcaro": [
+   "university-hills"
+  ],
+  "bonnie-brae": [
+   "platt-park",
+   "university-hills"
+  ],
+  "capitol-hill": [
+   "city-park"
+  ],
+  "downtown-denver": [
+   "city-park"
+  ],
+  "hale": [
+   "city-park"
+  ],
+  "hilltop": [
+   "city-park",
+   "university-hills"
+  ],
+  "jefferson-park": [
+   "berkeley"
+  ],
+  "lowry": [
+   "city-park"
+  ],
+  "montclair": [
+   "city-park"
+  ],
+  "observatory-park": [
+   "university-hills",
+   "platt-park"
+  ],
+  "rino": [
+   "city-park"
+  ],
+  "riverfront-park": [
+   "berkeley",
+   "city-park"
+  ],
+  "edgewater": [
+   "berkeley"
+  ],
+  "idaho-springs": [
+   "evergreen"
+  ],
+  "georgetown": [
+   "evergreen"
+  ]
+ }
+}

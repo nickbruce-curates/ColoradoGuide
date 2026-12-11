@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#2d4a6b">
-<meta name="description" content="Nick Bruce's guide to Denver neighborhoods, Front Range towns and Colorado mountain communities, with a weekly market update.">
-<link rel="manifest" href="manifest.webmanifest">
+<meta name="description" content="A guide to Colorado living: Denver neighborhoods, Front Range towns and mountain communities, with the restaurants, trails, mountains, shows and golf around each one.">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -17,8 +16,7 @@
 <meta property="og:image" content="icons/icon-1024.png">
 
 <title>Nick Curates: Colorado Guide</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="fonts/fonts.css" rel="stylesheet">
 <style>
 /* VOICE: a private advisor's field guide, calm, discreet, confident
    IDEA: a printed neighborhood portfolio you page through with your agent
@@ -236,13 +234,14 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .hero.film{background:#0e1726;min-height:min(86svh,820px);display:flex;align-items:flex-end}
 .hero.film .wrap{width:100%;max-width:1360px;margin:0 auto;padding:clamp(120px,22vh,220px) max(4vw,20px) clamp(40px,7vh,72px);gap:16px}
 .film-v{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.film-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,16,30,.3) 0%,rgba(9,16,30,0) 22%,rgba(9,16,30,.62) 48%,rgba(9,16,30,.93) 100%)}
+.film-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,16,30,.28) 0%,rgba(9,16,30,0) 18%,rgba(9,16,30,0) 26%,rgba(9,16,30,.5) 44%,rgba(9,16,30,.8) 70%,rgba(9,16,30,.92) 100%)}
 .hero.film h1{color:#fff;font-size:clamp(46px,8.5vw,96px);line-height:.98;max-width:12ch;text-shadow:0 2px 24px rgba(0,0,0,.35)}
 .hero.film p{color:rgba(255,255,255,.9)}.hero.film .sig{color:#f6d38a}
 .eyebrow{margin:0;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#f6c46a!important}
 .btn.hot{background:var(--sunset);border:0;color:#fff;box-shadow:0 8px 24px rgba(232,96,60,.35)}
 .btn.glass{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);color:#fff;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 @media (prefers-reduced-motion:reduce){.film-v{display:none}.hero.film{background:#0e1726 url(img/film/poster.jpg) center/cover}}
+@media (prefers-reduced-motion:reduce) and (max-aspect-ratio:1/1){.hero.film{background-image:url(img/film/poster-tall.jpg)}}
 .stat{border-top:3px solid var(--c,var(--coral))}.stat:nth-child(2){--c:var(--gold)}.stat:nth-child(3){--c:var(--glacier)}.stat:nth-child(4){--c:var(--pine)}
 .quizband{background:var(--sunset);border:0;color:#fff}.quizband h2{color:#fff}.quizband .muted{color:rgba(255,255,255,.92)!important}.quizband .btn{background:#fff;color:#16233a;border-color:#fff}
 .explore a{border-left:5px solid var(--c,var(--coral))}.explore a:nth-child(1){--c:var(--coral)}.explore a:nth-child(2){--c:var(--gold)}.explore a:nth-child(3){--c:var(--glacier)}.explore a:nth-child(4){--c:var(--pine)}
@@ -276,32 +275,105 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .slsave.done{color:var(--ink)!important;border-color:var(--line)!important}
 .mxcard.ph .tag{background:color-mix(in srgb,var(--c) 85%,#000)}
 .sec-head h2,.band h2{letter-spacing:-.005em}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.qreset{background:none;border:0;color:var(--coral);font:inherit;font-size:14px;font-weight:600;cursor:pointer;padding:6px 0}
+.mxdone{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.9);color:#16233a;margin-left:6px}
+.dn{margin-top:28px}.dn h3{margin:0 0 4px}.dn .dnl{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+.dn .dni{padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.dn .dni b{display:block;font-size:16px}.dn .dni small{display:block;color:var(--coral);font-weight:600;margin:2px 0 6px}.dn .dni p{margin:0;font-size:14.5px}
+.dn .dnmore{margin-top:12px;padding:14px 16px;border:1px dashed var(--line);border-radius:14px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.facts{margin:0;padding-left:18px}.facts li{margin:0 0 8px}
+.runl{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:8px}.runl li{padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}.runl b{font-size:15.5px}.runl .lv{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:99px;margin-left:6px;vertical-align:2px}
+.zones{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}.zones summary{cursor:pointer;font-weight:600;color:var(--ink)}.zones ul{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:10px}.zones .lv{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:2px}.zfit{margin-left:6px;font-size:11.5px;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,var(--pine) 16%,var(--panel));color:var(--pine);font-weight:600}
+.liftband{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-top:24px;border-color:var(--glacier)}
+.liftgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:18px}.regh{font-size:22px;margin:24px 0 10px}.lthumb{display:block;height:96px;margin:-14px -16px 10px;border-radius:14px 14px 0 0;overflow:hidden;background:light-dark(#e9eef3,#1f2b3a)}.night{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}.night h4{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}.night p{margin:0 0 6px;display:flex;gap:10px;font-size:15px}.night p span{color:var(--soft);min-width:100px;flex:none}.night a{color:var(--ink)}.night .nlink{display:inline-block;margin-top:4px;font-weight:600;color:var(--coral);text-decoration:none}.shrow{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--line)}.shdate{display:flex;flex-direction:column;align-items:center;justify-content:center;width:56px;height:60px;border-radius:12px;background:color-mix(in srgb,var(--coral) 12%,var(--panel))}.shdate b{font-size:22px;line-height:1}.shdate span{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}.shbody h3{margin:0 0 2px;font-size:17px}.shbody .meta{display:flex;flex-wrap:wrap;gap:6px}.shbody .meta span{display:inline-block;font-size:12.5px;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--coral) 10%,var(--panel));color:var(--ink)}.shbody .meta .hot{background:var(--coral);color:var(--bg);font-weight:600}@media(max-width:520px){.shrow{grid-template-columns:52px minmax(0,1fr)}.shrow .btn{grid-column:2;justify-self:start}}
+.clamp2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lthumb img{width:100%;height:100%;object-fit:cover;object-position:center 45%}
+.liftcard{display:flex;flex-direction:column;gap:2px;padding:14px 16px;overflow:hidden;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);text-decoration:none}.liftn{font-size:12.5px;color:var(--pine);font-weight:600;min-height:1em}
+.liftsteps{margin:0;padding-left:20px;display:grid;gap:6px}.liftadd{cursor:pointer}
+.liftmaps{display:grid;gap:14px}.liftmap{margin:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.liftmap img{display:block;width:100%;cursor:zoom-in}.liftmap figcaption{display:flex;justify-content:space-between;align-items:center;padding:8px 12px;background:var(--panel)}
+.credits{display:grid;gap:10px;padding-left:20px}
+.skiwrap{position:relative;width:100%;line-height:0;background:#eef2f6}.skibg{display:block;width:100%;height:auto}.skisvg{position:absolute;inset:0;width:100%;height:100%}
+.skisvg .rl{stroke-width:2.2px;vector-effect:non-scaling-stroke}.skisvg .rl.dbl{stroke-dasharray:6 3}.skisvg .rl.gl{stroke-dasharray:.1 5.5;stroke-width:3.6px}.skisvg .rl.gl.dbl{stroke-dasharray:.1 5.5}.skisvg .hlp{stroke:#e8b04b;stroke-width:9px;opacity:.9;vector-effect:non-scaling-stroke}
+.skisvg .lf{stroke:#b3261e;stroke-width:2.4px;vector-effect:non-scaling-stroke}.skisvg .lf.sm{stroke-width:1.4px}.skisvg .ld{fill:#b3261e;stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke;r:calc(var(--fs,20px)*var(--kl,1)*.14)}
+.skisvg text{font-weight:700;cursor:pointer}.skisvg .L1{font-size:calc(var(--fs)*var(--k1,1));stroke-width:calc(var(--fs)*var(--k1,1)*.3)}.skisvg .L0{font-size:calc(var(--fs)*var(--k0,1));stroke-width:calc(var(--fs)*var(--k0,1)*.32);font-weight:800}
+.skisvg .L2{display:none;font-size:calc(var(--fs)*var(--k2,1));stroke-width:calc(var(--fs)*var(--k2,1)*.3);font-weight:600}.skisvg.z2 .L2{display:inline}.skisvg .L1b,.skisvg .LL{display:none}.skisvg.z1 .L1b,.skisvg.z1 .LL{display:inline}
+.skisvg .tg{font-style:italic}.skisvg .LL{fill:#b3261e;font-style:italic;font-size:calc(var(--fs)*var(--kl,1));stroke-width:calc(var(--fs)*var(--kl,1)*.3)}
+.skisc{display:block}.skisc .skiwrap{margin:auto;flex:none}.skicr{color:#c8d0da;font-size:11px;padding:6px 12px calc(env(safe-area-inset-bottom) + 8px);text-align:center}
+.skifr .skiwrap{cursor:zoom-in}
+.skimap .skihead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.skifr{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#f6f8fa}
+.skilock{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(transparent,rgba(255,255,255,.96) 35%);text-align:center}.skilock p{margin:0 0 10px}
+.skileg{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;font-size:12.5px}.skileg span{display:inline-flex;align-items:center;gap:6px}.skileg i{display:inline-block;width:18px;height:4px;border-radius:2px}.skileg i.dots{height:5px;background:radial-gradient(circle,#111 1.6px,transparent 1.8px) 0 0/6px 5px repeat-x}.skileg i.dash{background:repeating-linear-gradient(90deg,#111 0 6px,transparent 6px 9px)}
+.logb{display:inline-flex;gap:6px;align-items:center}.lbtn{min-height:32px;padding:0 12px;border-radius:99px;border:1px solid var(--line);background:var(--panel);font-size:13.5px;font-weight:600;color:var(--ink);cursor:pointer}.lbtn.on{background:var(--pine);border-color:var(--pine);color:#fff}.lbtn.lheart{padding:0 10px;font-size:16px}.lbtn.lheart.on{background:var(--coral);border-color:var(--coral)}
+.logsnack{position:fixed;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 86px);transform:translateY(20px);opacity:0;transition:.2s;z-index:10000;display:flex;gap:12px;align-items:center;background:#15191f;color:#fff;padding:12px 12px 12px 14px;border-radius:16px;box-shadow:0 12px 34px rgba(0,0,0,.35);max-width:520px;margin:0 auto;font-size:15px;line-height:1.3}.logsnack.on{opacity:1;transform:none}.logsnack .snk{flex:none;width:30px;height:30px;border-radius:50%;background:var(--pine);display:grid;place-items:center;font-weight:800}.logsnack .snt{flex:1;min-width:0}.logsnack .snt small{display:block;color:#aeb6c0;font-size:12.5px}.logsnack button{flex:none;min-height:44px;padding:0 20px;border:0;border-radius:99px;background:#fff;color:#111;font-weight:800;font-size:15px;cursor:pointer}
+.lbtn{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.logl{list-style:none;margin:0;padding:0;display:grid;gap:8px}.logl li{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--line)}
+.logpre{white-space:pre-wrap;font:inherit;font-size:14px;background:var(--bg,#f6f6f4);padding:12px;border-radius:12px;margin:0}
+.runsheet{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 44px);background:#fff;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 30px rgba(0,0,0,.35)}.runsheet b{flex:1 1 100%}
+.liftpop{position:fixed;inset:0;z-index:9998;display:grid;place-items:center;padding:24px;background:rgba(10,14,20,.55);opacity:0;transition:opacity .2s}.liftpop.on{opacity:1}.lpcard{max-width:360px;width:100%;background:var(--panel);border-radius:22px;padding:28px 24px 22px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.3);transform:scale(.94);transition:transform .2s}.liftpop.on .lpcard{transform:scale(1)}.lpcard h2{margin:6px 0 8px}.lpcard p{margin:0 0 6px}.lpchk{width:64px;height:64px;margin:0 auto;border-radius:50%;display:grid;place-items:center;font-size:34px;font-weight:700;color:#fff;background:var(--pine)}
+.liftov{position:fixed;inset:0;z-index:9999;background:#0b0f14;display:flex;flex-direction:column}.liftbar{display:flex;gap:8px;justify-content:flex-end;padding:calc(env(safe-area-inset-top) + 10px) 12px 10px}.liftsc{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;display:flex}.liftsc img{display:block;width:100%;max-width:none;height:auto;margin:auto;flex:none}.liftbar .btn{background:#fff;color:#111;border-color:#fff}
+.lv1{background:light-dark(#dff3e4,#1d3b27);color:light-dark(#1d6b35,#9fe0b0)}.lv2{background:light-dark(#dde8fb,#1c2c4a);color:light-dark(#1f4fa3,#a9c6ff)}.lv3{background:light-dark(#e6e6e6,#3a3f47);color:light-dark(#111,#f2f2f2)}.lv4{background:light-dark(#222,#f2f2f2);color:light-dark(#fff,#111)}
+.runpick{margin-top:24px}.runpick select{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);max-width:100%}
+.spin{display:grid;grid-template-columns:minmax(260px,400px) 1fr;gap:32px;align-items:center;margin-top:18px}
+@media (max-width:820px){.spin{grid-template-columns:1fr;gap:18px}}
+.dial{position:relative;width:100%;max-width:400px;aspect-ratio:1;margin:0 auto;touch-action:none;cursor:pointer;user-select:none}
+.dial svg{width:100%;height:100%;display:block}
+.needle{position:absolute;inset:0;transition:transform 3.2s cubic-bezier(.12,.75,.12,1);pointer-events:none}
+.needle svg{width:100%;height:100%}
+.spinbtn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:26%;aspect-ratio:1;border-radius:50%;border:0;background:var(--coral);color:#fff;font:600 15px/1 inherit;letter-spacing:.06em;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer;z-index:2}
+.deck{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.deck::-webkit-scrollbar{display:none}
+.scard{flex:0 0 min(78%,300px);scroll-snap-align:start;border-radius:18px;padding:22px;background:#16233a;color:#fff;min-height:190px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 8px 24px rgba(22,35,58,.18)}
+.scard:nth-child(2n){background:linear-gradient(150deg,#c08d52,#8a5e33)}.scard:nth-child(3n){background:linear-gradient(150deg,#2f5d50,#16352d)}
+.scard small{opacity:.85;font-size:13px;letter-spacing:.04em;text-transform:uppercase}.scard b{font-size:clamp(34px,6vw,46px);line-height:1.05;display:block;margin:10px 0 6px}.scard p{margin:0;font-size:14.5px;opacity:.95}
+.scard .btn{background:#fff;color:#16233a;border-color:#fff;align-self:flex-start;margin-top:12px}
+.dots{display:flex;gap:6px;justify-content:center}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--coral)}
+.cchips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}.cchips::-webkit-scrollbar{display:none}
+.cchips button{flex:0 0 auto;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:99px;padding:7px 14px;font:inherit;font-size:14px;cursor:pointer}.cchips button.on{background:#16233a;color:#fff;border-color:#16233a}
+.explore a.tile-t{background:color-mix(in srgb,var(--c) 12%,var(--bg,#faf8f4))}
+.explore a.mkt-tile{--c:var(--pine);background:color-mix(in srgb,var(--pine) 13%,var(--bg,#faf8f4))}
+.mktpick{width:100%;max-width:420px;font:inherit;font-size:16px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--panel,transparent);color:var(--ink)}
+.mxcard.season{min-height:300px}
+.mich span{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.04em;padding:4px 10px;border-radius:999px;background:#b11f24;color:#fff}
+.hl2{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.brand span{display:inline!important;padding-left:0!important;border-left:0!important}
+.qtiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+@media(min-width:700px){.qtiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}}
+.qtile{position:relative;overflow:hidden;aspect-ratio:4/3;border-radius:14px;background:#16233a;color:#fff;text-decoration:none;display:flex;flex-direction:column;justify-content:flex-end;gap:2px;padding:12px 13px;isolation:isolate;transition:transform .15s}
+.qtile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s ease}
+.qtile:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(8,14,26,0) 25%,color-mix(in srgb,var(--c) 40%,rgba(8,14,26,.88)) 100%)}
+.qtile:hover img{transform:scale(1.05)}.qtile:active{transform:scale(.98)}
+.qtile b{font-size:17px;line-height:1.15;font-weight:600;color:#fff}
+.qtile .qmeta{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.qhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:0}.qhead h2{margin:0}.qall{flex:none;font-weight:600;font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+.resume{margin-top:14px}.rchips{display:flex;gap:8px;overflow-x:auto;padding:6px 0 2px;scrollbar-width:none}.rchips::-webkit-scrollbar{display:none}
+.rchips a{flex:none;white-space:nowrap;padding:8px 14px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+@media(min-width:700px) and (max-width:999px){.qtiles{gap:10px}.qtile{aspect-ratio:1/1;padding:10px}.qtile b{font-size:15px}.qtile .qmeta{font-size:9.5px;letter-spacing:.06em}}
 </style>
 </head>
 <body>
 <header><div class="bar">
-<a class="brand" href="#home" aria-label="Nick Bruce Colorado Guide, home"><svg class="nb" viewBox="0 0 526.76 342.98" aria-hidden="true"><path d="M439.54,164.14c43.11-11.27,67.61-38.71,67.61-78.89C507.15,31.36,463.55,0,390.05,0h-125.46v246.96l49.03,54.61v-126.66h75.45c52.92,0,87.22,27.44,87.22,74.96s-33.81,73.99-87.22,73.99h-78.51L19.59,0H0v342.98h19.59V70.06l244.99,272.91h140.65c75.45,0,121.52-34.3,121.52-90.65,0-47.04-32.83-78.88-87.22-88.19ZM374.86,155.81h-61.25V19.11h60.76c51.94,0,84.76,24.01,84.76,68.59s-32.82,68.11-84.27,68.11Z"/></svg><span>Colorado Guide</span></a>
+<a class="brand" href="#home" aria-label="Nick Bruce Colorado Guide, home"><span>Colorado Guide</span></a>
 <nav id="nav" aria-label="Main">
 <div class="dd" id="dd"><button class="ddbtn" id="ddbtn" aria-expanded="false" aria-haspopup="true" aria-controls="ddmenu">Explore <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-<div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>30 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>10 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>10 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
+<div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>32 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>25 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>13 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
 <a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a>
 </nav>
-<div class="hact"><a href="#match" class="hfm">Find my match</a><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><a href="#contact" class="btn sm htalk">Talk to Nick</a><button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ml">Menu</span></button></div></div></header>
-<nav class="tabbar" id="tabbar" aria-label="App"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg><span>Home</span></a><a href="#explore"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span></a><a href="#match"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.3 5 5.2.6-3.9 3.6 1.1 5.3L12 15.4 7.3 18l1.1-5.3L4.5 9.1l5.2-.6z"/></svg><span>Match</span></a><a href="#saved" class="tsave"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span>Shortlist</span><i class="cnt" hidden></i></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg><span>Nick</span></a></nav>
+<div class="hact"><a href="#match" class="hfm">Find my match</a><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ml">Menu</span></button></div></div></header>
+<nav class="tabbar" id="tabbar" aria-label="App"><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg><span>Home</span></a><a href="#explore"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg><span>Explore</span></a><a href="#match"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.3 5 5.2.6-3.9 3.6 1.1 5.3L12 15.4 7.3 18l1.1-5.3L4.5 9.1l5.2-.6z"/></svg><span>Match</span></a><a href="#saved" class="tsave"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span>Shortlist</span><i class="cnt" hidden></i></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="3.7"/><path d="M4.5 20c1.2-3.8 4-5.6 7.5-5.6s6.3 1.8 7.5 5.6"/></svg><span>About</span></a></nav>
 <div class="mpanel" id="mpanel" hidden><div class="scrim" data-mclose></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="Menu"><button class="mx" data-mclose aria-label="Close menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
 <p class="mh">Plan</p><a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a><a href="#saved">My shortlist</a>
 <p class="mh">Explore</p><a href="#denver">Denver neighborhoods</a><a href="#metro">Metro &amp; Front Range</a><a href="#mountains">Mountain towns</a><a href="#compare">Compare places</a>
-<p class="mh">Nick</p><a href="#contact">Talk to Nick</a><a href="tel:+17208298938">Call 720.829.8938</a><div class="legalp"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#fair-housing">Equal Housing Opportunity</a></div></aside></div>
+<p class="mh">About</p><a href="#contact">About this guide</a><a href="#sources">Sources and credits</a><a href="#settings">Settings</a><div class="legalp"><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#fair-housing">Equal Housing Opportunity</a></div></aside></div>
 <main id="app"><div class="loading">Loading your Colorado guide…</div></main>
 <footer class="band"><div class="wrap">
-<div>Nick Bruce · Global Real Estate Advisor · 720.829.8938 · Nick@NickSellsDenver.com · <a href="https://nicksellsdenver.com">NickSellsDenver.com</a> · <a href="n/">All 50 neighborhood pages</a></div>
+<div>Nick Curates · Colorado Guide · Peaks and Palms LLC</div>
 <div id="stamp"></div>
-<div style="flex-basis:100%">Nick Bruce is a licensed real estate broker in Colorado affiliated with Compass, Colorado license FA100092528. Compass Colorado, LLC d/b/a Compass is a licensed real estate broker and abides by equal housing opportunity laws. All material presented herein is intended for informational purposes only and is compiled from sources deemed reliable but is subject to errors, omissions and changes without notice. Census figures are estimates. No financial or legal advice provided.</div>
+<div style="flex-basis:100%">All material is for informational purposes only and is compiled from sources deemed reliable but is subject to errors, omissions and changes without notice. Census figures are estimates. No financial or legal advice provided. Real estate services are offered by the licensed agent named on each neighborhood profile.</div>
 
-<div style="flex-basis:100%">Nick Bruce is committed to the Fair Housing Act and equal opportunity housing. Equal Housing Opportunity.</div>
+<div style="flex-basis:100%">Equal Housing Opportunity.</div>
 <div class="legal"><span class="ehot"><svg class="eho" viewBox="0 0 64 64" role="img" aria-label="Equal Housing Opportunity"><path d="M32 6 4 28h8v28h40V28h8z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/><rect x="21" y="32" width="22" height="5" fill="currentColor"/><rect x="21" y="42" width="22" height="5" fill="currentColor"/></svg><span>Equal Housing Opportunity</span></span><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#fair-housing">Fair Housing</a><span>© 2026 Peaks and Palms LLC</span></div>
 </div></footer>
 <div class="toast" id="toast"></div>
+<script src="native-bridge.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s);
@@ -312,6 +384,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 let saved=store.get('ng-saved',[]);
 const FREE=['cherry-creek','washington-park','highland-lohi','boulder','golden','vail'];
 const PRICE=()=>window.GUIDE_PRICE||'$4.99';
+const APP_VERSION='1.2';
 let unlocked=store.get('ng-unlocked',false);
 const native=()=>!!window.Capacitor?.isNativePlatform?.();
 const isOpen=id=>unlocked||FREE.includes(id);
@@ -320,11 +393,12 @@ function paywall(what){
   const nat=native();
   return `<div class="paywall"><h3>Unlock the full guide</h3>
   <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} ${nat?'One time, '+PRICE()+'.':'Free on the web with your email, or '+PRICE()+' in the app.'}</p>
-  <ul><li>All 50 neighborhoods, Front Range towns and mountain towns</li><li>Every match result: ski, trails, restaurants and lounges</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Active Life: pickleball, golf, running clubs, cycling and skiing, with Nick’s picks</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
+  <ul><li>All 79 neighborhoods, Front Range towns and mountain towns</li><li>Every match result: mountains, trails, restaurants, shows, coffee, bars and golf</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Active Life: pickleball, golf, running clubs, cycling and skiing, with local picks</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
   <div class="btns">${nat?`<button class="btn" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<button class="btn" data-lead="unlock">Unlock free with your email</button><a class="btn ghost sm" href="#get-app">Get the app</a>`}</div>
-  <div class="gift"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-door-sq.jpg" alt="Nick Bruce" loading="lazy" style="width:56px;height:56px"><div><strong>Working with Nick?</strong> Your full guide is on me. Reach out and I’ll send you a free code.<div class="btns" style="margin-top:10px"><button class="btn ghost sm" data-lead="code">Get my free code</button></div></div></div></div></div>`;
+  <p class="small muted" style="margin:12px 0 0">Have a code from your agent? Tap I have a code.</p></div>`;
 }
-const SEC={denver:['Denver Neighborhoods','Thirty profiles inside the city, from historic blocks to downtown condos.'],metro:['Denver Metro & Front Range','Ten surrounding communities, with downtown and the airport as reference points.'],mountains:['Colorado Mountain Towns','Ten destinations for ski weekends, summer visits and second home searches.']};
+function gateMore(what){const nat=native();return `<div class="panel" style="margin-top:18px;text-align:center"><h3 style="margin:0 0 6px">${esc(what)} in the full guide</h3><p class="muted" style="margin:0 0 12px">Free shows your top three. The full guide shows six.</p><div class="btns" style="justify-content:center">${nat?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div></div>`}
+const SEC={denver:['Denver neighborhoods','Thirty two profiles inside the city, from historic blocks to downtown condos.'],metro:['Metro & Front Range','Twenty five communities from Boulder County to Castle Rock, everything up to the foot of Lookout Mountain.'],mountains:['Mountain towns','Thirteen mountain towns past Lookout Mountain, for ski weekends, summers and second homes.']};
 const heartSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
 const P=id=>G.profiles.find(p=>p.id===id);
@@ -374,37 +448,44 @@ function card(p){
   if(!c)meta.push(esc(p.columns[2].text.split('.')[0]));
   const on=saved.includes(p.id);
   const badge=unlocked?'':(FREE.includes(p.id)?'<span class="free">Free preview</span>':`<span class="lock">${lockIcon} Full guide</span>`);
-  return `<a class="card" href="#p-${p.id}"><div class="ph"><img src="img/n/${p.id}-s.jpg" alt="" loading="lazy" decoding="async"></div><h3>${esc(p.name)}</h3>${badge?`<div>${badge}</div>`:''}<p class="muted" style="font-size:15px">${esc(intro(p))}</p><div class="meta">${meta.map(x=>`<span>${x}</span>`).join('')}</div>
+  return `<a class="card" href="#p-${p.id}"><div class="ph"><img src="img/n/${p.id}-s.jpg" alt="" loading="lazy" decoding="async"></div><h3>${esc(p.name)}</h3>${badge?`<div>${badge}</div>`:''}<p class="muted clamp2" style="font-size:15px">${esc(intro(p))}</p><div class="meta">${meta.map(x=>`<span>${x}</span>`).join('')}</div>
   <button class="heart${on?' on':''}" data-save="${p.id}" aria-label="${on?'Remove from':'Add to'} shortlist" aria-pressed="${on}">${heartSvg}</button></a>`;
 }
 
 
 function saveSet(ids,btn){ids.forEach(id=>{if(!saved.includes(id))saved.push(id)});store.set('ng-saved',saved);btn.textContent='Saved to your shortlist ✓';btn.classList.add('done');document.querySelectorAll('[data-save]').forEach(b=>{if(ids.includes(b.dataset.save)){b.classList.add('on');b.setAttribute('aria-pressed','true')}})}
+function shortlistSets(){
+  return `<section class="band slband"><div class="wrap">
+  <p class="eyebrow sl-eye">Start here</p><h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px;max-width:56ch">Pick two or three places and save the set. Compare them side by side anytime.</p>
+  <div class="shortlists">${G.shortlists.map((s,i)=>{const c=['var(--gold)','var(--pine)','var(--glacier)','var(--coral)','var(--plum)'][i%5];return `<div class="slcard" style="--c:${c}"><div class="slph">${s[2].slice(0,3).map(id=>`<a href="#p-${id}"><img src="img/n/${id}-s.jpg" alt="${esc(P(id).name)}" loading="lazy" decoding="async"></a>`).join('')}</div><div class="slbody"><h3>${esc(s[0])}</h3><p class="muted">${esc(s[1])}</p><div>${s[2].map(id=>`<a class="pill slpill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div><button class="btn sm slsave" type="button" onclick="saveSet(${JSON.stringify(s[2]).replace(/"/g,'&quot;')},this)">${s[2].every(id=>saved.includes(id))?'Saved to your shortlist ✓':'Save this set'}</button></div></div>`}).join('')}</div>
+  </div></section>`;
+}
+function filmTag(){const t=matchMedia('(max-aspect-ratio:1/1)').matches;return `<video class="film-v" autoplay muted loop playsinline preload="auto" poster="img/film/${t?'poster-tall':'poster'}.jpg" aria-hidden="true"><source src="img/film/${t?'home-video-tall':'home-video'}.mp4" type="video/mp4"></video>`}
+function seasonCard(){const mo=new Date().getMonth(),w=mo>=10||mo<=3;
+  const c=w?{h:'#lift',img:'img/hero/ski-maps.jpg',tag:'Ski season',t:'Ski & ride maps',d:'Painted trail maps for 17 mountains. Every run and lift, and they open on the chairlift with no signal.',go:'Open the maps'}
+           :{h:'#match-trails',img:'img/hero/my-log.jpg',tag:'Trail season',t:'Trails',d:'Hikes, runs, mountain bike trails and road rides matched to how you like to get outside.',go:'Find my trail'};
+  return `<section class="band" style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:16px">Right now in Colorado</h2><div class="hl2"><a class="mxcard ph season" href="${c.h}" style="--c:var(--glacier)"><img src="${c.img}" alt="" decoding="async"><span class="tag">${c.tag}</span><h3>${c.t}</h3><p>${c.d}</p><span class="mxgo">${c.go} →</span></a><a class="mxcard ph season" href="#match-show" style="--c:#0e7490"><img src="img/film/show-wide.jpg" alt="" loading="lazy" decoding="async"><span class="tag">This month</span><h3>Shows</h3><p>Real shows on Colorado stages this month, from Red Rocks to the jazz clubs, matched to your sound.</p><span class="mxgo">Find my show →</span></a></div></div></section>`}
+const MXPH={quiz:['img/film/homes.jpg','var(--gold)'],ski:['img/film/ski.jpg','var(--glacier)'],trails:['img/film/trails.jpg','var(--pine)'],eat:['img/film/eat.jpg','var(--coral)'],coffee:['img/film/coffee.jpg','#8a5a3b'],show:['img/film/show.jpg','#0e7490'],lounge:['img/film/lounge.jpg','var(--plum)'],golf:['img/me/golf.jpg','#2f6b3a']};
+function mxCards(){const c=[{k:'quiz',p:'quiz',t:'Neighborhoods',d:`${['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][QS.length]||QS.length} quick questions to find the Colorado neighborhoods that fit how you live.`,n:QS.length},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,n:MX[k].questions.length}))];return c.sort((a,b)=>ABC(a.t,b.t))}
+const mxDone=c=>c.p==='quiz'?quiz.step>=QS.length:!!(mstate[c.p]&&MX[c.p]&&mstate[c.p].step>=MX[c.p].questions.length);
+const MXRES={quiz:'Your neighborhood matches',ski:'Your mountain matches',trails:'Your trail matches',eat:'Your restaurant matches',coffee:'Your coffee matches',show:'Your show matches',lounge:'Your bar matches',golf:'Your golf matches'};
+function homeTiles(){if(!MX||!MX.order)return '';const cs=mxCards();
+  const tile=c=>`<a class="qtile" href="#${c.k}" style="--c:${MXPH[c.p][1]}"><img src="${MXPH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="qmeta">${mxDone(c)?'Your results':c.n+' questions'}</span><b>${esc(c.t)}</b></a>`;
+  const tools=`<a class="qtile tool" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">17 mountains</span><b>Ski &amp; ride maps</b></a><a class="qtile tool" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">${Object.keys(MYLOG).length?Object.keys(MYLOG).length+' logged':'Your season'}</span><b>My Colorado log</b></a>`;
+  const done=cs.filter(mxDone),sv=(store.get('ng-saved',[])||[]).length;
+  const resume=(done.length||sv)?`<div class="resume"><span class="small muted">Pick up where you left off</span><div class="rchips">${done.slice(0,4).map(c=>`<a href="#${c.k}">${MXRES[c.p]} →</a>`).join('')}${sv?`<a href="#saved">My shortlist (${sv}) →</a>`:''}</div></div>`:'';
+  return `<section class="band qband"><div class="wrap"><div class="sec-head qhead"><h2>Find my match</h2><a class="qall" href="#match">All matches →</a></div><p class="muted" style="margin:6px 0 0">Pick one. A few quick questions, then picks that fit you.</p>${resume}<div class="qtiles">${cs.map(tile).join('')}${tools}</div></div></section>`}
 function home(){
   const ms=M.metro,S=sky();window._phase=S.k;
-  return `<section class="hero film"><video class="film-v" autoplay muted loop playsinline preload="auto" poster="img/film/poster.jpg" aria-hidden="true"><source src="img/film/opening.mp4" type="video/mp4"></video><div class="film-shade"></div><div class="wrap">
+  return `<section class="hero film">${filmTag()}<div class="film-shade"></div><div class="wrap">
   <p class="eyebrow">Nick Curates · Colorado</p>
-  <h1>Welcome to my Colorado</h1>
-  <p style="max-width:52ch">${esc(G.welcome||G.note[0])}</p>
-  <p class="sig">Nick Bruce</p>
-  <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#denver">Explore Denver</a></div>
+  <h1>Welcome to Colorado</h1>
+  <p style="max-width:52ch">79 places worth knowing, from the coffee to the trails. Find the ones that fit you.</p>
+  <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#explore">Explore Colorado</a></div>
   </div></section>
-  <section class="band"><div class="wrap">
-  <div class="sec-head"><div><h2>The market right now</h2><p class="muted" style="margin:8px 0 0">${esc(ms.label)}, ${esc(ms.period)}. ${esc(ms.takeaway)}</p></div><a class="btn ghost sm" href="#market">Full market update</a></div>
-  <div class="stats">${ms.stats.slice(0,4).map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
-  </div></section>
-  <section class="band" style="padding-top:0"><div class="wrap"><div class="quizband"><div style="max-width:60ch"><h2 style="margin:0 0 8px">Not sure where to begin?</h2><p class="muted" style="margin:0">Answer a few quick questions and I’ll match you with neighborhoods, ski mountains, trails, restaurants and lounges I’d point you to first.</p></div><a class="btn" href="#match">Find my match</a></div></div></section>
-  <section class="band" style="padding-top:0"><div class="wrap">
-  <h2 style="margin-bottom:20px">Explore the guide</h2>
-  <div class="explore">${Object.entries(SEC).map(([k,v])=>`<a href="#${k}"><strong>${v[0]}</strong><span class="muted">${v[1]}</span></a>`).join('')}
-  <a href="#living" style="background:var(--panel);border:1px solid var(--line)"><strong>Living in Colorado</strong><span class="muted">Denver and Boulder: climate, schools, food, music, shopping and the year’s events.</span></a></div>
-  </div></section>
-  <section class="band slband"><div class="wrap">
-  <p class="eyebrow sl-eye">Start here</p><h2>Build your shortlist</h2><p class="muted" style="margin:8px 0 24px;max-width:56ch">Pick two or three places for a first visit. Save a set with one tap, then send it to me and we’ll plan the day.</p>
-  <div class="shortlists">${G.shortlists.map((s,i)=>{const c=['var(--gold)','var(--pine)','var(--glacier)','var(--coral)','var(--plum)'][i%5];return `<div class="slcard" style="--c:${c}"><div class="slph">${s[2].slice(0,3).map(id=>`<a href="#p-${id}"><img src="img/n/${id}-s.jpg" alt="${esc(P(id).name)}" loading="lazy" decoding="async"></a>`).join('')}</div><div class="slbody"><h3>${esc(s[0])}</h3><p class="muted">${esc(s[1])}</p><div>${s[2].map(id=>`<a class="pill slpill" href="#p-${id}">${esc(P(id).name)}</a>`).join('')}</div><button class="btn sm slsave" type="button" onclick="saveSet(${JSON.stringify(s[2]).replace(/"/g,'&quot;')},this)">${s[2].every(id=>saved.includes(id))?'Saved to your shortlist ✓':'Save this set'}</button></div></div>`}).join('')}</div>
-  </div></section>
-  <section class="band"><div class="wrap split"><div><div class="byline"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce" loading="lazy"><h2>A note from Nick</h2></div><div style="margin-top:16px">${G.note.map(t=>`<p>${esc(t)}</p>`).join('')}</div><a class="btn sm" href="#contact" style="margin-top:8px">Talk to Nick</a></div>
-  <div class="panel"><h4>How this guide stays current</h4><p>Market figures refresh every week, the Census snapshots refresh when new estimates are published, and Nick updates the profiles as neighborhoods change.</p><p class="small muted" style="margin:0">Last updated ${esc(nice(M.updated))}</p></div></div></section>`;
+  ${homeTiles()}
+  ${seasonCard()}
+`;
 }
 
 function section(k){
@@ -436,6 +517,7 @@ function profile(id){
   if(!isOpen(p.id))return `<section class="band"><div class="wrap" style="max-width:860px">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#${p.section}">${SEC[p.section][0]}</a></div>
   <img class="hero-ph" src="img/n/${p.id}.jpg" alt="${esc(p.name)}"><h1>${esc(p.name)}</h1><div class="fade"><p class="lede">${esc(intro(p))}</p><div class="cols">${p.columns.map(c=>`<div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p></div>`).join('')}</div></div>
+  ${areaBlock(p.id)}
   ${paywall('The full '+p.name+' profile')}
   <p class="muted small" style="margin-top:18px">Free to explore now: ${FREE.map(i=>`<a href="#p-${i}">${esc(P(i).name)}</a>`).join(', ')}.</p></div></section>`;
   return `<section class="band"><div class="wrap">
@@ -445,16 +527,19 @@ function profile(id){
   <h1>${esc(p.name)}</h1>
   <p class="lede">${esc(intro(p))}</p>
   <div class="cols">${p.columns.map(c=>`<div><h4>${esc(c.title)}</h4><p>${esc(c.text)}</p></div>`).join('')}</div>
-  ${(e?.tip||p.tip)?`<div class="panel" style="margin-top:22px;border-color:var(--coral)"><h4 style="color:var(--coral)">Nick’s latest take</h4><p style="margin:0">${esc(e?.tip||p.tip)}</p></div>`:''}
-  <div class="btns" style="margin-top:24px"><button class="btn sm${on?' ghost':''}" data-save="${p.id}">${on?'Saved to your shortlist':'Add to my shortlist'}</button><a class="btn ghost sm" href="#contact">Tour ${esc(p.name)} with Nick</a></div>
+  ${(e?.tip||p.tip)?`<div class="panel" style="margin-top:22px;border-color:var(--coral)"><h4 style="color:var(--coral)">The latest</h4><p style="margin:0">${esc(e?.tip||p.tip)}</p></div>`:''}
+  <div class="btns" style="margin-top:24px"><button class="btn sm${on?' ghost':''}" data-save="${p.id}">${on?'Saved to your shortlist':'Add to my shortlist'}</button></div>
   <div id="advp"></div>
+  ${areaBlock(p.id)}
+  ${deeperBlock(p)}
   </div><aside>
   ${m?`<div class="panel"><h4>Market · ${esc(m.period)}</h4><div class="big2"><div><b>${esc(m.median)}</b><small>${esc(m.label||'Typical home value')}</small></div>${m.change?`<div><b>${esc(m.change)}</b><small>Change over 12 months</small></div>`:''}</div><p class="small muted" style="margin:0">Source: ${m.url&&m.url.startsWith('https://')?`<a href="${esc(m.url)}">${esc(m.source)}</a>`:esc(m.source)}</p></div>`:
-   (p.section!=='mountains'?`<div class="panel"><h4>Market</h4><p style="margin:0" class="muted">Current figures for ${esc(p.name)} arrive with the weekly market refresh. Ask Nick for today’s comps.</p></div>`:'')}
+   (p.section!=='mountains'?`<div class="panel"><h4>Market</h4><p style="margin:0" class="muted">Typical home values for ${esc(p.name)} are on the way.</p></div>`:'')}
+  ${p.census2?census2Panel(p):''}${!c&&!p.census2&&p.section!=='mountains'?deeperPanel(p):''}
   ${c?`<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4>
   <div class="big2"><div><b>${fmt(c.residents)}</b><small>Estimated residents</small></div></div>
   <p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. <a href="#sources">About these estimates</a></p></div>`:
-  `<div class="panel"><h4>Planning a visit?</h4><p>Check current conditions and seasonal closures before choosing your route.</p><a href="https://www.cotrip.org">Colorado road conditions · COtrip</a></div>`}
+  (p.census2||p.section!=='mountains')?'':`<div class="panel"><h4>Planning a visit?</h4><p>Check current conditions and seasonal closures before choosing your route.</p><a href="https://www.cotrip.org">Colorado road conditions · COtrip</a></div>`}
   </aside></div>
   <div class="pager"><a class="btn ghost sm" href="#p-${prev.id}">← ${esc(prev.name)}</a><a class="btn ghost sm" href="#p-${next.id}">${esc(next.name)} →</a></div>
   </div></section>`;
@@ -474,10 +559,10 @@ function renderLiving(){
   const pop=C.population;
   const body=[
    ()=>`<div class="split"><div><h2>${esc(C.city)}</h2>${C.intro.map(x=>`<p>${esc(x)}</p>`).join('')}</div><div><div class="rank">${C.rankings.map(r=>`<div><b>${esc(r[0])}</b>${esc(r[1])}<br><small class="muted">${esc(r[2])}</small></div>`).join('')}</div>
-     <div class="panel"><h4>In the news</h4><p>${esc(C.news)}</p><ul style="margin:0;padding-left:18px">${C.accolades.map(a=>`<li>${esc(a)}</li>`).join('')}</ul></div></div></div>
+     <div class="panel"><h4>In the news</h4><p style="margin:0">${esc(C.news)}</p></div></div></div>
      <h3 style="margin:28px 0 12px">Climate</h3>${C.climateNote?`<p class="muted">${esc(C.climateNote)}</p>`:''}<div class="grid">${C.climate.map(c=>`<div class="panel"><h4>${esc(c[0])}</h4><p style="margin:0">${esc(c[1])}</p></div>`).join('')}</div>`,
    ()=>`<div class="stats" style="margin-bottom:12px"><div class="stat"><small>${esc(pop.label)}</small><b>${esc(pop.value)}</b><small>${esc(pop.note)}</small></div>${pop.facts.map(f=>`<div class="stat"><small>${esc(f[0])}</small><b>${esc(f[1])}</b></div>`).join('')}</div>
-     <p class="small muted">${pop.source?'Source: '+esc(pop.source)+'. ':''}Figures from the original relocation guide. The Census snapshots in each profile are newer.</p>
+     <p class="small muted">${pop.source?'Source: '+esc(pop.source)+'. ':''}${pop.census?'':'Figures from the original relocation guide. The Census snapshots in each profile are newer.'}</p>
      <p style="margin-top:20px">${esc(C.economy)}</p><div class="lists" style="margin-top:20px"><div><h4>Key industries</h4><ul>${C.industries.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div><h4>Major employers</h4><ul>${C.employers.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>`,
    ()=>`<p>${esc(C.transport)}</p><div class="split" style="margin-top:20px"><table><thead><tr><th>Nearby city</th><th>Distance</th></tr></thead><tbody>${C.nearby.map(n=>`<tr><td>${esc(n[0])}</td><td>${esc(n[1])}</td></tr>`).join('')}</tbody></table>
      <div class="panel"><h4>Denver International Airport</h4><ul style="margin:0;padding-left:18px">${C.airport.map(a=>`<li style="margin-bottom:6px">${esc(a)}</li>`).join('')}</ul></div></div>`,
@@ -485,8 +570,7 @@ function renderLiving(){
    ()=>L(C.food),
    ()=>`<p>${esc(C.music.text)}</p>${L({'Popular venues':C.music.venues})}`,
    ()=>L(C.attractions),
-   ()=>{const A=C.active;const ig=R.instagram;return `<div class="panel" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px;border-color:var(--coral)"><div><strong>Nick’s picks on Instagram</strong><br><span class="muted small">The courts, courses and runs I actually use.</span></div>${ig&&ig.startsWith('https://')?`<a class="btn sm" href="${esc(ig)}">Follow @nick_curates</a>`:''}</div>
-     <p>${esc(A.intro)}</p><div class="grid" style="margin-top:18px">${A.categories.map(c=>`<div class="panel"><h4 style="color:var(--coral)">${esc(c.name)}</h4>${c.items.map(i=>`<p style="margin:0 0 12px"><strong>${i[2]&&i[2].startsWith('https://')?`<a href="${esc(i[2])}">${esc(i[0])}</a>`:esc(i[0])}</strong><br><span class="small muted">${esc(i[1])}</span>${i[3]&&i[3].startsWith('https://')?` <a class="small" href="${esc(i[3])}">See it on @nick_curates</a>`:''}</p>`).join('')}</div>`).join('')}</div>`},
+   ()=>{const A=C.active;const ig=R.instagram;return `<p>${esc(A.intro)}</p><div class="grid" style="margin-top:18px">${A.categories.map(c=>`<div class="panel"><h4 style="color:var(--coral)">${esc(c.name)}</h4>${c.items.map(i=>`<p style="margin:0 0 12px"><strong>${i[2]&&i[2].startsWith('https://')?`<a href="${esc(i[2])}">${esc(i[0])}</a>`:esc(i[0])}</strong><br><span class="small muted">${esc(i[1])}</span>${i[3]&&i[3].startsWith('https://')?` <a class="small" href="${esc(i[3])}">See it on @nick_curates</a>`:''}</p>`).join('')}</div>`).join('')}</div>`},
    ()=>`<div class="grid">${C.shopping.map(s=>`<div class="panel"><h3 style="margin-bottom:8px">${esc(s[0])}</h3><p style="margin:0">${esc(s[1])}</p></div>`).join('')}</div>`,
    ()=>`${C.eventsNote?`<p><strong>${esc(C.eventsNote)}</strong></p>`:''}${L(C.events)}`,
    ()=>`<div class="grid">${C.funFacts.filter(f=>!f[2]).map(f=>`<div class="panel"><h4>${esc(f[0])}</h4><p style="margin:0">${esc(f[1])}</p></div>`).join('')}</div>`
@@ -509,23 +593,30 @@ function renderCompare(){
   const row=(l,f,n)=>`<tr><th scope="row">${l}</th>${ps.map(p=>`<td class="${n?'n':''}">${f(p)}</td>`).join('')}</tr>`;
   const c=p=>p.census;
   $('#cmp').innerHTML=`<table><thead><tr><th></th>${ps.map(p=>`<th><a href="#p-${p.id}">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>
-  ${row('Typical home value',p=>esc(M.areas[p.id]?.median||'Coming soon'),1)}
-  ${row('Residents',p=>fmt(c(p).residents),1)}
+  ${ps.some(p=>M.areas[p.id]?.median)?row('Typical home value',p=>esc(M.areas[p.id]?.median||'—'),1):''}
+  ${row('Residents',p=>c(p)?fmt(c(p).residents):p.census2?fmt(p.census2.residents):'—',1)}
   ${row('Homes',p=>esc(p.columns[0].text))}${row('Daily life',p=>esc(p.columns[1].text))}${row('Tradeoffs',p=>esc(p.columns[2].text))}
   </tbody></table>`;
 }
 
+function mktCard(id){
+  if(!id)return '';const p=P(id),a=(M.areas||{})[id];if(!p)return '';
+  if(!a)return `<div class="empty" style="margin-top:14px">Figures for ${esc(p.name)} arrive with an upcoming weekly refresh.</div>`;
+  return `<div class="stats" style="margin-top:14px"><div class="stat"><small>${esc(a.label||'Typical home value')}</small><b>${esc(a.median)}</b><small>${esc(a.change?a.change+' over 12 months':'')}</small></div></div><p class="small muted" style="margin:10px 0 0">${esc(a.period||'')}. Source: ${a.url&&a.url.startsWith('https://')?`<a href="${esc(a.url)}">${esc(a.source)}</a>`:esc(a.source||'')}. <a href="#p-${id}">See ${esc(p.name)}</a></p>`;
+}
 function market(){
   const block=b=>`<div class="sec-head" style="margin:0 0 14px"><h2>${esc(b.label)}</h2><span class="muted small">${esc(b.period)}</span></div>
   <div class="stats">${b.stats.map(s=>`<div class="stat"><small>${esc(s[0])}</small><b>${esc(s[1])}</b><small>${esc(s[2])}</small></div>`).join('')}</div>
   <p class="small muted" style="margin:10px 0 0">Source: ${b.url?.startsWith('https://')?`<a href="${esc(b.url)}">${esc(b.source)}</a>`:esc(b.source)}</p>`;
   const areas=Object.entries(M.areas);
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Market</div>
-  <h1>Market update</h1><p class="muted" style="margin:10px 0 28px">Refreshed ${esc(M.nextRefresh.toLowerCase())}. Last updated ${esc(nice(M.updated))}.</p>
+  <h1>Market update</h1><p class="muted" style="margin:10px 0 28px">Refreshed ${esc(M.nextRefresh.charAt(0).toLowerCase()+M.nextRefresh.slice(1))}. Last updated ${esc(nice(M.updated))}.</p>
+  <h2 style="margin:0 0 6px">How’s the market where you’re looking?</h2><p class="muted" style="margin:0 0 14px">Pick a neighborhood or town to see its numbers.</p>
+  <select id="mktPick" class="mktpick" aria-label="Pick a neighborhood"><option value="">Choose a place</option>${[['denver','Denver neighborhoods'],['metro','Metro and Front Range'],['mountains','Mountain towns']].map(([k,l])=>`<optgroup label="${l}">${G.profiles.filter(p=>p.section===k).sort((x,y)=>x.name.localeCompare(y.name)).map(p=>`<option value="${p.id}"${p.id===window._mktSel?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>
+  <div id="mktCard">${mktCard(window._mktSel)}</div>
+  <div style="margin-top:44px"></div>
   ${block(M.metro)}${M.metro.takeaway?`<p style="margin-top:14px">${esc(M.metro.takeaway)}</p>`:''}
   <div style="margin-top:40px">${block(M.boulder)}</div>
-  <h2 style="margin:40px 0 14px">By neighborhood</h2>
-  ${areas.length?`<div class="scroll"><table><thead><tr><th>Place</th><th class="n">Value</th><th class="n">12-mo change</th><th>Period</th></tr></thead><tbody>${areas.map(([id,a])=>P(id)?`<tr><td><a href="#p-${id}">${esc(P(id).name)}</a></td><td class="n">${esc(a.median)}</td><td class="n">${esc(a.change||'—')}</td><td>${esc(a.period)}</td></tr>`:'').join('')}</tbody></table></div>`:'<div class="empty">Neighborhood figures arrive with the next weekly refresh.</div>'}
   <div id="alerts"></div>
   <h2 style="margin:40px 0 6px">Recent news</h2><div class="news">${M.news.map(n=>`<a href="${n.url?.startsWith('https://')?esc(n.url):'#market'}">${esc(n.title)}<br><small>${esc(n.source)} · ${esc(nice(n.date))}</small></a>`).join('')}</div>
   </div></section>`;
@@ -535,27 +626,37 @@ function savedView(){
   const ps=saved.map(P).filter(Boolean);const v=store.get('ng-visit',{});
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / My shortlist</div>
   <h1>My shortlist</h1><p class="muted" style="margin:10px 0 22px">Tap the heart on any place to save it here. Your shortlist stays on this device.</p>
-  ${ps.length?`<div class="grid">${ps.map(card).join('')}</div>`:'<div class="empty">Nothing saved yet. Start with <a href="#denver">Denver neighborhoods</a>.</div>'}
+  ${ps.length?`<div class="grid">${ps.map(card).join('')}</div>`:'<div class="empty">Nothing saved yet. Start with a ready-made set below, or browse <a href="#denver">Denver neighborhoods</a>.</div>'}
+  </div></section>${shortlistSets()}<section class="band" style="padding-top:0"><div class="wrap">
   <h2 style="margin:44px 0 6px">Notes for your visits</h2><p class="muted">Capture what you noticed and what you want to see next.</p>
   <div class="three">${[['revisit','Places to revisit','Which blocks, parks or commercial streets would you visit again?'],['questions','Questions to bring','What would you like to know about access, parking or a specific home?'],['homes','Homes to compare','Which details mattered most once you saw the homes in person?']].map(f=>`<label><strong>${f[1]}</strong><br><span class="small muted">${f[2]}</span><textarea data-visit="${f[0]}">${esc(v[f[0]]||'')}</textarea></label>`).join('')}</div>
-  <div class="btns" style="margin-top:16px"><button class="btn sm" data-lead="shortlist"${ps.length?'':' disabled'}>Send my shortlist to Nick</button><button class="btn ghost sm" data-share>Share my shortlist</button><button class="btn ghost sm" id="copyList">Copy shortlist and notes</button></div>
+  <div class="btns" style="margin-top:16px"><button class="btn sm" data-share>Share my shortlist</button><button class="btn ghost sm" id="copyList">Copy shortlist and notes</button></div>
   </div></section>`;
 }
 
 function contact(){
-  const c=G.contact;
-  return `<section class="band"><div class="wrap split"><div>
-  <h1>Let’s find your part of Colorado</h1><p class="muted" style="margin:10px 0 0">Clients get the full guide free. Ask me for your code.</p><p class="lede">Tell me how you want to live in Colorado. I’ll help you narrow down where to look.</p>
-  <div class="panel"><h3>${esc(c.name)}</h3><p class="muted">${esc(c.title)}</p>
-  <p style="font-size:20px;margin:0">${esc(c.phone)}<br>${esc(c.email)}</p>
-  <div class="btns" style="margin-top:16px"><a class="btn sm" href="tel:+17208298938">Call</a><a class="btn ghost sm" href="sms:+17208298938">Text</a><a class="btn ghost sm" href="mailto:${esc(c.email)}">Email</a><a class="btn ghost sm" href="${esc(c.site)}">NickSellsDenver.com</a></div><div class="btns" style="margin-top:10px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#quiz">Find my neighborhood</a></div></div>
-  </div><div><img class="headshot" src="img/nick.jpg" alt="Nick Bruce" loading="lazy"><h2>About Nick</h2><div style="margin-top:16px">${G.bio.map(t=>`<p>${esc(t)}</p>`).join('')}</div>${GAL.photos.length?`<h3 style="margin-top:28px">Out and about with Nick</h3><div class="gal">${GAL.photos.map((x,i)=>`<button data-gal="${i}" aria-label="${esc(x.caption||'Photo of Nick')}"><img src="${esc(galSrc(x))}" alt="${esc(x.caption||'Nick Bruce')}" loading="lazy" data-local="${esc(x.src)}" onerror="galFallback(this)"></button>`).join('')}</div>`:''}</div></div></section>`;
+  return `<section class="band"><div class="wrap" style="max-width:780px"><div class="crumb"><a href="#home">Guide</a> / About</div>
+  <h1>About the guide</h1><p class="lede">79 Colorado neighborhoods and towns, and the restaurants, trails, mountains, shows, coffee, bars and golf that make each one worth knowing.</p>
+  <div class="panel" style="margin-top:22px"><h4>How this guide stays current</h4><p>Market numbers refresh weekly, Census numbers when new ones come out, and profiles are updated as places change.</p><p class="small muted" style="margin:0">Last updated ${esc(nice(M.updated))}</p></div>
+  <div class="panel"><h4>Thinking about moving?</h4><p style="margin:0 0 12px">Every neighborhood profile ends with a local agent who can help with homes there.</p><a class="btn ghost sm" href="#quiz">Find my neighborhood</a></div>
+  <div class="panel"><h4>Questions or ideas?</h4><p style="margin:0 0 12px">Spot something that changed, or a place that belongs here? Send a note.</p><a class="btn ghost sm" href="mailto:nickcurates@gmail.com?subject=Colorado%20Guide">Email the guide</a></div>
+  <div class="btns" style="margin-top:18px"><a class="btn ghost sm" href="#sources">Sources and credits</a><a class="btn ghost sm" href="#settings">Settings</a><a class="btn ghost sm" href="terms.html">Terms of Use</a><a class="btn ghost sm" href="privacy.html">Privacy Policy</a></div>
+  </div></section>`;
 }
 
 function sources(){
-  return `<section class="band"><div class="wrap" style="max-width:780px"><div class="crumb"><a href="#home">Guide</a> / Sources</div><h1>About the Census estimates</h1>
+  return `<section class="band"><div class="wrap" style="max-width:780px"><div class="crumb"><a href="#home">Guide</a> / Sources</div><h1>Sources and credits</h1><h2 style="margin-top:8px">Census estimates</h2>
   <p class="lede">The demographic panels use the ${esc(G.census.vintage)}.</p>${G.census.notes.map(n=>`<p>${esc(n)}</p>`).join('')}
-  <p class="muted">Next refresh: ${esc(M.census.nextCheck)}.</p></div></section>`;
+  <p class="muted">Next refresh: ${esc(M.census.nextCheck)}.</p>
+  <h2 id="credits" style="margin-top:36px">Credits</h2><p>This guide stands on other people’s great work. Thank you to:</p>
+  <ul class="credits"><li><b>Ski run and lift maps:</b> map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, available under the Open Database License, organized by <a href="https://openskimap.org" target="_blank" rel="noopener">OpenSkiMap</a>. Drawn maps are for reference, not the resorts’ official maps.</li>
+  <li><b>Official trail maps:</b> each resort owns its own trail map. Links go to the resort’s site, and saved copies stay on your device for personal use.</li>
+  <li><b>Restaurant distinctions:</b> stars, Bib Gourmand and Recommended marks are from the 2026 <a href="https://guide.michelin.com/us/en/selection/united-states/restaurants" target="_blank" rel="noopener">MICHELIN Guide</a> Colorado, credited to the MICHELIN Guide. The guide is not affiliated with Michelin.</li>
+  <li><b>Concert listings:</b> compiled from each venue’s official calendar and checked before each month goes live. Dates can change, so confirm with the venue.</li>
+  <li><b>Trails:</b> <a href="https://trails.colorado.gov" target="_blank" rel="noopener">COTREX</a>, the Colorado Trail Explorer from Colorado Parks and Wildlife, plus the land managers who maintain every trail.</li>
+  <li><b>Demographics:</b> U.S. Census Bureau, American Community Survey.</li>
+  <li><b>Photos:</b> Shutterstock, under standard license, and original photos.</li></ul>
+  <p class="small muted">Spot a run name that’s wrong? Let us know and it gets fixed.</p></div></section>`;
 }
 
 function advisor(){
@@ -598,7 +699,7 @@ async function alerts(){
   const toggle=async()=>{try{
     if(on){await LN.cancel({notifications:[{id:1}]});on=false}
     else{const p=await LN.requestPermissions();if(p.display!=='granted'){toast('Notifications are off in Settings');return}
-      await LN.schedule({notifications:[{id:1,title:'Your Colorado market update is in',body:'See this week’s Denver numbers from Nick Bruce.',schedule:{on:{weekday:2,hour:9,minute:0},allowWhileIdle:true},extra:{hash:'#market'}}]});on=true}
+      await LN.schedule({notifications:[{id:1,title:'Your Colorado market update is in',body:'See this week’s Denver numbers.',schedule:{on:{weekday:2,hour:9,minute:0},allowWhileIdle:true},extra:{hash:'#market'}}]});on=true}
     store.set('ng-alerts',on);draw();toast(on?'Monday alerts on':'Alerts off')}catch(e){toast('Couldn’t change alerts. Try again.')}};
   draw();
 }
@@ -607,26 +708,31 @@ function nice(d){if(!d)return '';const [y,m,dd]=d.split('-').map(Number);return 
 /* ===== Quiz, lead form, sharing, analytics ===== */
 let QZ={places:{}},CFG={};
 const QS=[
+ {k:'area',t:'Where do you want to live?',sub:'Pick up to three, or choose open to anywhere.',multi:3,o:[['central','Central Denver'],['north','North, Highlands to Boulder County'],['west','West, Sloan’s Lake to Golden'],['south','South Denver and the south metro'],['east','East, Park Hill to Aurora'],['mtn','Mountain towns, past Lookout Mountain'],['any','Open to anywhere']]},
  {k:'move',t:'What brings you to Colorado?',o:[['relocate','I’m moving here from out of state'],['local','I live here and want a new neighborhood'],['second','A second home or ski place'],['explore','Just exploring for now']]},
  {k:'budget',t:'What price range feels right?',o:[['1','Under $600K'],['2','$600K to $1M'],['3','$1M to $2M'],['4','$2M and up']]},
  {k:'home',t:'What kind of home are you picturing?',o:[['condo','A condo or loft'],['town','A townhome'],['sfh','A house with a yard'],['mtn','A mountain place']]},
  {k:'life',t:'What matters most day to day?',sub:'Pick up to three.',multi:3,o:[['walk','Walking to restaurants and bars'],['parks','Parks and trails out the door'],['quiet','Quiet, established streets'],['new','Newer construction'],['downtown','A quick trip downtown'],['ski','Ski and mountain access'],['golf','Golf nearby'],['arts','Arts, music and nightlife'],['space','More space for the money']]},
+ {k:'eat',t:'What do you want to eat close to home?',sub:'Pick up to three.',multi:3,o:[['sushi','Sushi and Japanese'],['italian','Italian'],['pizza','Pizza'],['latin','Mexican and Latin'],['steak','Steak and seafood'],['brew','Breweries and sports bars'],['brunch','Brunch, bakeries and coffee'],['asian','Noodles, dumplings and Asian'],['chef','Chef driven, French and seasonal']]},
  {k:'when',t:'When are you hoping to move?',o:[['0-3','In the next 3 months'],['3-6','3 to 6 months'],['6-12','6 to 12 months'],['research','Just researching']]}
 ];
 const QLAB=Object.fromEntries(QS.flatMap(q=>q.o.map(o=>[q.k+':'+o[0],o[1]])));
 const TAGTXT={walk:'Walkable dining',parks:'Parks and trails',quiet:'Quiet streets',new:'Newer homes',downtown:'Close to downtown',ski:'Ski access',golf:'Golf nearby',arts:'Arts and nightlife',space:'More space',condo:'Condos and lofts',town:'Townhomes',sfh:'Houses with yards',mtn:'Mountain living'};
-let quiz=store.get('ng-quiz',{step:0,a:{}});
+let quiz=store.get('ng-quiz2',{step:0,a:{}});
+const AREA={central:['capitol-hill','cheesman-park','cherry-creek','city-park','congress-park','country-club','downtown-denver','five-points','rino','riverfront-park','uptown-north-capitol-hill','washington-park','bonnie-brae','highland-lohi','washington-park-west','baker','whittier','city-park-west'],north:['highland-lohi','sunnyside','berkeley','jefferson-park','arvada','westminster','broomfield','thornton','boulder','louisville','lafayette','superior','erie','longmont','west-highland'],west:['jefferson-park','sloan-lake','edgewater','wheat-ridge','lakewood','golden','arvada','ken-caryl','littleton','west-highland'],south:['belcaro','bonnie-brae','cory-merrill','observatory-park','platt-park','university-hills','university-park','virginia-village','southmoor-park','washington-park','englewood','cherry-hills-village','littleton','ken-caryl','centennial','greenwood-village','lone-tree','highlands-ranch','castle-rock','parker','washington-park-west','wellshire','baker','university','washington-virginia-vale'],east:['central-park','hale','hilltop','lowry','montclair','north-park-hill','south-park-hill','aurora','city-park','whittier','city-park-west','washington-virginia-vale']};
+const inArea=(p,ar)=>{if(!ar||!ar.length||ar.includes('any'))return true;return ar.some(k=>k==='mtn'?p.section==='mountains':(AREA[k]||[]).includes(p.id))};
 const track=(path,ev)=>{try{if(window.goatcounter?.count)window.goatcounter.count({path:path,title:path,event:!!ev})}catch(e){}};
 function scorePlaces(a){
   const b=+a.budget||0,life=a.life||[];
-  return G.profiles.map(p=>{
+  return G.profiles.filter(p=>inArea(p,a.area)).map(p=>{
     const z=QZ.places[p.id];if(!z)return null;let s=0;const why=[];
-    if(b){const [lo,hi]=z.price;if(b>=lo&&b<=hi){s+=3;why.push('Fits your price range')}else if(b===lo-1||b===hi+1)s+=1;else s-=3}
+    if(b){const [lo,hi]=z.price;if(b>=lo&&b<=hi){s+=3+1/(hi-lo+1);why.push('Fits your price range')}else if(b===lo-1||b===hi+1)s+=1;else s-=3}
     if(a.home==='mtn'){s+=p.section==='mountains'?5:-4}
     else if(a.home&&z.tags.includes(a.home)){s+=2;why.push(TAGTXT[a.home])}
     if(a.home&&a.home!=='mtn'&&p.section==='mountains')s-=2;
     if(a.move==='second'){s+=p.section==='mountains'?3:-1}
     life.forEach(t=>{if(z.tags.includes(t)){s+=2;why.push(TAGTXT[t])}});
+    if((a.eat||[]).length&&DN&&p.section!=='mountains'){const L=eatList(p.id),fw=[];a.eat.forEach(c=>{const r=L.find(x=>EATCAT[c]&&EATCAT[c].test(x.t));if(r){s+=r.at?1:2;fw.push(r.n+(r.at?' close by':' in the neighborhood'))}});if(fw.length)why.splice(why[0]==='Fits your price range'?1:0,0,fw[0])}
     return {p,s,why:[...new Set(why)].slice(0,3)};
   }).filter(Boolean).sort((x,y)=>y.s-x.s||x.p.name.localeCompare(y.p.name));
 }
@@ -636,41 +742,41 @@ function quizView(){
   return `<section class="band"><div class="wrap" style="max-width:760px">
   <div class="crumb"><a href="#home">Guide</a> / Find my match</div>
   <div class="qprog" aria-hidden="true"><span style="width:${Math.round(quiz.step/QS.length*100)}%"></span></div>
-  <p class="small muted" style="margin:14px 0 4px">Question ${quiz.step+1} of ${QS.length}</p>
+  <div class="qtop" style="margin:14px 0 4px"><p class="small muted" style="margin:0">Neighborhoods · Question ${quiz.step+1} of ${QS.length}</p>${quiz.step?'<button class="qreset" data-qagain>Start over</button>':''}</div>
   <h1 style="font-size:clamp(32px,5vw,48px)">${esc(q.t)}</h1>${q.sub?`<p class="muted" style="margin:8px 0 0">${esc(q.sub)}</p>`:''}
   <div class="qopts" role="group" aria-label="${esc(q.t)}">${q.o.map(o=>`<button class="qopt${sel.includes(o[0])?' on':''}" data-qopt="${o[0]}" aria-pressed="${sel.includes(o[0])}">${esc(o[1])}</button>`).join('')}</div>
   <div class="btns" style="margin-top:22px">${quiz.step?'<button class="btn ghost sm" data-qback>Back</button>':''}${q.multi?`<button class="btn sm" data-qnext${(cur||[]).length?'':' disabled'}>${quiz.step===QS.length-1?'See my matches':'Next'}</button>`:''}</div>
   </div></section>`;
 }
 function quizResults(){
-  const all=scorePlaces(quiz.a),N=quiz.more?6:3,top=all.slice(0,N);
-  const ans=QS.map(q=>q.multi?(quiz.a.life||[]).map(v=>QLAB['life:'+v]).join(', '):QLAB[q.k+':'+quiz.a[q.k]]).filter(Boolean);
+  const all=scorePlaces(quiz.a),N=unlocked?6:3,top=all.slice(0,N);
+  const ans=QS.map(q=>q.multi?(quiz.a[q.k]||[]).map(v=>QLAB[q.k+':'+v]).join(', '):QLAB[q.k+':'+quiz.a[q.k]]).filter(Boolean);
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / Find my match</div>
-  <h1>Your top Colorado matches</h1><p class="lede">Based on what you told me, these are the ${N===6?'six':'three'} places I’d show you first.</p>
+  <h1>Your top Colorado matches</h1><p class="lede">${top.length?`Based on what you told me, these are the ${top.length===6?'six':top.length===3?'three':top.length} places that fit you best.`:'Nothing fits all of that yet. Try another area or price range.'}</p>
+  <div class="btns" style="margin:4px 0 18px"><button class="btn ghost sm" data-qareas>Look at different areas</button><button class="btn ghost sm" data-qagain>Retake the quiz</button></div>
   <div class="grid">${top.map((r,i)=>`<a class="card" href="#p-${r.p.id}"><div class="ph"><img src="img/n/${r.p.id}-s.jpg" alt="" loading="lazy"></div><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.p.name)}</h3><p class="muted" style="font-size:15px">${esc(intro(r.p))}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div></a>`).join('')}</div>
-  ${!quiz.more&&all.length>3?'<div class="btns" style="margin-top:18px"><button class="btn ghost sm" data-qmore>Show me three more</button></div>':''}
-  <div class="panel" style="margin-top:28px;border-color:var(--coral)"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><h3 style="margin:0 0 6px">Want me to take it from here?</h3><p style="margin:0">Send me your matches and I’ll reply with homes in these areas, today’s prices and the blocks I’d walk first.</p>
-  <div class="btns" style="margin-top:14px"><button class="btn sm" data-lead="quiz">Send my matches to Nick</button><button class="btn ghost sm" data-qsave>Save ${N===6?'these six':'all three'} to my shortlist</button><button class="btn ghost sm" data-qagain>Start over</button></div></div></div></div>
+  ${!unlocked&&all.length>3?gateMore('Three more matches'):''}
+  <div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qsave>Save ${top.length===6?'these six':'these'} to my shortlist</button></div>
   <p class="small muted" style="margin-top:18px">Your answers: ${ans.map(esc).join(' · ')}. ${esc(QZ.note||'')}</p>
   </div></section>`;
 }
 function leadModal(source){
-  const ctx={quiz:['Send my matches to Nick','I’ll reply with homes in your top areas and today’s prices.'],shortlist:['Send my shortlist to Nick','I’ll reply with homes in these places and what to see first.'],code:['Get your free code','Working with me? I’ll send your free code for the full guide.'],unlock:['Unlock the full guide free','Enter your name and email and the full guide opens right away. I’ll send a short welcome note, never spam.'],contact:['Send Nick a note','Tell me what you’re looking for and I’ll get back to you personally.']}[source]||['Send Nick a note',''];
+  const ctx={deeper:['Go deeper with Nick','Tell Nick what you’re weighing and he’ll reply with the real story on '+(window._leadPlace||'this place')+'.'],quiz:['Send my matches to Nick','I’ll reply with homes in your top areas and today’s prices.'],shortlist:['Send my shortlist to Nick','I’ll reply with homes in these places and what to see first.'],code:['Get your free code','Working with me? I’ll send your free code for the full guide.'],unlock:['Unlock the full guide free','Enter your name and email and the full guide opens right away. I’ll send a short welcome note, never spam.'],contact:['Send Nick a note','Tell Nick what you’re looking for and he’ll get back to you personally.']}[source]||['Send Nick a note',''];
   const me=store.get('ng-me',{});const svc=!!(CFG.leadEndpoint&&CFG.leadKey);
   const o=document.createElement('div');o.className='lmodal';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-label',ctx[0]);
   o.innerHTML=`<form class="lbox" novalidate><button type="button" class="lx" aria-label="Close">×</button>
-  <div class="byline"><img class="av" src="img/nick-sq.jpg" alt="" style="width:52px;height:52px"><h3 style="margin:0">${esc(ctx[0])}</h3></div>
+  <div class="byline"><img class="av" src="img/agent.jpg" alt="" style="width:52px;height:52px"><h3 style="margin:0">${esc(ctx[0])}</h3></div>
   <p class="muted" style="margin:10px 0 16px">${esc(ctx[1])}</p>
   <label>Name<input name="name" autocomplete="name" required value="${esc(me.name||'')}"></label>
   <label>Email <span class="small muted">${svc?'or phone below':'optional'}</span><input name="email" type="email" autocomplete="email" value="${esc(me.email||'')}"></label>
   <label>Phone <span class="small muted">${svc?'or email above':'optional'}</span><input name="phone" type="tel" autocomplete="tel" value="${esc(me.phone||'')}"></label>
   ${source==='unlock'?'':`
-  <label>When are you hoping to move?<select name="when">${[['','Choose one'],...QS[4].o].map(x=>`<option value="${x[0]}"${(me.when||quiz.a.when)===x[0]?' selected':''}>${esc(x[1])}</option>`).join('')}</select></label>
-  <label>Anything I should know? <span class="small muted">optional</span><textarea name="msg" rows="3"></textarea></label>`}
+  <label>When are you hoping to move?<select name="when">${[['','Choose one'],...QS.find(q=>q.k==='when').o].map(x=>`<option value="${x[0]}"${(me.when||quiz.a.when)===x[0]?' selected':''}>${esc(x[1])}</option>`).join('')}</select></label>
+  <label>Anything Nick should know? <span class="small muted">optional</span><textarea name="msg" rows="3"></textarea></label>`}
   <p class="small muted" style="margin:10px 0 0">By sending, you agree Nick Bruce may reply by email, phone or text message about Colorado real estate. Consent isn’t a condition of any purchase. Msg &amp; data rates may apply. Reply STOP to any text to opt out. <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></p>
   <p class="lerr small" role="alert"></p>
-  ${svc?`<button class="btn" type="submit" style="width:100%;margin-top:6px">${source==='unlock'?'Unlock the full guide':'Send to Nick'}</button>`:`<div class="btns" style="margin-top:6px"><button class="btn" type="submit" data-via="email" style="flex:1">Email Nick</button><button class="btn ghost" type="submit" data-via="text" style="flex:1">Text Nick</button></div><p class="small muted" style="margin:8px 0 0">No email? Tap Text Nick and your message opens in Messages, ready to send.</p>`}</form>`;
+  ${svc?`<div class="btns" style="margin-top:6px"><button class="btn" type="submit" style="flex:1">${source==='unlock'?'Unlock the full guide':'Send to Nick'}</button><button class="btn ghost" type="submit" data-via="text" style="flex:1">Text Nick instead</button></div><p class="small muted" style="margin:8px 0 0">No email? Add just your phone number, or tap Text Nick to send it from Messages.</p>`:`<div class="btns" style="margin-top:6px"><button class="btn" type="submit" data-via="email" style="flex:1">Email Nick</button><button class="btn ghost" type="submit" data-via="text" style="flex:1">Text Nick</button></div><p class="small muted" style="margin:8px 0 0">No email? Tap Text Nick and your message opens in Messages, ready to send.</p>`}</form>`;
   const close=()=>{o.remove();document.removeEventListener('keydown',k)};const k=e=>{if(e.key==='Escape')close()};
   document.addEventListener('keydown',k);o.addEventListener('click',e=>{if(e.target===o||e.target.closest('.lx'))close()});
   o.querySelector('form').onsubmit=async e=>{
@@ -683,16 +789,16 @@ function leadModal(source){
     store.set('ng-me',{name:d.name,email:d.email,phone:d.phone||me.phone||'',when:d.when||me.when||''});
     const ok=await sendLead(source,d,via);
     if(source==='unlock'){unlocked=true;store.set('ng-unlocked',true);track('lead-unlock',1);close();toast('Full guide unlocked. Enjoy!');route();return}
-    if(ok){track('lead-'+source,1);o.querySelector('form').innerHTML=`<div style="text-align:center;padding:18px 6px"><img class="av" src="img/nick-sq.jpg" alt="" style="width:72px;height:72px"><h3 style="margin:14px 0 6px">Got it, thank you!</h3><p class="muted" style="margin:0 0 18px">I’ll be in touch soon, usually the same day. Talk soon!</p><p class="sig" style="margin:0 0 16px">Nick Bruce</p><button type="button" class="btn sm lx2">Back to the guide</button></div>`;o.querySelector('.lx2').onclick=close}
+    if(ok){track('lead-'+source,1);o.querySelector('form').innerHTML=`<div style="text-align:center;padding:18px 6px"><img class="av" src="img/agent.jpg" alt="" style="width:72px;height:72px"><h3 style="margin:14px 0 6px">Got it, thank you!</h3><p class="muted" style="margin:0 0 18px">Nick will be in touch soon, usually the same day.</p><p class="sig" style="margin:0 0 16px">Nick Bruce</p><button type="button" class="btn sm lx2">Back to the guide</button></div>`;o.querySelector('.lx2').onclick=close}
     else{btn.disabled=false;btn.textContent=btxt;err.textContent='That didn’t go through. Check your connection and try again, or call 720.829.8938.'}
   };
   document.body.appendChild(o);setTimeout(()=>o.querySelector('input')?.focus(),50);
 }
 async function sendLead(source,d,via){
   const list=saved.map(i=>P(i)?.name).filter(Boolean);
-  const matches=quiz.step>=QS.length?scorePlaces(quiz.a).slice(0,quiz.more?6:3).map(r=>r.p.name):[];
+  const matches=quiz.step>=QS.length?scorePlaces(quiz.a).slice(0,unlocked?6:3).map(r=>r.p.name):[];
   const ans=Object.entries(quiz.a).map(([k,v])=>Array.isArray(v)?v.map(x=>QLAB[k+':'+x]).join(', '):QLAB[k+':'+v]).join(' | ');
-  const label={quiz:'Quiz matches',shortlist:'Shortlist',code:'Free code request',unlock:'Website guide unlock',contact:'Note'}[source]||source;
+  const label={deeper:'Go deeper: '+(window._leadPlace||''),quiz:'Quiz matches',shortlist:'Shortlist',code:'Free code request',unlock:'Website guide unlock',contact:'Note'}[source]||source;
   const body={subject:`New guide lead: ${d.name} (${label})`,from_name:'Nick Curates Colorado Guide',name:d.name,email:d.email,phone:d.phone||'',move_timeline:QLAB['when:'+(d.when||'')]||'',message:d.msg||'',source:label,device:native()?'iPhone/iPad app':'Website',top_matches:matches.join(', '),shortlist:list.join(', '),quiz_answers:ans,botcheck:''};
   if(CFG.leadEndpoint&&CFG.leadKey){
     try{const r=await fetch(CFG.leadEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:CFG.leadKey,...body})});const j=await r.json().catch(()=>({}));if(r.ok&&j.success!==false)return true}catch(e){}
@@ -723,10 +829,10 @@ function loadAnalytics(){
 /* ===== Settings: app icon choice (iOS app only) ===== */
 const AppIconP=()=>window.Capacitor?.Plugins?.AppIcon||(window.Capacitor?.registerPlugin?window.Capacitor.registerPlugin('AppIcon'):null);
 function settingsView(){
-  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><h1>Settings</h1>
+  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><h1>Settings</h1><p class="small muted" style="margin:6px 0 0">Nick Curates: Colorado Guide · Version ${APP_VERSION}</p>
   ${native()?`<div class="panel" style="margin-top:22px"><h4>App icon</h4><p class="muted" style="margin:0 0 14px">Choose the look you like on your home screen.</p>
-  <div class="iconpick" id="iconpick"><button data-icon="" aria-pressed="false"><img src="icons/icon-180.png" alt=""><span>Ivory</span></button><button data-icon="AppIcon-Navy" aria-pressed="false"><img src="icons/icon-navy-180.png" alt=""><span>Navy</span></button></div></div>`:'<p class="muted">Settings for the app live here. On the website there’s nothing to change.</p>'}
-  <div id="alerts"></div>${native()?`<div class="panel" style="margin-top:22px"><h4>Full guide</h4><p class="muted" style="margin:0 0 12px">${unlocked?'Unlocked on this device. Thank you!':'Bought it on another device? Restore it here.'}</p><div class="btns"><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button></div></div>`:''}<p class="small" style="margin-top:22px"><a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html#fair-housing">Equal Housing Opportunity</a></p></div></section>`;
+  <div class="iconpick" id="iconpick"><button data-icon="" aria-pressed="false"><img src="icons/icon-180.png" alt=""><span>Ivory</span></button><button data-icon="AppIcon-Navy" aria-pressed="false"><img src="icons/icon-navy-180.png" alt=""><span>Navy</span></button></div></div>`:'<p class="muted">App settings live in the iPhone app.</p>'}
+  <div class="panel" style="margin-top:22px"><h4>Quizzes</h4><p class="muted" style="margin:0 0 12px">Clear every quiz answer and start fresh.</p><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div><div id="alerts"></div>${native()?`<div class="panel" style="margin-top:22px"><h4>Full guide</h4><p class="muted" style="margin:0 0 12px">${unlocked?'Unlocked on this device. Thank you!':'Bought it on another device? Restore it here.'}</p><div class="btns"><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button></div></div>`:''}<p class="small" style="margin-top:22px"><a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html#fair-housing">Equal Housing Opportunity</a></p></div></section>`;
 }
 async function markIcon(){
   const P=AppIconP(),box=$('#iconpick');if(!P||!box)return;
@@ -735,29 +841,29 @@ async function markIcon(){
 }
 
 /* ===== Lifestyle matchers: ski, trails, restaurants, lounges ===== */
-let MX={order:[]};
-const MXICON={ski:'❄',trails:'⛰',eat:'🍽',lounge:'🍸'};
+let MX={order:[]},DN={places:{},towns:{},runs:{}},LC={},ST={cities:[]};
+let CN=null;const MXICON={ski:'❄',trails:'⛰',eat:'🍽',show:'♪',coffee:'☕',lounge:'🍸',golf:'⛳'};
 let mstate=store.get('ng-mx',{});
 function mxScore(m,a){
   return m.items.map(it=>{
-    let s=0;const why=[];let out=false;
+    let s=0;const why=[];let out=false,miss=false;
     m.questions.forEach(q=>{
       const v=a[q.k];if(v==null||v==='any'||v==='anyfood')return;
       const lab=(val)=>{const o=q.o.find(x=>x[0]===val);return o&&o[2]};
       if(q.type==='ord'){const r=it.ord&&it.ord[q.k];if(!r)return;const n=+v,[lo,hi]=r;
         if(q.mode==='max'){if(lo<=n){s+=q.w;why.push(lab(String(lo)))}else s-=q.w*(lo-n)*1.5}
-        else{if(n>=lo&&n<=hi){s+=q.w;why.push(lab(v))}else if(n===lo-1||n===hi+1)s+=q.w*(q.near??.3);else s-=q.w}}
-      else if(q.type==='multi'){(Array.isArray(v)?v:[]).forEach(t=>{if(t==='anyfood')return;if(it.tags.includes(t)){s+=q.w;why.push(lab(t))}})}
-      else{if(it.tags.includes(v)){s+=q.w;if(lab(v))why.push(lab(v))}else if(q.req)out=true}
+        else{if(n>=lo&&n<=hi){s+=q.w;why.push(lab(v))}else if(n===lo-1||n===hi+1)s+=q.w*(q.near??.3);else{s-=q.w;if(q.hard&&Math.min(Math.abs(n-lo),Math.abs(n-hi))>=q.hard)out=true}}}
+      else if(q.type==='multi'){let hit=0;const arr=(Array.isArray(v)?v:[]).filter(t=>t!=='anyfood'),mu=arr.filter(t=>(q.must||[]).includes(t)),rest=arr.filter(t=>!mu.includes(t));mu.forEach(t=>{if(it.tags.includes(t)){s+=q.w;why.push(lab(t))}else miss=true});rest.forEach(t=>{if(it.tags.includes(t)){if(!q.nostack||!hit)s+=q.w;hit++;why.push(lab(t))}});if(q.reqany&&!mu.length&&rest.length&&!hit)miss=true}
+      else{const hit=String(v).split('+').find(t=>it.tags.includes(t));if(hit){s+=q.w;const L=lab(hit)||lab(v);if(L)why.push(L)}else if(q.req)out=true}
     });
-    return out?null:{it,s,why:[...new Set(why.filter(Boolean))].slice(0,3)};
-  }).filter(Boolean).sort((x,y)=>y.s-x.s||x.it.name.localeCompare(y.it.name));
+    const MB={'Two MICHELIN Stars':3,'One MICHELIN Star':2.5,'Bib Gourmand':1.5,'MICHELIN Recommended':1};if(it.mich)s+=MB[it.mich]||0;if(it.top)s+=1.5;
+    return out?null:{it,s,miss,why:[...new Set(why.filter(Boolean))].slice(0,3)};
+  }).filter(Boolean).sort((x,y)=>(x.miss-y.miss)||y.s-x.s||x.it.name.localeCompare(y.it.name)).filter((r,i,a)=>!r.miss||a.filter(z=>!z.miss).length<3);
 }
 function matchHub(){
-  const PH={quiz:['img/film/homes.jpg','var(--gold)','Neighborhoods'],ski:['img/film/ski.jpg','var(--glacier)','Ski & snowboard'],trails:['img/film/trails.jpg','var(--pine)','Trails'],eat:['img/film/eat.jpg','var(--coral)','Restaurants'],lounge:['img/film/lounge.jpg','var(--plum)','Lounges']};
-  const cards=[{k:'quiz',p:'quiz',t:'Find my neighborhood',d:'Five questions, three Colorado neighborhoods I’d show you first.',ic:'⌂'},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,ic:MXICON[k]||'★'}))];
-  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, personal picks. Choose what you’re looking for.</p>
-  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async"><span class="tag">${PH[c.p][2]}</span><h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div></div></section>`;
+  const PH=MXPH,done=mxDone,cards=mxCards();
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, picks that fit you. Choose what you’re looking for.</p>
+  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async">${done(c)?'<span class="tag"><span class="mxdone" style="margin:0">Your results</span></span>':''}<h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div><div class="mxhub" style="margin-top:22px"><a class="mxcard ph" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><h3>My Colorado log <span data-logcnt>${Object.keys(MYLOG).length?'('+Object.keys(MYLOG).length+')':''}</span></h3><p>Runs you’ve ridden, trails you’ve done, courses you’ve played. Share your season with friends.</p><span class="mxgo">Open my log →</span></a><a class="mxcard ph" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><h3>Ski & ride maps</h3><p>Painted trail maps for 17 mountains. They open instantly on the chairlift, even with no signal.</p><span class="mxgo">Open the maps →</span></a></div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
 }
 function matchView(k){
   const m=MX[k];if(!m)return matchHub();
@@ -767,36 +873,348 @@ function matchView(k){
   return `<section class="band"><div class="wrap" style="max-width:760px">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
   <div class="qprog" aria-hidden="true"><span style="width:${Math.round(st.step/m.questions.length*100)}%"></span></div>
-  <p class="small muted" style="margin:14px 0 4px">${esc(m.title)} · Question ${st.step+1} of ${m.questions.length}</p>
+  <div class="qtop" style="margin:14px 0 4px"><p class="small muted" style="margin:0">${esc(m.title)} · Question ${st.step+1} of ${m.questions.length}</p>${st.step?`<button class="qreset" data-mxagain="${k}">Start over</button>`:''}</div>
   <h1 style="font-size:clamp(32px,5vw,48px)">${esc(q.t)}</h1>${q.sub?`<p class="muted" style="margin:8px 0 0">${esc(q.sub)}</p>`:''}
   <div class="qopts" role="group" aria-label="${esc(q.t)}">${q.o.map(o=>`<button class="qopt${sel.includes(o[0])?' on':''}" data-mxopt="${o[0]}" data-mx="${k}" aria-pressed="${sel.includes(o[0])}">${esc(o[1])}</button>`).join('')}</div>
   <div class="btns" style="margin-top:22px">${st.step?`<button class="btn ghost sm" data-mxback="${k}">Back</button>`:''}${q.type==='multi'?`<button class="btn sm" data-mxnext="${k}"${(cur||[]).length?'':' disabled'}>${st.step===m.questions.length-1?'See my matches':'Next'}</button>`:''}</div>
   </div></section>`;
 }
+function coffeeTools(m){return `<div class="panel" style="margin-top:24px"><h3 style="margin:0 0 6px">Search every coffee pick</h3><p class="muted" style="margin:0 0 12px">Type a shop name or a neighborhood.</p><input id="cfq" class="search" type="search" placeholder="Try Huckleberry or Cherry Creek" autocomplete="off" aria-label="Search coffee shops" style="width:100%"><div id="cfres" style="margin-top:12px"></div><div class="btns" style="margin-top:14px"><a class="btn sm" href="https://maps.apple.com/?q=coffee" target="_blank" rel="noopener" data-trk="coffee-near-me">Coffee near me</a></div><p class="small muted" style="margin:8px 0 0">Opens Apple Maps to show coffee shops around you. The guide never sees your location.</p></div>`}
+function coffeeSearch(q){const m=MX.coffee,box=document.getElementById('cfres');if(!m||!box)return;q=q.trim().toLowerCase();if(q.length<2){box.innerHTML='';return}
+  const hits=m.items.filter(it=>(it.name+' '+it.area+' '+it.note).toLowerCase().includes(q));const show=unlocked?hits:hits.slice(0,3);
+  const dir=it=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' '+it.area+' coffee')}`;
+  box.innerHTML=hits.length?show.map(it=>`<div style="padding:12px 0;border-top:1px solid var(--line)"><strong>${esc(it.name)}</strong><br><span class="small muted">${esc(it.area)}</span><p style="margin:6px 0 8px">${esc(it.note)}</p><a class="btn ghost sm" href="${dir(it)}" target="_blank" rel="noopener">Directions</a></div>`).join('')+(!unlocked&&hits.length>3?`<p class="small muted" style="margin:10px 0 0">Showing 3 of ${hits.length}. The full guide shows every pick.</p>`:''):'<p class="muted" style="margin:0">No match in these picks yet. Try “Coffee near me” to see what’s around you.</p>'}
+document.addEventListener('input',e=>{if(e.target&&e.target.id==='cfq')coffeeSearch(e.target.value)});
 function matchResults(k){
-  const m=MX[k],st=mstate[k],nat=native(),open=unlocked,all=mxScore(m,st.a),N=open&&st.more?6:3,top=all.slice(0,N);
+  const m=MX[k],st=mstate[k],nat=native(),open=unlocked,all=mxScore(m,st.a),N=open?6:3,top=all.slice(0,N);
   const maps=it=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' '+it.area+' '+(m.mapq||''))}`;
-  const card=(r,i)=>{const lock=!open&&i>0;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p><p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">Website</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Map</a></div>`}</div>`};
-  const gate=!open&&top.length>1?`<div class="panel" style="margin-top:18px;text-align:center"><h3 style="margin:0 0 6px">See all your matches</h3><p class="muted" style="margin:0 0 12px">Your other picks, plus three more, are part of the full guide.</p><div class="btns" style="justify-content:center">${nat?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div></div>`:'';
+  const card=(r,i)=>{const lock=false;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p>${r.it.mich?`<p class="mich" style="margin:0 0 8px"><span>${esc(r.it.mich)}</span></p>`:''}<p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${k==='ski'?skiBtns(r.it):`${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">${k==='show'?'See who’s playing':'Website'}</a>`:''}${k==='trails'&&m.cotrex?`<a class="btn ghost sm" href="${esc(m.cotrex)}" target="_blank" rel="noopener">Trail map</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Directions</a>`}</div>${k==='trails'?`<div style="margin-top:10px">${logBtns('trails',r.it.id,r.it.name)}</div>`:''}${k==='golf'?`<div style="margin-top:10px">${logBtns('golf',r.it.place,r.it.name)}</div>`:''}${k==='ski'?zoneList(r.it,st.a):''}${k==='show'?showExtras(r.it):''}<div class="runbox" id="rb-${r.it.id}"></div>`}</div>`};
+  const gate=!open&&all.length>3?gateMore('Three more picks'):'';
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
-  <h1>Your ${esc(m.emoji.toLowerCase())} matches</h1><p class="lede">${top.length?'Here’s where I’d point you first.':'Nothing fits all of that. Try loosening one answer.'}</p>
-  <div class="grid">${top.map(card).join('')}</div>${open&&!st.more&&all.length>3?`<div class="btns" style="margin-top:18px"><button class="btn ghost sm" data-mxmore="${k}">Show me three more</button></div>`:''}${gate}
-  <div class="panel" style="margin-top:24px"><div class="byline" style="align-items:flex-start"><img class="av" src="img/nick-sq.jpg" alt="Nick Bruce"><div><p style="margin:0">${esc(m.cta)}</p>
-  <div class="btns" style="margin-top:12px"><button class="btn sm" data-lead="contact">Send Nick a note</button><a class="btn ghost sm" href="#match">Try another match</a><button class="btn ghost sm" data-mxagain="${k}">Start over</button></div></div></div></div>
+  ${k==='show'?'<img class="hero-ph" src="img/film/show-wide.jpg" alt="Hands making a heart shape at a concert" decoding="async">':''}${k==='coffee'?'<video class="hero-ph" autoplay muted loop playsinline preload="auto" poster="img/film/coffee-pour.jpg" aria-hidden="true"><source src="img/film/coffee-pour.mp4" type="video/mp4"></video>':''}<h1>${k==='show'?'Your concert matches':`Your ${esc(m.res||m.emoji.toLowerCase())} matches`}</h1><p class="lede">${top.length?'Your best fits, ranked.':'Nothing fits all of that. Try loosening one answer.'}</p><div class="btns" style="margin:4px 0 18px"><button class="btn ghost sm" data-mxagain="${k}">Retake this quiz</button></div>
+  ${k==='show'?showTabs(st):''}${k==='show'&&st.tab==='month'?showMonth(m,st,all):`<div class="grid">${top.map(card).join('')}</div>${gate}`}${k==='ski'?liftBand()+runPicker(st.a):''}${k==='coffee'?coffeeTools(m):''}
+  <div class="panel" style="margin-top:24px"><p style="margin:0">${esc(m.cta)}</p>
+  <div class="btns" style="margin-top:12px"><a class="btn ghost sm" href="#match">Try another match</a></div></div>
   <p class="small muted" style="margin-top:16px">${esc(m.note)}</p></div></section>`;
 }
 
+/* ===== Find my show (1.1) ===== */
+const shToday=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const shDate=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd)};
+const shFmt=d=>shDate(d).toLocaleDateString('en-US',{month:'short',day:'numeric'});
+function showExtras(it){
+  const E=MX.eat&&MX.eat.items.find(x=>x.id===it.eat),B=MX.lounge&&MX.lounge.items.find(x=>x.id===it.bar),pl=it.place&&P(it.place);
+  const dir=x=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.name+' '+x.area)}`;
+  return `${it.season?`<p class="small muted" style="margin:10px 0 0">${esc(it.season)}</p>`:''}${E||B||pl?`<div class="night"><h4>Make a night of it</h4>${E?`<p><span>Dinner before</span><a href="${dir(E)}" target="_blank" rel="noopener">${esc(E.name)}</a></p>`:''}${B?`<p><span>Drinks after</span><a href="${dir(B)}" target="_blank" rel="noopener">${esc(B.name)}</a></p>`:''}${pl?`<a class="nlink" href="#p-${pl.id}">Love this area? See ${esc(pl.name)} →</a>`:''}</div>`:''}`;
+}
+function showTabs(st){const mo=st.tab==='month';return `<div class="tabs shtabs" role="tablist"><button role="tab" aria-selected="${!mo}" class="${mo?'':'on'}" data-shtab="venues">Your venues</button><button role="tab" aria-selected="${mo}" class="${mo?'on':''}" data-shtab="month">This month</button></div>`}
+function showMonth(m,st,all){
+  const t=shToday(),now=new Date(),mi=st.mon||0,d0=new Date(now.getFullYear(),now.getMonth()+mi,1),ym=d0.getFullYear()+'-'+String(d0.getMonth()+1).padStart(2,'0');
+  const mn=i=>new Date(now.getFullYear(),now.getMonth()+i,1).toLocaleString('en-US',{month:'long'});
+  const V={};m.items.forEach(v=>V[v.id]=v);
+  const a=st.a,picks=Array.isArray(a.sound)?a.sound:[],city=a.city&&a.city!=='any'?String(a.city).split('+'):null,room=a.room&&a.room!=='any'?a.room:null;
+  const fit=new Set(all.filter(r=>!r.miss).slice(0,6).map(r=>r.it.id));
+  const lab=g=>{const o=m.questions.find(q=>q.k==='sound').o.find(x=>x[0]===g);return o?o[2]:g};
+  const inM=x=>{const e=x.end||x.d;return e>=t&&x.d.slice(0,7)<=ym&&e.slice(0,7)>=ym};
+  const okPlace=x=>(!city||city.some(c=>V[x.v].tags.includes(c)))&&(!room||V[x.v].tags.includes(room));
+  const list=((CN&&CN.shows)||[]).filter(x=>V[x.v]&&inM(x));
+  const mine=list.filter(x=>okPlace(x)&&(!picks.length||x.g.some(g=>picks.includes(g))));
+  const rows=(mine.length?mine:list.filter(okPlace)).map(x=>{const first=x.d<t?t:x.d;return {x,first:first.slice(0,7)<ym?ym+'-01':first}}).sort((p,q)=>p.first.localeCompare(q.first)||(fit.has(q.x.v)-fit.has(p.x.v)));
+  const row=({x,first})=>{const v=V[x.v],dd=shDate(first),many=x.end&&x.end!==x.d;
+    return `<div class="shrow"><div class="shdate"><b>${dd.getDate()}</b><span>${dd.toLocaleString('en-US',{month:'short'})}</span></div><div class="shbody"><h3>${esc(x.a)}</h3><p class="small muted" style="margin:0 0 6px">${esc(v.name)}${many?` · ${shFmt(x.d)} to ${shFmt(x.end)}`:''}</p><div class="meta"><span>${v.tags.includes('outdoor')?'Outdoors':'Indoors'}</span>${x.g.map(g=>`<span>${esc(lab(g))}</span>`).join('')}${fit.has(x.v)?'<span class="hot">Your venue</span>':''}</div>${x.note?`<p class="small muted" style="margin:6px 0 0">${esc(x.note)}</p>`:''}</div>${v.url?`<a class="btn ghost sm" href="${esc(v.url)}" target="_blank" rel="noopener" data-trk="show-tickets">Tickets</a>`:''}</div>`};
+  const msg=!rows.length?'A quiet month for these picks. Each new month is added before it starts, so check back soon.':mine.length?`${mine.length} ${mine.length===1?'show fits':'shows fit'} your answers in ${mn(mi)}.`:`Nothing in ${mn(mi)} matches every answer, so here’s everything playing where you’re headed.`;
+  return `<div class="chips" role="group" aria-label="Month"><button class="chip${mi===0?' on':''}" data-shmon="0" aria-pressed="${mi===0}">${mn(0)}</button><button class="chip${mi===1?' on':''}" data-shmon="1" aria-pressed="${mi===1}">${mn(1)}</button></div><p class="muted" style="margin:0 0 6px">${msg}</p><div class="shlist">${rows.map(row).join('')}</div>${CN&&CN.updated?`<p class="small muted" style="margin-top:14px">Updated ${esc(nice(CN.updated))}. Dates and lineups can change, so tap Tickets to confirm.</p>`:''}`;
+}
+document.addEventListener('click',e=>{const tb=e.target.closest('[data-shtab]');if(tb){mstate.show=mstate.show||{step:0,a:{}};mstate.show.tab=tb.dataset.shtab;store.set('ng-mx',mstate);app.innerHTML=matchView('show');return}
+  const mb=e.target.closest('[data-shmon]');if(mb){mstate.show.mon=+mb.dataset.shmon;mstate.show.tab='month';store.set('ng-mx',mstate);app.innerHTML=matchView('show')}});
+
+/* ===== Dining, area facts, après and ski runs (1.1) ===== */
+const LVL={1:['Green','lv1'],2:['Blue','lv2'],3:['Black','lv3'],4:['Double black','lv4']};
+const STY={groom:'Groomers',bumps:'Bumps',trees:'Trees',bowl:'Bowls',steep:'Steeps',park:'Park',views:'Views',long:'Long cruiser'};
+function rankRuns(id,a){
+  const runs=(DN.runs&&DN.runs[id])||[];const n=+(a&&a.level)||2,sty=(a&&a.style)||[];
+  return runs.map(r=>{const d=r.l-n;let s=d===0?6:d===-1?3:d===1?1:d<-1?-1-(-d):-12;sty.forEach(t=>{if((r.s||[]).includes(t))s+=2});return {r,s}})
+   .sort((x,y)=>y.s-x.s||x.r.l-y.r.l||x.r.n.localeCompare(y.r.n));
+}
+function runList(id,a){
+  const all=rankRuns(id,a),N=unlocked?6:3,top=all.slice(0,N);
+  if(!top.length)return '';
+  return `<ol class="runl">${top.map((x,i)=>`<li><b>${i+1}. ${esc(x.r.n)}</b><span class="lv ${LVL[x.r.l][1]}">${LVL[x.r.l][0]}</span>${x.r.a?`<span class="small muted"> · ${esc(x.r.a)}</span>`:''}<p class="small" style="margin:4px 0 6px">${esc(x.r.d)}</p>${logBtns('ski',id,x.r.n)}</li>`).join('')}</ol>
+  ${!unlocked&&all.length>3?`<div class="dn"><div class="dnmore"><span class="small">Three more runs, ranked for you, in the full guide.</span>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free</button>`}</div></div>`:''}
+  <p class="small muted" style="margin:8px 0 0">${a&&a.level?'Ranked for how you ride'+((a.style||[]).length?' and what you love':'')+'.':'Take the Mountains quiz in Find my match to rank these for how you ride.'} Trail names and ratings can change, so check the resort’s trail map.</p>`;
+}
+function runPicker(a){
+  const ids=Object.keys(DN.runs||{});if(!ids.length)return '';
+  const name=id=>(MX.ski.items.find(x=>x.id===id)||{}).name||id;
+  return `<div class="panel runpick"><h3 style="margin:0 0 6px">My runs at any resort</h3><p class="muted" style="margin:0 0 12px">Pick a mountain and see its runs ranked for how you ride.</p>
+  <select id="runsel" aria-label="Choose a resort"><option value="">Choose a resort</option>${ids.sort((x,y)=>name(x).localeCompare(name(y))).map(id=>`<option value="${id}">${esc(name(id))}</option>`).join('')}</select><div id="runpickbox"></div></div>`;
+}
+/* ===== My Colorado log: rode it, played it, favorites (1.1) ===== */
+const LOGV={ski:['Rode it','Rode','run','runs','Skiing'],trails:['Did it','Did','trail','trails','Trails, hikes and rides'],golf:['Played it','Played','course','courses','Golf']};
+let MYLOG=store.get('ng-log',{});
+const logKey=(cat,place,name)=>cat+'|'+place+'|'+name;
+function logBtns(cat,place,name){const k=logKey(cat,place,name),e=MYLOG[k]||{},v=LOGV[cat];
+  return `<span class="logb" data-logk="${esc(k)}"><button class="lbtn${e.n?' on':''}" data-logdo="rode" aria-pressed="${!!e.n}">${e.n?'✓ '+v[1]+(e.n>1?' '+e.n+'×':''):v[0]}</button><button class="lbtn lheart${e.f?' on':''}" data-logdo="fav" aria-label="Favorite" aria-pressed="${!!e.f}">${e.f?'♥':'♡'}</button></span>`}
+function logDo(k,what){const [cat,place,...rest]=k.split('|'),name=rest.join('|');const e=MYLOG[k]||{cat,place,name,n:0,f:false};
+  if(what==='rode'){e.n=(e.n||0)+1;e.last=Date.now();track(`log/${cat}/${place}/${name}`,1);logSnack(k,`Added ${name} to your log`)}
+  else{e.f=!e.f;if(e.f){track(`fav/${cat}/${place}/${name}`,1);toast('Saved to your favorites')}}
+  MYLOG[k]=e;store.set('ng-log',MYLOG);document.querySelectorAll(`[data-logk="${CSS.escape(k)}"]`).forEach(x=>x.outerHTML=logBtns(cat,place,name));updLogCnt()}
+function logUndo(k){const e=MYLOG[k];if(!e||!e.n)return false;e.n--;if(!e.n&&!e.f)delete MYLOG[k];store.set('ng-log',MYLOG);
+  const [cat,place,...rest]=k.split('|'),name=rest.join('|');track(`unlog/${cat}/${place}/${name}`,1);document.querySelectorAll(`[data-logk="${CSS.escape(k)}"]`).forEach(x=>x.outerHTML=logBtns(cat,place,name));updLogCnt();if(location.hash==='#mylog')route();return true}
+function logSnack(k,msg){document.querySelectorAll('.logsnack').forEach(x=>x.remove());$('#toast').classList.remove('on');const sn=document.createElement('div');sn.className='logsnack';sn.setAttribute('role','status');
+  sn.innerHTML=`<span class="snk" aria-hidden="true">✓</span><span class="snt">${esc(msg)}<small>Tapped by mistake?</small></span><button data-logundo>Undo</button>`;document.body.appendChild(sn);requestAnimationFrame(()=>sn.classList.add('on'));
+  const t=setTimeout(()=>{sn.classList.remove('on');setTimeout(()=>sn.remove(),250)},6000);
+  sn.querySelector('[data-logundo]').onclick=()=>{clearTimeout(t);sn.remove();if(logUndo(k))toast('Undone')}}
+let _lp=null,_lpFired=false;
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('[data-logdo="rode"].on');if(!b)return;_lpFired=false;const k=b.closest('[data-logk]').dataset.logk;
+  _lp=setTimeout(()=>{_lpFired=true;if(logUndo(k)){toast('Removed one from your log');if(navigator.vibrate)try{navigator.vibrate(20)}catch(x){}}},550)});
+['pointerup','pointercancel','pointerleave'].forEach(ev=>document.addEventListener(ev,()=>{clearTimeout(_lp)},true));
+document.addEventListener('contextmenu',e=>{if(e.target.closest('[data-logdo]'))e.preventDefault()});
+document.addEventListener('click',e=>{if(_lpFired&&e.target.closest('[data-logdo]')){e.stopImmediatePropagation();e.preventDefault();_lpFired=false}},true);
+function placeName(cat,id){if(cat==='ski')return ((MX.ski&&MX.ski.items||[]).find(x=>x.id===id)||{}).name||id;if(cat==='trails')return ((MX.trails&&MX.trails.items||[]).find(x=>x.id===id)||{}).name||id;return P(id)?P(id).name:id}
+function updLogCnt(){const n=Object.keys(MYLOG).length;document.querySelectorAll('[data-logcnt]').forEach(x=>x.textContent=n?`(${n})`:'')}
+function logSummary(){const L=Object.values(MYLOG),by=c=>L.filter(x=>x.cat===c);const out=[];
+  const ski=by('ski'),tr=by('trails'),gf=by('golf');
+  if(ski.length){const mtns=new Set(ski.filter(x=>x.n).map(x=>x.place));const fav=ski.find(x=>x.f);out.push(`Skiing: ${ski.filter(x=>x.n).length} ${ski.filter(x=>x.n).length===1?'run':'runs'} at ${mtns.size} ${mtns.size===1?'mountain':'mountains'}${fav?`. Favorite: ${fav.name} at ${placeName('ski',fav.place)}`:''}`)}
+  if(tr.length){const fav=tr.find(x=>x.f);out.push(`Trails: ${tr.filter(x=>x.n).length} ${tr.filter(x=>x.n).length===1?'trail':'trails'} done${fav?`. Favorite: ${fav.name}`:''}`)}
+  if(gf.length){const fav=gf.find(x=>x.f);out.push(`Golf: ${gf.filter(x=>x.n).length} ${gf.filter(x=>x.n).length===1?'course':'courses'} played${fav?`. Favorite: ${fav.name}`:''}`)}
+  return out}
+async function logShare(){const lines=logSummary();if(!lines.length){toast('Mark a run, trail or course first');return}
+  const text=`My Colorado season on Nick Curates\n${lines.join('\n')}\n\nFind your runs and trails: https://nickcurates.com`;track('log-share',1);
+  try{if(navigator.share){await navigator.share({title:'My Colorado season',text});return}}catch(e){if(e&&e.name==='AbortError')return}
+  const m=document.createElement('div');m.className='liftpop on';m.innerHTML=`<div class="lpcard" style="text-align:left"><h2 style="margin:0 0 10px">Share your season</h2><pre class="logpre">${esc(text)}</pre><div class="btns" style="margin-top:14px"><a class="btn sm" href="sms:?&body=${encodeURIComponent(text)}">Text it</a><button class="btn ghost sm" data-logcopy>Copy</button><button class="btn ghost sm" data-lpclose>Done</button></div></div>`;
+  document.body.appendChild(m);m.addEventListener('click',async e=>{if(e.target===m||e.target.closest('[data-lpclose]'))m.remove();else if(e.target.closest('[data-logcopy]')){try{await navigator.clipboard.writeText(text);toast('Copied. Paste it anywhere.')}catch(err){toast('Copy didn’t work here')}}})}
+function myLogView(){const L=Object.entries(MYLOG);const sect=cat=>{const v=LOGV[cat],it=L.filter(([k,e])=>e.cat===cat).sort((a,b)=>(b[1].f-a[1].f)||(b[1].last||0)-(a[1].last||0));if(!it.length)return '';
+    const groups={};it.forEach(([k,e])=>{(groups[e.place]=groups[e.place]||[]).push([k,e])});
+    return `<div class="panel" style="margin-top:16px"><h2 style="margin:0 0 4px">${v[4]}</h2><p class="small muted" style="margin:0 0 10px">${(()=>{const a=it.filter(x=>x[1].n).length,f=it.filter(x=>x[1].f).length;return `${a} ${a===1?v[2]:v[3]} · ${f} ${f===1?'favorite':'favorites'}`})()}</p>${Object.entries(groups).map(([pl,arr])=>`${cat==='trails'?'':`<h3 style="margin:12px 0 6px">${esc(placeName(cat,pl))}</h3>`}<ul class="logl">${arr.map(([k,e])=>`<li><span>${e.f?'♥ ':''}${esc(e.name)}${e.n?` <span class="small muted">· ${v[1].toLowerCase()} ${e.n}×</span>`:''}</span>${logBtns(cat,pl,e.name)}</li>`).join('')}</ul>`).join('')}</div>`};
+  const body=['ski','trails','golf'].map(sect).join('');
+  return `<section class="band"><div class="wrap" style="max-width:780px"><div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / My Colorado log</div><img class="hero-ph" src="img/hero/my-log.jpg" alt="The Flatirons above Boulder" decoding="async"><h1>My Colorado log</h1><p class="lede">Runs you’ve ridden, trails you’ve done, courses you’ve played, and the ones you love. Share it with friends.</p>
+  <div class="btns" style="margin:0 0 6px"><button class="btn sm" data-logshare>Share my season</button></div>
+  ${body||'<div class="empty">Nothing here yet. Tap <b>Rode it</b> or the heart on any run, trail or golf course and it shows up here.</div>'}
+  <p class="small muted" style="margin-top:16px">Press and hold a check to take it off. Your log stays on this phone. Only anonymous totals are ever counted, never who.</p></div></section>`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-logdo]');if(b){const k=b.closest('[data-logk]').dataset.logk;logDo(k,b.dataset.logdo);if(location.hash==='#mylog')route();return}
+  if(e.target.closest('[data-logshare]')){logShare();return}});
+/* ===== Drawn ski maps from OpenStreetMap (1.1) ===== */
+const SKM={};let SKN=null;
+const SKC={0:'#7a8590',1:'#1f8a3b',2:'#1f5fd1',3:'#111111',4:'#111111'};
+const SKP=new Set(["abasin", "aspen", "beaver", "breck", "cooper", "copper", "crestedbutte", "echo", "eldora", "keystone", "loveland", "monarch", "steamboat", "sunlight", "telluride", "vail", "winterpark"]);
+async function skiMapData(id){if(SKM[id])return SKM[id];if(!SKP.has(id))throw new Error('no painted map yet');
+  if(!SKN){try{SKN=await (native()?fetch('https://nickcurates.com/data/skinames.json',{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}).catch(()=>fetch('data/skinames.json').then(x=>x.json())):fetch('data/skinames.json',{cache:'no-cache'}).then(x=>x.json()))}catch(e){SKN={}}}
+  const d=await fetch('data/skimaps/'+id+'.json').then(x=>x.json());const fix=(SKN&&SKN[id])||{};
+  d.maps.forEach(m=>m.runs.forEach(r=>{if(fix[r[0]]!=null)r[0]=fix[r[0]]}));SKM[id]=d;return d}
+function skiLayer(id,m,hl,mi){
+  const W=m.w,H=m.h,fs=Math.max(18,Math.round(Math.max(W,H)/170)),xe=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const norm=t=>String(t||'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ').trim(),H1=new Set((hl||[]).map(norm));
+  const path=a=>{let d='M'+a[0]+' '+a[1];for(let i=2;i<a.length;i+=2)d+='L'+a[i]+' '+a[i+1];return d};
+  let areas='',lines='',hls='',lifts='',labels='';const best={},tot={};
+  m.runs.forEach(r=>{const [n,dc,isA,gl0,segs]=r,gl=gl0||/glade|trees|woods|forest/i.test(n||''),c=SKC[dc]||SKC[0],on=n&&H1.has(norm(n));
+    segs.forEach(a=>{if(a.length<4)return;
+      if(isA){areas+=`<path d="${path(a)}Z" fill="${c}" fill-opacity="${gl?.12:.07}" stroke="${c}" stroke-opacity=".55" stroke-width="1.2" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>`;return}
+      if(on)hls+=`<path d="${path(a)}" class="hlp"/>`;
+      lines+=`<path d="${path(a)}" stroke="${c}" class="rl${dc===4?' dbl':''}${gl?' gl':''}"/>`;
+      if(n){let L=0,bi=2,bl=0;for(let i=2;i<a.length;i+=2){const l=Math.hypot(a[i]-a[i-2],a[i+1]-a[i-1]);L+=l;if(l>bl){bl=l;bi=i}}
+        tot[n]=(tot[n]||0)+L;
+        if(!best[n]||L>best[n].L)best[n]={gl,L,x:(a[bi]+a[bi-2])/2,y:(a[bi+1]+a[bi-1])/2,ang:Math.atan2(a[bi+1]-a[bi-1],a[bi]-a[bi-2])*180/Math.PI,c,on}}})});
+  const names=Object.keys(best).sort((x,y)=>tot[y]-tot[x]),n1=Math.max(5,Math.round(names.length*.03)),n2=Math.max(14,Math.round(names.length*.2)),top1=new Set(names.slice(0,n1)),top2=new Set(names.slice(n1,n2));
+  names.forEach(n=>{const b=best[n];let ang=b.ang;if(ang>90)ang-=180;if(ang<-90)ang+=180;const cl=b.on?'L0':top1.has(n)?'L1':top2.has(n)?'L1 L1b':'L2';
+    labels+=`<text class="${cl}${b.gl?' tg':''}" x="${b.x.toFixed(0)}" y="${b.y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${b.x.toFixed(0)} ${b.y.toFixed(0)})" fill="${b.c}">${xe(n)}</text>`});
+  m.lifts.forEach(l=>{const [n,t,segs]=l,small=/carpet|rope|platter|tow|j-bar|zip/i.test(t+' '+n);segs.forEach(a=>{if(a.length<4)return;const e=a.length;
+    lifts+=`<path d="${path(a)}" class="lf${small?' sm':''}"/>${small?'':`<circle cx="${a[0]}" cy="${a[1]}" r="1" class="ld"/><circle cx="${a[e-2]}" cy="${a[e-1]}" r="1" class="ld"/>`}`;
+    if(n&&!small){const i=Math.max(2,Math.floor(e/4)*2),x=(a[i-2]+a[i])/2,y=(a[i-1]+a[i+1])/2;let ang=Math.atan2(a[e-1]-a[1],a[e-2]-a[0])*180/Math.PI;if(ang>90)ang-=180;if(ang<-90)ang+=180;
+      labels+=`<text class="LL" x="${x.toFixed(0)}" y="${y.toFixed(0)}" transform="rotate(${ang.toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})">${xe(n)}</text>`}})});
+  return `<svg class="skisvg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" data-fs="${fs}" font-family="Helvetica, Arial, sans-serif"><g fill="none" stroke-linecap="round" stroke-linejoin="round">${areas}${hls}${lines}${lifts}</g><g class="lbl" text-anchor="middle" paint-order="stroke" stroke="#fff" stroke-linejoin="round">${labels}</g></svg>`}
+function skiPainted(id,i){return 'data/skimaps/'+id+'-'+i+'.jpg'}
+function skiScale(wrap,z){const svg=wrap.querySelector('.skisvg');if(!svg)return;const W=+svg.viewBox.baseVal.width,sc=wrap.getBoundingClientRect().width/W,fs=+svg.dataset.fs,k=v=>Math.max(.55,v/(fs*sc));
+  svg.style.setProperty('--k1',k(11.5));svg.style.setProperty('--k0',k(12.5));svg.style.setProperty('--k2',k(11));svg.style.setProperty('--kl',k(11.5));svg.style.setProperty('--fs',fs+'px');
+  svg.classList.toggle('z1',fs*sc>=3.4);svg.classList.toggle('z2',fs*sc>=6.5)}
+function skiWrap(id,m,i,hl){return `<div class="skiwrap"><img class="skibg" src="${skiPainted(id,i)}" alt="" onerror="this.remove()">${skiLayer(id,m,hl,i)}</div>`}
+function skiViewer(id,m,i,hl){
+  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><span class="small" style="color:#fff;margin-right:auto;align-self:center">Pinch to zoom. Tap a run name to log it.</span><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc skisc">${skiWrap(id,m,i,hl)}</div><div class="skicr">Map data © OpenStreetMap contributors · OpenSkiMap · elevation: USGS, via AWS Terrain Tiles · painted by Nick Curates</div>`;
+  document.body.appendChild(o);document.body.style.overflow='hidden';
+  const sc=o.querySelector('.liftsc'),im=o.querySelector('.skiwrap');let z=1;const maxZ=Math.max(4,Math.min(16,m.w/700));
+  const setZ=(nz,cx,cy)=>{nz=Math.max(1,Math.min(maxZ,nz));const r=sc.getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const fx=(sc.scrollLeft+cx)/im.offsetWidth,fy=(sc.scrollTop+cy)/im.offsetHeight;z=nz;im.style.width=(z*100)+'%';skiScale(im,z);sc.scrollLeft=fx*im.offsetWidth-cx;sc.scrollTop=fy*im.offsetHeight-cy};
+  requestAnimationFrame(()=>skiScale(im,1));
+  let d0=0,z0=1,last=0;
+  sc.addEventListener('touchstart',e=>{if(e.touches.length===2){d0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);z0=z}else{const t=Date.now();if(t-last<300){const r=sc.getBoundingClientRect();setZ(z>1.5?1:3,e.touches[0].clientX-r.left,e.touches[0].clientY-r.top);e.preventDefault()}last=t}},{passive:false});
+  sc.addEventListener('touchmove',e=>{if(e.touches.length===2&&d0){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),r=sc.getBoundingClientRect();setZ(z0*d/d0,(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,(e.touches[0].clientY+e.touches[1].clientY)/2-r.top)}},{passive:false});
+  sc.addEventListener('touchend',()=>{d0=0});
+  sc.addEventListener('dblclick',e=>{const r=sc.getBoundingClientRect();setZ(z>1.5?1:3,e.clientX-r.left,e.clientY-r.top)});
+  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.6:1/1.6));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow='';return}
+    const t=e.target.closest('.skisvg text:not(.LL)');if(t){const n=t.textContent;o.querySelector('.runsheet')?.remove();const sh=document.createElement('div');sh.className='runsheet';sh.innerHTML=`<b>${esc(n)}</b>${logBtns('ski',id,n)}<button class="qreset" data-rsclose>Close</button>`;o.appendChild(sh);return}
+    if(e.target.closest('[data-rsclose]'))o.querySelector('.runsheet')?.remove()});
+  return {setZ};
+}
+function skiSrc(svg){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
+async function skiMapBox(id){const box=document.getElementById('skimapbox');if(!box)return;
+  let d;try{d=await skiMapData(id)}catch(e){box.innerHTML='<div class="empty" style="margin:0">No painted map for this mountain yet. Open the resort’s official map below and save it for the lift.</div>';return}
+  const hl=((DN.runs&&DN.runs[id])?rankRuns(id,(mstate.ski||{}).a||{}).slice(0,6).map(x=>x.r.n):[]);
+  const tabs=d.maps.length>1?`<div class="chips" style="margin:0 0 10px">${d.maps.map((m,i)=>`<button class="chip${i?'':' on'}" data-skitab="${i}">${esc(m.name)}</button>`).join('')}</div>`:'';
+  const show=i=>{const m=d.maps[i];const fr=box.querySelector('.skifr');
+    fr.innerHTML=skiWrap(id,m,i,hl)+(unlocked?'':`<div class="skilock"><p><b>Zoom in and use it on the lift</b><br><span class="small">Every run and lift on a painted mountain, with your top runs highlighted. Part of the full guide.</span></p>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free</button>`}</div>`);
+    const w=fr.querySelector('.skiwrap');requestAnimationFrame(()=>skiScale(w,1));if(unlocked)w.onclick=()=>{skiViewer(id,m,i,hl);track('skimap-open-'+id,1)}};
+  box.innerHTML=`<div class="panel skimap"><div class="skihead"><h3 style="margin:0">The Nick Curates map</h3><span class="small muted">Works with no signal</span></div><p class="small muted" style="margin:4px 0 10px">${hl.length?'Your top runs are in gold. ':''}Tap to zoom for more run names.</p>${tabs}<div class="skifr"></div>
+   <div class="skileg"><span><i style="background:#1f8a3b"></i>Green</span><span><i style="background:#1f5fd1"></i>Blue</span><span><i style="background:#111;box-shadow:0 0 0 1px #8a8f98"></i>Black</span><span><i class="dash"></i>Double black</span><span><i class="dots"></i>Tree run</span><span><i style="background:#b3261e"></i>Lift</span>${hl.length?'<span><i style="background:#e8b04b"></i>Your runs</span>':''}</div>
+   <p class="small muted" style="margin:8px 0 0">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>, organized by <a href="https://openskimap.org" target="_blank" rel="noopener">OpenSkiMap</a>. Elevation from USGS and other public sources via AWS Terrain Tiles. Painted by Nick Curates. Not the official resort map. Always follow posted signs, closures and ski patrol. <a href="#sources">Credits</a></p></div>`;
+  show(0);box.querySelectorAll('[data-skitab]').forEach(b=>b.onclick=()=>{box.querySelector('[data-skitab].on')?.classList.remove('on');b.classList.add('on');show(+b.dataset.skitab)})}
+/* ===== Trail maps for the lift (1.1) ===== */
+function skiBtns(it){const maps=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' ski area Colorado')}`;
+  return `<a class="btn sm" href="${esc(it.map||it.url)}" target="_blank" rel="noopener" data-trk="tmap-${it.id}">Trail map</a><a class="btn ghost sm" href="#lift-${it.id}">Painted map</a><a class="btn ghost sm" href="${maps}" target="_blank" rel="noopener">Directions</a>${DN.runs&&DN.runs[it.id]?`<button class="btn ghost sm" data-runs="${it.id}">My top runs</button>`:''}`}
+function zoneList(it,a){const z=it.zones||[];if(!z.length)return '';const n=+(a&&a.level)||0;
+  const fit=x=>n&&n>=x.l[0]&&n<=x.l[1];const L=z.map((x,i)=>[x,i]).sort((p,q)=>(fit(q[0])-fit(p[0]))||p[1]-q[1]).map(p=>p[0]);
+  const lv=x=>x.l[0]===x.l[1]?LVL[x.l[0]][0]:LVL[x.l[0]][0]+' to '+LVL[x.l[1]][0].toLowerCase();
+  return `<details class="zones"><summary>Where to ski on the mountain</summary><ul>${L.map(x=>`<li><b>${esc(x.n)}</b><span class="lv ${LVL[x.l[1]][1]}">${lv(x)}</span>${fit(x)?'<span class="zfit">Fits you</span>':''}<p class="small" style="margin:3px 0 0">${esc(x.d)}</p></li>`).join('')}</ul></details>`}
+function liftBand(){return `<div class="panel liftband"><div><h3 style="margin:0 0 4px">Ski & ride maps</h3><p class="muted" style="margin:0">Painted trail maps for 17 mountains. They open instantly on the chairlift, even with no signal.</p></div><a class="btn sm" href="#lift">Open the maps</a></div>`}
+const LM={_d:null,db(){return this._d||(this._d=new Promise((res,rej)=>{const r=indexedDB.open('nc-maps',1);r.onupgradeneeded=()=>r.result.createObjectStore('maps');r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}))},
+  async run(mode,fn){const d=await this.db();return new Promise((res,rej)=>{const t=d.transaction('maps',mode),st=t.objectStore('maps'),q=fn(st);t.oncomplete=()=>res(q&&q.result);t.onerror=()=>rej(t.error)})},
+  all(){return this.run('readonly',st=>st.getAllKeys()).then(k=>k||[]).catch(()=>[])},
+  get(k){return this.run('readonly',st=>st.get(k)).catch(()=>null)},
+  put(k,v){return this.run('readwrite',st=>st.put(v,k))},
+  del(k){return this.run('readwrite',st=>st.delete(k))}};
+function shrinkImg(file){return new Promise((res,rej)=>{const u=URL.createObjectURL(file),im=new Image();im.onload=()=>{const M=3000,sc=Math.min(1,M/Math.max(im.naturalWidth,im.naturalHeight)),c=document.createElement('canvas');c.width=Math.round(im.naturalWidth*sc);c.height=Math.round(im.naturalHeight*sc);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);res(c.toDataURL('image/jpeg',.88))};im.onerror=()=>{URL.revokeObjectURL(u);rej(new Error('img'))};im.src=u})}
+function liftView(id){
+  const items=(MX.ski&&MX.ski.items)||[],it=items.find(x=>x.id===id);
+  const crumb=`<div class="crumb"><a href="#home">Guide</a> / ${it?'<a href="#lift">Ski & ride maps</a> / '+esc(it.name):'Ski & ride maps'}</div>`;
+  const REG=[['Close to Denver',['echo','loveland','eldora']],['Summit County',['abasin','keystone','breck','copper']],['Vail Valley',['vail','beaver']],['Grand County',['winterpark']],['Steamboat',['steamboat']],['Aspen, Glenwood and Grand Mesa',['aspen','sunlight','powderhorn']],['Leadville and Salida',['cooper','monarch']],['Gunnison and the San Juans',['crestedbutte','telluride','purgatory','silverton','wolfcreek']]];
+  if(!it)return `<section class="band"><div class="wrap" style="max-width:960px">${crumb}<img class="hero-ph" src="img/hero/ski-maps.jpg" alt="A groomed run at Snowmass with mountain views" decoding="async"><h1>Ski & ride maps</h1><p class="lede">Pick a mountain to open its painted trail map. Every run and lift, and it works on the chairlift with no signal.</p>
+   ${REG.map(([r,ids])=>`<h2 class="regh">${r}</h2><div class="liftgrid">${ids.map(id=>items.find(x=>x.id===id)).filter(Boolean).map(x=>`<a class="liftcard" href="#lift-${x.id}"><span class="lthumb"><img src="${SKP.has(x.id)?`data/skimaps/${x.id}-0.jpg`:'img/hero/ski-maps-card.jpg'}" alt="" loading="lazy" decoding="async" onerror="this.remove()"${SKP.has(x.id)?'':' style="object-fit:cover;width:100%;height:100%"'}></span><b>${esc(x.name)}</b><span class="small muted">${esc(x.area)}</span><span class="liftn" data-liftn="${x.id}"></span></a>`).join('')}</div>`).join('')}
+   <p class="small muted" style="margin-top:18px">Map data © OpenStreetMap contributors, organized by OpenSkiMap. Not the official resort maps. <a href="#sources">Credits</a></p></div></section>`;
+  return `<section class="band"><div class="wrap" style="max-width:860px">${crumb}<h1>${esc(it.name)}</h1><p class="lede">${esc(it.area)}</p>
+   <div id="skimapbox"></div>
+   <h3 style="margin:26px 0 6px">The resort’s official map</h3><p class="small muted" style="margin:0 0 10px">Want the resort’s own map too? Open it, take a screenshot, and add it here so it’s saved for the lift.</p>
+   <div class="btns" style="margin:0 0 14px"><a class="btn ghost sm" href="${esc(it.map||it.url)}" target="_blank" rel="noopener" data-trk="tmap-${it.id}">Open the official trail map</a><label class="btn ghost sm liftadd">Add a map<input type="file" accept="image/*" id="liftfile" data-lift="${it.id}" hidden></label></div>
+   <div id="liftsaved"><p class="muted">Loading your saved maps…</p></div>
+   <div class="panel" style="margin-top:18px"><h3 style="margin:0 0 8px">How to save it for the lift</h3><ol class="liftsteps"><li>Tap <b>Open the official trail map</b>${it.mapofficial?'':' (find the trail map on the resort’s site or app)'}.</li><li>Take a screenshot, or press and hold the map and save it to Photos. For a PDF map, open it and screenshot the part you need.</li><li>Tap <b>Add a map</b> and choose it. Add more than one if the mountain has a few maps.</li><li>On the lift, open Nick Curates and go to Ski & ride maps. Pinch or tap to zoom.</li></ol>
+   <p class="small muted" style="margin:10px 0 0">The resort’s own app also has live lift status. Your saved map stays on this phone and is never uploaded.</p></div>
+   ${zoneList(it,(mstate.ski||{}).a||{}).replace('<details class="zones">','<details class="zones" open>')}
+   </div></section>`;
+}
+async function liftInit(id){
+  const keys=await LM.all();
+  if(!id){keys.forEach(k=>{const r=k.split(':')[0],el=document.querySelector(`[data-liftn="${r}"]`);if(el){const n=keys.filter(x=>x.split(':')[0]===r).length;el.textContent=n===1?'1 map saved':n+' maps saved'}});return}
+  skiMapBox(id);const box=document.getElementById('liftsaved');if(!box)return;
+  const mine=keys.filter(k=>k.split(':')[0]===id).sort();
+  if(!mine.length){box.innerHTML='<div class="empty" style="margin:0">No map saved yet. Open the official map, screenshot it, then tap Add a map.</div>';return}
+  const vals=await Promise.all(mine.map(k=>LM.get(k)));
+  box.innerHTML=`<div class="liftmaps">${mine.map((k,i)=>vals[i]?`<figure class="liftmap"><img src="${vals[i].img}" alt="Saved trail map ${i+1}" data-liftview="${k}"><figcaption><span class="small muted">Saved ${new Date(vals[i].at).toLocaleDateString()}</span><button class="qreset" data-liftdel="${k}">Remove</button></figcaption></figure>`:'').join('')}</div>`;
+}
+function liftDone(id,img){$('#toast').classList.remove('on');const it=(MX.ski.items||[]).find(x=>x.id===id)||{name:'Your'};document.querySelectorAll('.liftpop').forEach(x=>x.remove());
+  const o=document.createElement('div');o.className='liftpop';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');o.setAttribute('aria-labelledby','lpT');
+  o.innerHTML=`<div class="lpcard"><div class="lpchk" aria-hidden="true">✓</div><h2 id="lpT">Map saved</h2><p>Your ${esc(it.name)} trail map is in the app now. It opens right here on the chairlift, even with no signal.</p><p class="small muted">Find it any time under Ski & ride maps.</p><div class="btns" style="justify-content:center;margin-top:16px"><button class="btn sm" data-lpopen>Open it now</button><button class="btn ghost sm" data-lpclose>Done</button></div></div>`;
+  document.body.appendChild(o);setTimeout(()=>o.classList.add('on'),10);o.querySelector('[data-lpopen]').focus();
+  const close=()=>{o.classList.remove('on');setTimeout(()=>o.remove(),200)};
+  o.addEventListener('click',e=>{if(e.target===o||e.target.closest('[data-lpclose]'))close();else if(e.target.closest('[data-lpopen]')){close();liftViewer(img)}});
+  if(navigator.vibrate)try{navigator.vibrate(30)}catch(e){}}
+function liftViewer(src,maxZ){maxZ=maxZ||6;
+  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc"><img src="${src}" alt="Trail map"></div>`;
+  document.body.appendChild(o);document.body.style.overflow='hidden';
+  const sc=o.querySelector('.liftsc'),im=o.querySelector('img');let z=1;
+  const setZ=(nz,cx,cy)=>{nz=Math.max(1,Math.min(maxZ,nz));const r=sc.getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const fx=(sc.scrollLeft+cx)/im.offsetWidth,fy=(sc.scrollTop+cy)/im.offsetHeight;z=nz;im.style.width=(z*100)+'%';sc.scrollLeft=fx*im.offsetWidth-cx;sc.scrollTop=fy*im.offsetHeight-cy};
+  let d0=0,z0=1,last=0;
+  sc.addEventListener('touchstart',e=>{if(e.touches.length===2){d0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);z0=z}else{const t=Date.now();if(t-last<300){const r=sc.getBoundingClientRect();setZ(z>1.5?1:2.5,e.touches[0].clientX-r.left,e.touches[0].clientY-r.top);e.preventDefault()}last=t}},{passive:false});
+  sc.addEventListener('touchmove',e=>{if(e.touches.length===2&&d0){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),r=sc.getBoundingClientRect();setZ(z0*d/d0,(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,(e.touches[0].clientY+e.touches[1].clientY)/2-r.top)}},{passive:false});
+  sc.addEventListener('touchend',()=>{d0=0});
+  sc.addEventListener('dblclick',e=>{const r=sc.getBoundingClientRect();setZ(z>1.5?1:2.5,e.clientX-r.left,e.clientY-r.top)});
+  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.5:1/1.5));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow=''}});
+}
+document.addEventListener('change',async e=>{const f=e.target.closest('#liftfile');if(!f||!f.files||!f.files[0])return;const id=f.dataset.lift;
+  try{toast('Saving your map…');const img=await shrinkImg(f.files[0]);const key=id+':'+Date.now();await LM.put(key,{img,at:Date.now()});track('lift-save-'+id,1);await liftInit(id);liftDone(id,img)}catch(err){toast('That image didn’t save. Try a screenshot instead.')}f.value=''});
+document.addEventListener('click',async e=>{const v=e.target.closest('[data-liftview]');if(v){liftViewer(v.src);track('lift-open-'+v.dataset.liftview.split(':')[0],1);return}
+  const d=e.target.closest('[data-liftdel]');if(d){const k=d.dataset.liftdel;await LM.del(k);toast('Map removed');liftInit(k.split(':')[0]);return}
+  const t=e.target.closest('[data-trk]');if(t)track(t.dataset.trk,1)});
+function eatList(id){
+  const own=((DN.places||{})[id]||(DN.towns||{})[id]||{}).eat||[],seen=new Set(own.map(x=>x.n)),out=own.map(x=>({...x}));
+  ((DN.near||{})[id]||[]).forEach(nid=>{((DN.places[nid]||{}).eat||[]).forEach(x=>{if(!seen.has(x.n)){seen.add(x.n);out.push({...x,from:P(nid)?P(nid).name:''})}})});
+  const LOC=DN.loc||{};out.forEach(x=>{const l=LOC[x.n];x.at=l?(l===id?'':(P(l)?P(l).name:l)):(x.from||'')});
+  return out.map((x,i)=>[x,i]).sort((p,q)=>((p[0].at?1:0)-(q[0].at?1:0))||p[1]-q[1]).map(p=>p[0]);
+}
+function localList(cat,id){
+  const src=LC[cat]||{},own=(src[id]||[]).map(x=>({...x})),seen=new Set(own.map(x=>x.n)),out=own;
+  const nb=[...((DN.near||{})[id]||[]),...(cat==='golf'?((LC.near||{})[id]||[]):[])];
+  nb.forEach(nid=>(src[nid]||[]).forEach(x=>{if(!seen.has(x.n)){seen.add(x.n);out.push({...x,from:P(nid)?P(nid).name:''})}}));
+  const LOC={...(DN.loc||{}),...(LC.loc||{})};out.forEach(x=>{const l=LOC[x.n];x.at=l?(l===id?'':(P(l)?P(l).name:l)):(x.from||'')});
+  return out.map((x,i)=>[x,i]).sort((p,q)=>((p[0].at?1:0)-(q[0].at?1:0))||p[1]-q[1]).map(p=>p[0]);
+}
+function localBlock(cat,id,title,noun){const L=localList(cat,id);return L.length?dnItems(L,title,L.length>3?'Three free picks. The full guide has all '+L.length+'.':'',(L.length-3)+' more '+noun+' close by in the full guide.',cat==='golf'?['golf',id]:null):''}
+const EATCAT={sushi:/japan|omakase|sushi|izakaya/i,italian:/ital|trattoria|pasta/i,pizza:/pizz/i,latin:/mexic|taco|latin|southwest|cuban|brazil/i,steak:/steak|seafood|oyster/i,brew:/brew|beer|sports bar|tap/i,brunch:/breakfast|brunch|bakery|diner|coffee|cafe/i,asian:/chinese|asian|bao|noodle|taiwan|vietnam|dumpling|wonton/i,chef:/tasting|french|seasonal|contemporary|wine|bistro/i};
+function dnItems(list,title,sub,more,lg){
+  if(!list||!list.length)return '';
+  const N=unlocked?list.length:3,top=list.slice(0,N);
+  return `<div class="dn"><h3>${esc(title)}</h3>${sub?`<p class="small muted" style="margin:0">${esc(sub)}</p>`:''}<div class="dnl">${top.map(x=>`<div class="dni"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.at?` · in ${esc(x.at)}`:''}</small><p>${esc(x.d)}</p>${lg?logBtns(lg[0],lg[1],x.n):''}</div>`).join('')}</div>
+  ${!unlocked&&list.length>3?`<div class="dnmore"><span class="small">${esc(more)}</span>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div>`:''}</div>`;
+}
+function areaBlock(id){
+  const p=P(id),d=(p.section==='mountains'?DN.towns:DN.places)[id]||{};if(!DN.places&&!DN.towns)return '';
+  const a=(mstate.ski&&mstate.ski.a)||{};
+  const rid=d.resort;
+  return `${d.facts&&d.facts.length?`<div class="panel" style="margin-top:28px"><h4>Good to know</h4><ul class="facts">${d.facts.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div>`:''}
+  ${(()=>{const L=p.section==='mountains'?(d.eat||[]):eatList(id);return dnItems(L,p.section==='mountains'?'Where to eat':'Where to eat in and around '+p.name,L.length>3?'Three free picks. The full guide has all '+L.length+'.':'',(L.length-3)+' more restaurants close by in the full guide.')})()}
+  ${dnItems(d.apres,'Après and lounges','','Three more spots in the full guide.')}
+  ${localBlock('coffee',id,'Coffee in and around '+p.name,'coffee shops')}
+  ${localBlock('golf',id,'Golf close to '+p.name,'courses')}
+  ${rid&&DN.runs&&DN.runs[rid]?`<div class="dn"><h3>Runs worth your time</h3>${runList(rid,a)}</div>`:''}`;
+}
+
+function census2Panel(p){const c=p.census2;return `<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4><div class="big2"><div><b>${fmt(c.residents)}</b><small>Residents</small></div>${c.home?`${c.home?`<div><b>${esc(c.home)}</b><small>Median owner home value (Census)</small></div>`:`<div><b>n/a</b><small>Home value not published for an area this small</small></div>`}`:`<div><b>n/a</b><small>Home value not published for an area this small</small></div>`}</div><p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. U.S. Census Bureau, American Community Survey.</p></div>`}
+function deeperPanel(p){return ''}
+const AGENT={name:'Nick Bruce',first:'Nick',title:'Real estate agent, Compass',photo:'img/agent.jpg',phone:'720.829.8938',tel:'+17208298938',
+ disclosure:'Nick Bruce is a licensed real estate broker in Colorado affiliated with Compass, Colorado license FA100092528. Compass Colorado, LLC d/b/a Compass is a licensed real estate broker and abides by equal housing opportunity laws. Equal Housing Opportunity.'};
+function deeperBlock(p){const A=AGENT;return `<div class="panel deeper agent" style="margin-top:28px"><h3 style="margin:0 0 6px">Thinking about living in ${esc(p.name)}?</h3><p style="margin:0 0 14px">For homes here, which blocks hold value and what is coming to market, talk with a local agent.</p><div class="byline" style="align-items:center"><img class="av" src="${A.photo}" alt="${esc(A.name)}" loading="lazy"><div><strong>${esc(A.name)}</strong><br><span class="small muted">${esc(A.title)}</span></div></div><p class="agent-cta" style="margin:16px 0 0;font-size:1.08em;font-weight:600">Need a realtor? Talk to ${esc(A.name)}.</p><div class="btns" style="margin-top:12px"><button class="btn sm" data-lead="deeper" data-place="${esc(p.name)}">Contact ${esc(A.first)}</button><a class="btn ghost sm" href="tel:${A.tel}">Call ${esc(A.phone)}</a></div><p class="small muted" style="margin:14px 0 0">${esc(A.disclosure)}</p></div>`}
+
+/* ===== Home: spin the needle + swipeable Census cards (1.1) ===== */
+const WHEEL=['denver','boulder','aurora','lakewood','arvada','golden','centennial','castle-rock','parker','broomfield','louisville','evergreen'];
+let spinDeg=0,spinCity='denver';
+const CITY=id=>ST.cities.find(c=>c.id===id);
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+function dialSvg(){
+  const ws=WHEEL.map(CITY).filter(Boolean),n=ws.length,seg=360/n,R=200,cx=200,cy=200;
+  const pt=(a,r)=>{const t=(a-90)*Math.PI/180;return [cx+r*Math.cos(t),cy+r*Math.sin(t)]};
+  const cols=['#16233a','#c08d52','#2f5d50','#22344f','#a8794a','#264c42'];
+  return `<svg viewBox="0 0 400 400" aria-hidden="true">${ws.map((c,i)=>{const a0=i*seg,a1=a0+seg,[x0,y0]=pt(a0,R),[x1,y1]=pt(a1,R),[tx,ty]=pt(a0+seg/2,R*0.74),mid=a0+seg/2,rot=(mid>90&&mid<270)?mid+180:mid;
+    return `<path d="M${cx} ${cy} L${x0} ${y0} A${R} ${R} 0 0 1 ${x1} ${y1} Z" fill="${cols[i%cols.length]}" stroke="#fff" stroke-width="2"/><text x="${tx}" y="${ty}" fill="#fff" font-size="12.5" font-weight="600" text-anchor="middle" dominant-baseline="middle" transform="rotate(${rot} ${tx} ${ty})">${esc(c.name.length>11?c.name.split(' ')[0]:c.name)}</text>`}).join('')}<circle cx="200" cy="200" r="198" fill="none" stroke="var(--line)" stroke-width="3"/></svg>`;
+}
+function statCards(id){
+  const c=CITY(id),d=CITY('denver');if(!c)return '';
+  const vs=(a,b,unit)=>{if(c.id==='denver')return 'The baseline for the metro.';const p=Math.round((a-b)/b*100);return p===0?'About the same as Denver.':`${Math.abs(p)}% ${p>0?'higher':'lower'} than Denver${unit||''}.`};
+  const cards=[
+   ['Residents',c.pop.toLocaleString('en-US'),c.pop>100000?'A full sized city with its own downtown energy.':c.pop>25000?'Big enough for everything you need, small enough to feel local.':'Small town scale. People know their neighbors.'],
+   ['Median owner home value',usd(c.home),'Census estimate, which runs behind the market.']];
+  return `<div class="deck" id="deck" aria-label="${esc(c.name)} Census numbers">${cards.map(x=>`<div class="scard"><div><small>${esc(c.name)} · ${esc(x[0])}</small><b>${esc(x[1])}</b></div><p>${esc(x[2])}</p></div>`).join('')}
+  <div class="scard"><div><small>${esc(c.name)}</small><b style="font-size:28px">What do the numbers mean for you?</b></div><p>Numbers are only the start. The full profile has the story behind them.</p><div class="btns">${c.link&&c.link!=='#'?`<a class="btn sm" href="${esc(c.link)}" style="background:transparent;color:#fff;border-color:#fff">Open the guide</a>`:''}</div></div></div>
+  <div class="dots" id="dots">${cards.concat([0]).map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div>
+  <p class="small muted" style="margin:8px 0 0">${esc(c.vintage)}. ${esc((ST.source||'').split(',')[0])}.</p>`;
+}
+function homeTools(){
+  if(!ST.cities.length)return '';
+  return `<section class="band"><div class="wrap"><div class="sec-head"><div><h2>Spin the Front Range</h2><p class="muted" style="margin:8px 0 0">Not sure where to look? Spin the needle, then swipe through that city’s Census numbers.</p></div></div>
+  <div class="spin"><div class="dial" id="dial" role="button" tabindex="0" aria-label="Spin the needle to pick a city">${dialSvg()}<div class="needle" id="needle" style="transform:rotate(${spinDeg}deg)"><svg viewBox="0 0 400 400" aria-hidden="true"><path d="M200 22 L215 200 L200 218 L185 200 Z" fill="#fff" stroke="#16233a" stroke-width="3" style="filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))"/></svg></div><button class="spinbtn" data-spin aria-label="Spin">SPIN</button></div>
+  <div><h3 id="spinname" style="margin:0 0 10px">${esc(CITY(spinCity)?.name||'')}</h3><div id="statbox">${statCards(spinCity)}</div>
+  <p class="small muted" style="margin:14px 0 6px">Or pick any place:</p><div class="cchips" id="cchips">${ST.cities.map(c=>`<button data-city2="${c.id}" class="${c.id===spinCity?'on':''}">${esc(c.name)}</button>`).join('')}</div></div></div>
+  </div></section>`;
+}
+function showCity(id){spinCity=id;const n=$('#spinname'),b=$('#statbox');if(!b)return;n.textContent=CITY(id).name;b.innerHTML=statCards(id);bindDeck();document.querySelectorAll('#cchips button').forEach(x=>x.classList.toggle('on',x.dataset.city2===id));track('spin-'+id,1)}
+function bindDeck(){const dk=$('#deck'),dots=document.querySelectorAll('#dots i');if(!dk)return;dk.onscroll=()=>{const w=dk.firstElementChild.getBoundingClientRect().width+12;const i=Math.round(dk.scrollLeft/w);dots.forEach((d,j)=>d.classList.toggle('on',j===i))}}
+function doSpin(){
+  const ws=WHEEL.filter(CITY),n=ws.length,seg=360/n;let i=Math.floor(Math.random()*n);if(ws[i]===spinCity)i=(i+1+Math.floor(Math.random()*(n-1)))%n;
+  const target=i*seg+seg/2,cur=((spinDeg%360)+360)%360;spinDeg+=360*4+((target-cur+360)%360);
+  const nd=$('#needle');if(!nd)return;nd.style.transform=`rotate(${spinDeg}deg)`;
+  try{navigator.vibrate&&navigator.vibrate(12)}catch(e){}
+  clearTimeout(window._spinT);window._spinT=setTimeout(()=>{showCity(ws[i]);try{window.Capacitor?.Plugins?.Haptics?.impact?.({style:'MEDIUM'})}catch(e){}},3250);
+}
+
 function exploreView(){
-  const c=[['denver','Denver neighborhoods','30 neighborhoods, from Cherry Creek to RiNo.','cherry-creek'],['metro','Metro & Front Range','10 towns, from Boulder to Castle Rock.','boulder'],['mountains','Mountain towns','10 mountain towns, from Vail to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park']];
-  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Explore</div><h1>Explore Colorado</h1><p class="lede">Fifty places I know well. Where do you want to start?</p>
-  <div class="exgrid">${c.map(x=>`<a class="excard" href="#${x[0]}"><img src="img/n/${x[3]}-s.jpg" alt="" loading="lazy"><div><h3>${esc(x[1])}</h3><p class="muted">${esc(x[2])}</p></div></a>`).join('')}</div></div></section>`;
+  const nS=k=>G.profiles.filter(p=>p.section===k).length;const c=[['denver','Denver neighborhoods',nS('denver')+' neighborhoods, from Baker to Wellshire.','cherry-creek'],['metro','Metro & Front Range',nS('metro')+' towns, from Longmont to Castle Rock.','boulder'],['mountains','Mountain towns',nS('mountains')+' mountain towns, from Evergreen to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park'],['living','Living in Colorado','Denver and Boulder: climate, schools, food, music, shopping and the year’s events.','highland-lohi']];
+  const ms=M.metro;if(ms&&ms.stats&&ms.stats.length)c.push(['market','The market right now','Metro detached median '+ms.stats[0][1]+' ('+String(ms.stats[0][2]).replace(/\.$/,'')+'). Pick a neighborhood to see its numbers.','img/film/homes.jpg']);
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Explore</div><h1>Explore Colorado</h1><p class="lede">${G.profiles.length} places, from Denver to the mountain towns. Where do you want to start?</p>
+  <div class="exgrid">${c.map(x=>`<a class="excard" href="#${x[0]}"><img src="${x[3].includes('/')?x[3]:'img/n/'+x[3]+'-s.jpg'}" alt="" loading="lazy"><div><h3>${esc(x[1])}</h3><p class="muted">${esc(x[2])}</p></div></a>`).join('')}</div></div></section>${homeTools()}${shortlistSets()}`;
 }
 window.updCnt=updCnt;function updCnt(){const n=(store.get('ng-saved',[])||[]).length;document.querySelectorAll('.cnt').forEach(c=>{c.hidden=!n;c.textContent=n})}
+const ABK=s=>String(s||'').replace(/^the\s+/i,'').trim();const ABC=(a,b)=>ABK(a).localeCompare(ABK(b),'en',{sensitivity:'base',numeric:true});
 function route(){
+  if(!G||!M)return;
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   const h=(location.hash||'#home').slice(1);
-  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match');
+  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift')||h==='mylog';
   document.querySelectorAll('#nav>a,.hsave,.hfm').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
   document.querySelectorAll('.ddmenu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec));
   const db=document.getElementById('ddbtn');if(db)db.classList.toggle('on',exp);
@@ -808,28 +1226,30 @@ function route(){
   else if(h==='living'){app.innerHTML=living();renderLiving();
     $('#city').onclick=e=>{const b=e.target.closest('[data-city]');if(!b)return;$('#city .on').classList.remove('on');b.classList.add('on');renderLiving()};
     $('#ltabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;$('#ltabs .on').classList.remove('on');b.classList.add('on');renderLiving()}}
-  else if(h==='compare'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Compare places side by side</h1><p class="lede">Put up to three neighborhoods next to each other: residents, homes, daily life and tradeoffs.</p>${paywall('Compare')}</div></section>`}
+  else if(h==='compare'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Compare places side by side</h1><p class="lede">Put up to three neighborhoods next to each other: residents, home values, homes, daily life and tradeoffs.</p>${paywall('Compare')}</div></section>`}
   else if(h==='compare'){app.innerHTML=compare();renderCompare();app.querySelectorAll('[data-cmp]').forEach(s=>s.onchange=renderCompare)}
   else if(h==='market'){app.innerHTML=market();alerts()}
   else if(h==='saved'){app.innerHTML=savedView();
     app.querySelectorAll('[data-visit]').forEach(t=>t.oninput=()=>{const v=store.get('ng-visit',{});v[t.dataset.visit]=t.value;store.set('ng-visit',v)});
     $('#copyList').onclick=async()=>{const v=store.get('ng-visit',{});const txt=`My Colorado shortlist\n${saved.map(i=>'• '+P(i).name).join('\n')||'(none yet)'}\n\nPlaces to revisit: ${v.revisit||''}\nQuestions to bring: ${v.questions||''}\nHomes to compare: ${v.homes||''}`;
-      try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email to Nick.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
-  else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Nick Curates app</h1><p class="lede">The full guide lives in the app: all 50 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Coming to the App Store this month.</strong> Want it the day it launches? Reach out and I’ll send you the link, and if we’re working together, a free code.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="#contact">Contact Nick</a></div></div></div></section>`;
+      try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
+  else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Nick Curates app</h1><p class="lede">The full guide lives in the app: all 79 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Now on the App Store.</strong> Search Nick Curates on the App Store, or tap below.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="https://apps.apple.com/app/id6842746401">Open the App Store</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
-  else if(h==='explore'){app.innerHTML=exploreView()}
+  else if(h==='explore'){app.innerHTML=exploreView();bindDeck()}
   else if(h==='match'){app.innerHTML=matchHub()}
   else if(h.startsWith('match-')){app.innerHTML=matchView(h.slice(6))}
+  else if(h==='mylog'){app.innerHTML=myLogView()}
+  else if(h==='lift'||h.startsWith('lift-')){app.innerHTML=liftView(h.slice(5));liftInit(h.slice(5))}
   else if(h==='settings'){app.innerHTML=settingsView();markIcon();alerts()}
   else if(h==='contact')app.innerHTML=contact();
   else if(h==='sources')app.innerHTML=sources();
   else if(h==='advisor')app.innerHTML=advisor();
-  else app.innerHTML=home();
+  else {app.innerHTML=home();bindDeck()}
   if(!h.startsWith('p-')||!window._keepScroll)window.scrollTo(0,0);
   track('/'+h);
 }
 
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){const mp=document.getElementById('mpanel');if(mp&&!mp.hidden){mp.hidden=true;document.getElementById('mbtn')?.focus();return}const dd=document.getElementById('dd');if(dd?.classList.contains('open')){dd.classList.remove('open');document.getElementById('ddbtn').setAttribute('aria-expanded','false');document.getElementById('ddbtn').focus()}}});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&document.activeElement?.id==='dial'){e.preventDefault();doSpin();return}if(e.key==='Escape'){const mp=document.getElementById('mpanel');if(mp&&!mp.hidden){mp.hidden=true;document.getElementById('mbtn')?.focus();return}const dd=document.getElementById('dd');if(dd?.classList.contains('open')){dd.classList.remove('open');document.getElementById('ddbtn').setAttribute('aria-expanded','false');document.getElementById('ddbtn').focus()}}});
 document.addEventListener('click',async e=>{
   if(e.target.closest('#mbtn')){const p=document.getElementById('mpanel');p.hidden=false;document.getElementById('mbtn').setAttribute('aria-expanded','true');p.querySelector('.mx').focus();return}
   if(e.target.closest('[data-mclose]')||e.target.closest('#mpanel .sheet a')){const p=document.getElementById('mpanel');if(p&&!p.hidden){p.hidden=true;document.getElementById('mbtn')?.setAttribute('aria-expanded','false')}}
@@ -845,14 +1265,19 @@ document.addEventListener('click',async e=>{
   const ib=e.target.closest('[data-icon]');if(ib){const P=AppIconP();if(!P){toast('Icon choice is in the app');return}
     try{await P.set({name:ib.dataset.icon});store.set('ng-icon',ib.dataset.icon);markIcon();track('icon-'+(ib.dataset.icon||'ivory'),1)}catch(err){toast('Couldn’t change the icon. Try again.')}return}
   const qo=e.target.closest('[data-qopt]');if(qo){const q=QS[quiz.step],v=qo.dataset.qopt;
-    if(q.multi){let a=quiz.a[q.k]||[];a=a.includes(v)?a.filter(x=>x!==v):(a.length<q.multi?[...a,v]:a);quiz.a[q.k]=a;store.set('ng-quiz',quiz);app.innerHTML=quizView();return}
-    quiz.a[q.k]=v;quiz.more=false;quiz.step++;if(quiz.step===1)track('quiz-start',1);if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
-  if(e.target.closest('[data-qnext]')){quiz.step++;if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
-  if(e.target.closest('[data-qback]')){quiz.step=Math.max(0,quiz.step-1);store.set('ng-quiz',quiz);app.innerHTML=quizView();return}
-  if(e.target.closest('[data-qmore]')){quiz.more=true;store.set('ng-quiz',quiz);app.innerHTML=quizView();track('quiz-more',1);return}
-  if(e.target.closest('[data-qagain]')){quiz={step:0,a:{}};store.set('ng-quiz',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
-  if(e.target.closest('[data-qsave]')){scorePlaces(quiz.a).slice(0,quiz.more?6:3).forEach(r=>{if(!saved.includes(r.p.id))saved.push(r.p.id)});store.set('ng-saved',saved);toast('Saved to your shortlist');return}
-  const ld=e.target.closest('[data-lead]');if(ld){e.preventDefault();leadModal(ld.dataset.lead);return}
+    if(q.multi){let a=quiz.a[q.k]||[];if(v==='any')a=a.includes('any')?[]:['any'];else{a=a.filter(x=>x!=='any');a=a.includes(v)?a.filter(x=>x!==v):(a.length<q.multi?[...a,v]:a)}quiz.a[q.k]=a;store.set('ng-quiz2',quiz);app.innerHTML=quizView();return}
+    quiz.a[q.k]=v;quiz.more=false;quiz.step++;if(quiz.step===1)track('quiz-start',1);if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz2',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-qnext]')){quiz.step++;if(quiz.step>=QS.length)track('quiz-complete',1);store.set('ng-quiz2',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-qback]')){quiz.step=Math.max(0,quiz.step-1);store.set('ng-quiz2',quiz);app.innerHTML=quizView();return}
+  if(e.target.closest('[data-qmore]')){quiz.more=true;store.set('ng-quiz2',quiz);app.innerHTML=quizView();track('quiz-more',1);return}
+  if(e.target.closest('[data-qareas]')){quiz.step=0;store.set('ng-quiz2',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-qresetall]')){quiz={step:0,a:{}};mstate={};store.set('ng-quiz2',quiz);store.set('ng-mx',mstate);toast('All quizzes reset');route();return}
+  if(e.target.closest('[data-qagain]')){quiz={step:0,a:{}};store.set('ng-quiz2',quiz);app.innerHTML=quizView();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-qsave]')){scorePlaces(quiz.a).slice(0,unlocked?6:3).forEach(r=>{if(!saved.includes(r.p.id))saved.push(r.p.id)});store.set('ng-saved',saved);toast('Saved to your shortlist');return}
+  if(e.target.closest('[data-spin]')||e.target.closest('#dial')){doSpin();return}
+  const cc=e.target.closest('[data-city2]');if(cc){showCity(cc.dataset.city2);return}
+  const rb=e.target.closest('[data-runs]');if(rb){const id=rb.dataset.runs,box=document.getElementById('rb-'+id);if(box){const on=!!box.innerHTML;box.innerHTML=on?'':runList(id,(mstate.ski||{}).a||{});rb.textContent=on?'My top runs':'Hide runs';if(!on)track('runs-'+id,1)}return}
+  const ld=e.target.closest('[data-lead]');if(ld){e.preventDefault();window._leadPlace=ld.dataset.place||'';leadModal(ld.dataset.lead);return}
   if(e.target.closest('[data-share]')){e.preventDefault();shareList();return}
   const pb=e.target.closest('[data-buy],[data-restore],[data-redeem]');
   if(pb){e.preventDefault();const S=window.GuideStore;if(!S){toast('Purchases open in the app');return}
@@ -862,7 +1287,7 @@ document.addEventListener('click',async e=>{
       else {await S.redeem();ok=await S.restore()}
       if(ok){unlocked=true;store.set('ng-unlocked',true);toast('Full guide unlocked. Enjoy!');route()}
       else if(!pb.matches('[data-redeem]'))toast(pb.matches('[data-restore]')?'No purchase found on this Apple ID':'Purchase not completed')
-    }catch(err){toast('Something went wrong. Try again.')}
+    }catch(err){toast(/cancel/i.test(String(err&&(err.message||err.code)||err))?'Purchase canceled':'Something went wrong. Try again.')}
     return}
   const gb=e.target.closest('[data-gal]');if(gb){const x=GAL.photos[+gb.dataset.gal];const o=document.createElement('div');o.className='lb';o.innerHTML=`<img src="${esc(galSrc(x))}" alt="">${x.caption?`<p>${esc(x.caption)}</p>`:''}`;o.onclick=()=>o.remove();document.body.appendChild(o);return}
   const b=e.target.closest('[data-save]');if(!b)return;
@@ -872,6 +1297,8 @@ document.addEventListener('click',async e=>{
   const y=window.scrollY;route();window.scrollTo(0,y);
   if(location.hash.slice(1)in SEC){const q=$('#q');}
 });
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='mktPick'){window._mktSel=e.target.value;const c=document.getElementById('mktCard');if(c)c.innerHTML=mktCard(e.target.value)}});
+document.addEventListener('change',e=>{if(e.target.id==='runsel'){const b=document.getElementById('runpickbox');if(b)b.innerHTML=e.target.value?runList(e.target.value,(mstate.ski||{}).a||{}):'';if(e.target.value)track('runs-pick-'+e.target.value,1)}});
 window.addEventListener('hashchange',route);
 setInterval(()=>{try{if(((location.hash||'#home')==='#home')&&sky().k!==window._phase){const y=window.scrollY;route();window.scrollTo(0,y)}}catch(e){}},300000);
 
@@ -879,13 +1306,18 @@ async function boot(){
   try{
     const native=!!window.Capacitor?.isNativePlatform?.();
     const LIVE='https://nickcurates.com/';
-    const get=u=>(native?fetch(LIVE+u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}).catch(()=>fetch(u).then(x=>x.json())):fetch(u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw new Error(u);return x.json()}));
+    const stamp=d=>String((d&&(d.version||d.updated))||'');
+    const get=u=>(native?Promise.allSettled([fetch(LIVE+u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}),fetch(u).then(x=>x.json())]).then(([a,b])=>{const L=a.status==='fulfilled'?a.value:null,B=b.status==='fulfilled'?b.value:null;if(L&&B)return stamp(B)>stamp(L)?B:L;if(L||B)return L||B;throw new Error(u)}):fetch(u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw new Error(u);return x.json()}));
     const [g,r,m]=await Promise.all(['data/guide.json','data/relocation.json','data/market.json'].map(get));
     G=g;R=r;M=m;
     if(native)IMGBASE=LIVE;
     try{GAL=await get('data/gallery.json')}catch(e){}
     try{QZ=await get('data/quiz.json')}catch(e){}
     try{MX=await get('data/matches.json')}catch(e){}
+    try{CN=await get('data/concerts.json')}catch(e){}
+    try{DN=await get('data/dining.json')}catch(e){}
+    try{LC=await get('data/local.json')}catch(e){}
+    try{ST=await get('data/stats.json')}catch(e){}
     try{CFG=await get('data/settings.json')}catch(e){}
     loadAnalytics();
   }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}

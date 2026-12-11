@@ -1,600 +1,946 @@
 {
-"note": "Price fit is a broad guide to typical home prices. Ask Nick for today\u2019s numbers.",
-"places": {
-"belcaro": {
-"tags": [
-"quiet",
-"parks",
-"sfh"
-],
-"price": [
-4,
-4
-]
-},
-"bonnie-brae": {
-"tags": [
-"quiet",
-"walk",
-"sfh"
-],
-"price": [
-3,
-4
-]
-},
-"capitol-hill": {
-"tags": [
-"walk",
-"arts",
-"downtown",
-"condo"
-],
-"price": [
-1,
-2
-]
-},
-"central-park": {
-"tags": [
-"new",
-"parks",
-"sfh",
-"town",
-"space"
-],
-"price": [
-2,
-3
-]
-},
-"cheesman-park": {
-"tags": [
-"parks",
-"walk",
-"condo",
-"sfh"
-],
-"price": [
-1,
-3
-]
-},
-"cherry-creek": {
-"tags": [
-"walk",
-"arts",
-"condo",
-"town",
-"sfh"
-],
-"price": [
-2,
-4
-]
-},
-"city-park": {
-"tags": [
-"parks",
-"golf",
-"arts",
-"sfh"
-],
-"price": [
-2,
-3
-]
-},
-"congress-park": {
-"tags": [
-"walk",
-"quiet",
-"sfh",
-"parks"
-],
-"price": [
-2,
-3
-]
-},
-"cory-merrill": {
-"tags": [
-"quiet",
-"sfh",
-"new"
-],
-"price": [
-3,
-4
-]
-},
-"country-club": {
-"tags": [
-"quiet",
-"sfh",
-"golf"
-],
-"price": [
-4,
-4
-]
-},
-"downtown-denver": {
-"tags": [
-"walk",
-"arts",
-"downtown",
-"condo"
-],
-"price": [
-1,
-3
-]
-},
-"five-points": {
-"tags": [
-"arts",
-"downtown",
-"walk",
-"town",
-"sfh"
-],
-"price": [
-1,
-2
-]
-},
-"hale": {
-"tags": [
-"quiet",
-"sfh",
-"town"
-],
-"price": [
-2,
-2
-]
-},
-"highland-lohi": {
-"tags": [
-"walk",
-"arts",
-"downtown",
-"town",
-"sfh",
-"condo"
-],
-"price": [
-2,
-3
-]
-},
-"hilltop": {
-"tags": [
-"quiet",
-"sfh",
-"parks"
-],
-"price": [
-3,
-4
-]
-},
-"jefferson-park": {
-"tags": [
-"downtown",
-"town",
-"new",
-"walk"
-],
-"price": [
-2,
-2
-]
-},
-"lowry": {
-"tags": [
-"new",
-"parks",
-"town",
-"sfh",
-"golf"
-],
-"price": [
-2,
-3
-]
-},
-"montclair": {
-"tags": [
-"quiet",
-"sfh",
-"parks"
-],
-"price": [
-2,
-3
-]
-},
-"north-park-hill": {
-"tags": [
-"quiet",
-"sfh",
-"space",
-"parks"
-],
-"price": [
-2,
-2
-]
-},
-"observatory-park": {
-"tags": [
-"quiet",
-"parks",
-"sfh"
-],
-"price": [
-3,
-4
-]
-},
-"platt-park": {
-"tags": [
-"walk",
-"quiet",
-"sfh"
-],
-"price": [
-2,
-3
-]
-},
-"rino": {
-"tags": [
-"arts",
-"walk",
-"new",
-"condo",
-"town",
-"downtown"
-],
-"price": [
-1,
-2
-]
-},
-"riverfront-park": {
-"tags": [
-"downtown",
-"walk",
-"parks",
-"condo"
-],
-"price": [
-1,
-3
-]
-},
-"south-park-hill": {
-"tags": [
-"quiet",
-"sfh",
-"parks",
-"walk"
-],
-"price": [
-2,
-3
-]
-},
-"sunnyside": {
-"tags": [
-"quiet",
-"sfh",
-"walk",
-"downtown"
-],
-"price": [
-2,
-2
-]
-},
-"university-hills": {
-"tags": [
-"space",
-"sfh",
-"condo"
-],
-"price": [
-1,
-2
-]
-},
-"university-park": {
-"tags": [
-"quiet",
-"sfh",
-"parks"
-],
-"price": [
-2,
-3
-]
-},
-"uptown-north-capitol-hill": {
-"tags": [
-"walk",
-"arts",
-"downtown",
-"condo"
-],
-"price": [
-1,
-2
-]
-},
-"virginia-village": {
-"tags": [
-"space",
-"sfh",
-"quiet"
-],
-"price": [
-1,
-2
-]
-},
-"washington-park": {
-"tags": [
-"parks",
-"walk",
-"sfh"
-],
-"price": [
-3,
-4
-]
-},
-"arvada": {
-"tags": [
-"space",
-"sfh",
-"parks",
-"walk"
-],
-"price": [
-2,
-2
-]
-},
-"aurora": {
-"tags": [
-"space",
-"new",
-"sfh",
-"golf",
-"town"
-],
-"price": [
-1,
-2
-]
-},
-"boulder": {
-"tags": [
-"parks",
-"walk",
-"arts",
-"sfh"
-],
-"price": [
-3,
-4
-]
-},
-"broomfield": {
-"tags": [
-"new",
-"space",
-"sfh",
-"golf",
-"town"
-],
-"price": [
-2,
-2
-]
-},
-"castle-rock": {
-"tags": [
-"new",
-"space",
-"parks",
-"sfh"
-],
-"price": [
-2,
-2
-]
-},
-"cherry-hills-village": {
-"tags": [
-"quiet",
-"golf",
-"space",
-"sfh"
-],
-"price": [
-4,
-4
-]
-},
-"englewood": {
-"tags": [
-"walk",
-"sfh",
-"space"
-],
-"price": [
-1,
-2
-]
-},
-"golden": {
-"tags": [
-"parks",
-"walk",
-"sfh",
-"ski"
-],
-"price": [
-2,
-3
-]
-},
-"lakewood": {
-"tags": [
-"parks",
-"space",
-"sfh",
-"town"
-],
-"price": [
-1,
-2
-]
-},
-"parker": {
-"tags": [
-"new",
-"space",
-"parks",
-"sfh",
-"golf"
-],
-"price": [
-2,
-2
-]
-},
-"aspen": {
-"tags": [
-"ski",
-"mtn",
-"walk",
-"arts",
-"golf"
-],
-"price": [
-4,
-4
-]
-},
-"breckenridge": {
-"tags": [
-"ski",
-"mtn",
-"walk"
-],
-"price": [
-3,
-4
-]
-},
-"copper-mountain": {
-"tags": [
-"ski",
-"mtn",
-"condo"
-],
-"price": [
-2,
-3
-]
-},
-"crested-butte": {
-"tags": [
-"ski",
-"mtn",
-"walk",
-"parks"
-],
-"price": [
-2,
-4
-]
-},
-"keystone": {
-"tags": [
-"ski",
-"mtn",
-"condo",
-"golf"
-],
-"price": [
-2,
-3
-]
-},
-"purgatory": {
-"tags": [
-"ski",
-"mtn",
-"parks"
-],
-"price": [
-2,
-3
-]
-},
-"steamboat-springs": {
-"tags": [
-"ski",
-"mtn",
-"walk",
-"parks"
-],
-"price": [
-2,
-4
-]
-},
-"telluride": {
-"tags": [
-"ski",
-"mtn",
-"walk",
-"arts"
-],
-"price": [
-4,
-4
-]
-},
-"vail": {
-"tags": [
-"ski",
-"mtn",
-"walk",
-"golf"
-],
-"price": [
-4,
-4
-]
-},
-"winter-park": {
-"tags": [
-"ski",
-"mtn",
-"parks",
-"condo"
-],
-"price": [
-1,
-3
-]
-}
-}
+ "note": "Price fit is a broad guide to typical home prices. Ask Nick for today’s numbers.",
+ "places": {
+  "belcaro": {
+   "tags": [
+    "quiet",
+    "parks",
+    "sfh"
+   ],
+   "price": [
+    4,
+    4
+   ]
+  },
+  "bonnie-brae": {
+   "tags": [
+    "quiet",
+    "walk",
+    "sfh"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "capitol-hill": {
+   "tags": [
+    "walk",
+    "arts",
+    "downtown",
+    "condo"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "central-park": {
+   "tags": [
+    "new",
+    "parks",
+    "sfh",
+    "town",
+    "space"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "cheesman-park": {
+   "tags": [
+    "parks",
+    "walk",
+    "condo",
+    "sfh"
+   ],
+   "price": [
+    1,
+    3
+   ]
+  },
+  "cherry-creek": {
+   "tags": [
+    "walk",
+    "arts",
+    "condo",
+    "town",
+    "sfh"
+   ],
+   "price": [
+    2,
+    4
+   ]
+  },
+  "city-park": {
+   "tags": [
+    "parks",
+    "golf",
+    "arts",
+    "sfh"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "congress-park": {
+   "tags": [
+    "walk",
+    "quiet",
+    "sfh",
+    "parks"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "cory-merrill": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "new"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "country-club": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "golf"
+   ],
+   "price": [
+    4,
+    4
+   ]
+  },
+  "downtown-denver": {
+   "tags": [
+    "walk",
+    "arts",
+    "downtown",
+    "condo"
+   ],
+   "price": [
+    1,
+    3
+   ]
+  },
+  "five-points": {
+   "tags": [
+    "arts",
+    "downtown",
+    "walk",
+    "town",
+    "sfh"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "hale": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "town"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "highland-lohi": {
+   "tags": [
+    "walk",
+    "arts",
+    "downtown",
+    "town",
+    "sfh",
+    "condo"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "hilltop": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "parks"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "jefferson-park": {
+   "tags": [
+    "downtown",
+    "town",
+    "new",
+    "walk"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "lowry": {
+   "tags": [
+    "new",
+    "parks",
+    "town",
+    "sfh",
+    "golf"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "montclair": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "parks"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "north-park-hill": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "space",
+    "parks"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "observatory-park": {
+   "tags": [
+    "quiet",
+    "parks",
+    "sfh"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "platt-park": {
+   "tags": [
+    "walk",
+    "quiet",
+    "sfh"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "rino": {
+   "tags": [
+    "arts",
+    "walk",
+    "new",
+    "condo",
+    "town",
+    "downtown"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "riverfront-park": {
+   "tags": [
+    "downtown",
+    "walk",
+    "parks",
+    "condo"
+   ],
+   "price": [
+    1,
+    3
+   ]
+  },
+  "south-park-hill": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "parks",
+    "walk"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "sunnyside": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "walk",
+    "downtown"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "university-hills": {
+   "tags": [
+    "space",
+    "sfh",
+    "condo"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "university-park": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "parks"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "uptown-north-capitol-hill": {
+   "tags": [
+    "walk",
+    "arts",
+    "downtown",
+    "condo"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "virginia-village": {
+   "tags": [
+    "space",
+    "sfh",
+    "quiet"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "washington-park": {
+   "tags": [
+    "parks",
+    "walk",
+    "sfh"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "arvada": {
+   "tags": [
+    "space",
+    "sfh",
+    "parks",
+    "walk"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "aurora": {
+   "tags": [
+    "space",
+    "new",
+    "sfh",
+    "golf",
+    "town"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "boulder": {
+   "tags": [
+    "parks",
+    "walk",
+    "arts",
+    "sfh"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "broomfield": {
+   "tags": [
+    "new",
+    "space",
+    "sfh",
+    "golf",
+    "town"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "castle-rock": {
+   "tags": [
+    "new",
+    "space",
+    "parks",
+    "sfh"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "cherry-hills-village": {
+   "tags": [
+    "quiet",
+    "golf",
+    "space",
+    "sfh"
+   ],
+   "price": [
+    4,
+    4
+   ]
+  },
+  "englewood": {
+   "tags": [
+    "walk",
+    "sfh",
+    "space"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "golden": {
+   "tags": [
+    "parks",
+    "walk",
+    "sfh",
+    "ski"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "lakewood": {
+   "tags": [
+    "parks",
+    "space",
+    "sfh",
+    "town"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "parker": {
+   "tags": [
+    "new",
+    "space",
+    "parks",
+    "sfh",
+    "golf"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "aspen": {
+   "tags": [
+    "ski",
+    "mtn",
+    "walk",
+    "arts",
+    "golf"
+   ],
+   "price": [
+    4,
+    4
+   ]
+  },
+  "breckenridge": {
+   "tags": [
+    "ski",
+    "mtn",
+    "walk"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "copper-mountain": {
+   "tags": [
+    "ski",
+    "mtn",
+    "condo"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "crested-butte": {
+   "tags": [
+    "ski",
+    "mtn",
+    "walk",
+    "parks"
+   ],
+   "price": [
+    2,
+    4
+   ]
+  },
+  "keystone": {
+   "tags": [
+    "ski",
+    "mtn",
+    "condo",
+    "golf"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "purgatory": {
+   "tags": [
+    "ski",
+    "mtn",
+    "parks"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "steamboat-springs": {
+   "tags": [
+    "ski",
+    "mtn",
+    "walk",
+    "parks"
+   ],
+   "price": [
+    2,
+    4
+   ]
+  },
+  "telluride": {
+   "tags": [
+    "ski",
+    "mtn",
+    "walk",
+    "arts"
+   ],
+   "price": [
+    4,
+    4
+   ]
+  },
+  "vail": {
+   "tags": [
+    "ski",
+    "mtn",
+    "walk",
+    "golf"
+   ],
+   "price": [
+    4,
+    4
+   ]
+  },
+  "winter-park": {
+   "tags": [
+    "ski",
+    "mtn",
+    "parks",
+    "condo"
+   ],
+   "price": [
+    1,
+    3
+   ]
+  },
+  "berkeley": {
+   "tags": [
+    "walk",
+    "parks",
+    "sfh",
+    "town"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "sloan-lake": {
+   "tags": [
+    "parks",
+    "walk",
+    "town",
+    "condo",
+    "sfh"
+   ],
+   "price": [
+    2,
+    4
+   ]
+  },
+  "wheat-ridge": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "space",
+    "parks"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "edgewater": {
+   "tags": [
+    "walk",
+    "parks",
+    "sfh"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "littleton": {
+   "tags": [
+    "quiet",
+    "parks",
+    "sfh",
+    "town"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "ken-caryl": {
+   "tags": [
+    "parks",
+    "quiet",
+    "sfh",
+    "space"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "highlands-ranch": {
+   "tags": [
+    "parks",
+    "sfh",
+    "new",
+    "space",
+    "golf"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "centennial": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "parks"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "lone-tree": {
+   "tags": [
+    "new",
+    "town",
+    "condo",
+    "sfh",
+    "golf"
+   ],
+   "price": [
+    2,
+    4
+   ]
+  },
+  "greenwood-village": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "golf",
+    "space"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "westminster": {
+   "tags": [
+    "parks",
+    "sfh",
+    "town",
+    "space"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "thornton": {
+   "tags": [
+    "new",
+    "sfh",
+    "space",
+    "town"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "louisville": {
+   "tags": [
+    "walk",
+    "quiet",
+    "sfh",
+    "parks"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "lafayette": {
+   "tags": [
+    "walk",
+    "arts",
+    "sfh",
+    "town"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "superior": {
+   "tags": [
+    "new",
+    "sfh",
+    "parks"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "erie": {
+   "tags": [
+    "new",
+    "sfh",
+    "space",
+    "golf"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "longmont": {
+   "tags": [
+    "walk",
+    "arts",
+    "sfh",
+    "space"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "evergreen": {
+   "tags": [
+    "mtn",
+    "space",
+    "quiet",
+    "parks"
+   ],
+   "price": [
+    2,
+    4
+   ]
+  },
+  "idaho-springs": {
+   "tags": [
+    "mtn",
+    "ski"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "georgetown": {
+   "tags": [
+    "mtn",
+    "ski",
+    "quiet"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "southmoor-park": {
+   "tags": [
+    "space",
+    "sfh",
+    "condo",
+    "quiet"
+   ],
+   "price": [
+    1,
+    3
+   ]
+  },
+  "washington-park-west": {
+   "tags": [
+    "walk",
+    "parks",
+    "sfh"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "west-highland": {
+   "tags": [
+    "walk",
+    "sfh",
+    "quiet",
+    "parks"
+   ],
+   "price": [
+    3,
+    3
+   ]
+  },
+  "wellshire": {
+   "tags": [
+    "quiet",
+    "sfh",
+    "golf",
+    "space"
+   ],
+   "price": [
+    3,
+    4
+   ]
+  },
+  "baker": {
+   "tags": [
+    "walk",
+    "arts",
+    "sfh",
+    "condo"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "whittier": {
+   "tags": [
+    "walk",
+    "sfh",
+    "arts",
+    "downtown"
+   ],
+   "price": [
+    2,
+    2
+   ]
+  },
+  "city-park-west": {
+   "tags": [
+    "walk",
+    "condo",
+    "arts",
+    "downtown",
+    "parks"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  },
+  "university": {
+   "tags": [
+    "walk",
+    "condo",
+    "sfh",
+    "arts"
+   ],
+   "price": [
+    2,
+    3
+   ]
+  },
+  "washington-virginia-vale": {
+   "tags": [
+    "space",
+    "sfh",
+    "condo",
+    "parks",
+    "quiet"
+   ],
+   "price": [
+    1,
+    2
+   ]
+  }
+ }
 }
