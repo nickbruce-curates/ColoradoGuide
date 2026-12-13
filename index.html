@@ -347,6 +347,140 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .resume{margin-top:14px}.rchips{display:flex;gap:8px;overflow-x:auto;padding:6px 0 2px;scrollbar-width:none}.rchips::-webkit-scrollbar{display:none}
 .rchips a{flex:none;white-space:nowrap;padding:8px 14px;border-radius:99px;background:var(--panel);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
 @media(min-width:700px) and (max-width:999px){.qtiles{gap:10px}.qtile{aspect-ratio:1/1;padding:10px}.qtile b{font-size:15px}.qtile .qmeta{font-size:9.5px;letter-spacing:.06em}}
+
+.sbar{position:relative;margin:0}.sbar input{width:100%;min-height:52px;padding:0 18px 0 46px;border:1px solid var(--line);border-radius:999px;background:var(--panel);font-size:17px;color:inherit}
+.sbar:before{content:"";position:absolute;left:18px;top:50%;width:14px;height:14px;margin-top:-9px;border:2px solid currentColor;border-radius:50%;opacity:.55;pointer-events:none}
+.sbar:after{content:"";position:absolute;left:31px;top:50%;width:7px;height:2px;margin-top:6px;background:currentColor;transform:rotate(45deg);opacity:.55;pointer-events:none}
+.schips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0}.schips button{min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;font-size:14px;cursor:pointer}
+.sgrp{margin:26px 0 0}.sgrp h2{font-size:20px;margin:0 0 4px}.sres{display:block;padding:14px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.sres b{display:block;font-size:17px}.sres .small{display:block}.sres p{margin:6px 0 0}.sres .btns{margin-top:10px}.shome{padding-top:22px!important;padding-bottom:6px!important}
+
+.gc-hole{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:8px 0 14px}.gc-hole h2{margin:0;font-size:30px}
+.gc-par{display:flex;gap:6px;align-items:center}.gc-par button{min-width:44px;min-height:40px;border:1px solid var(--line);border-radius:999px;background:transparent;color:inherit;font-weight:600}.gc-par button.on{background:var(--ink,#1b2430);color:var(--bg,#fff);border-color:transparent}
+.gc-pl{display:grid;grid-template-columns:1fr auto auto;gap:10px 14px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.gc-pl input{font:inherit;border:0;background:transparent;color:inherit;font-weight:600;min-width:0;padding:6px 0}
+.gc-step{display:flex;align-items:center;gap:6px}.gc-step button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:inherit;font-size:22px;line-height:1}.gc-step b{min-width:30px;text-align:center;font-size:24px}.gc-step small{display:block;text-align:center;font-size:11px;opacity:.65}
+.gc-grid{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}.gc-grid th,.gc-grid td{border:1px solid var(--line);padding:6px 2px;text-align:center}.gc-grid td.cur{outline:2px solid var(--coral);outline-offset:-2px}.gc-grid .lab{text-align:left;padding-left:6px;white-space:nowrap;max-width:70px;overflow:hidden;text-overflow:ellipsis}
+.gc-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}.gc-under{color:#1f8a3b;font-weight:700}.gc-over{color:var(--coral)}
+.gc-meas{font-size:44px;font-weight:700;margin:6px 0 2px}
+
+:root{--wine:light-dark(#7b2d3b,#e48a9b)}
+.qtiles{grid-auto-flow:dense}.qtile.wtile{grid-column:1/-1;aspect-ratio:auto;min-height:168px;padding:16px 18px}.qtile.wtile b{font-size:26px;font-family:"Instrument Serif",serif;font-weight:400}.qtile.wtile .wsub{font-size:14px;color:rgba(255,255,255,.92);max-width:36ch}
+@media(min-width:700px){.qtile.wtile{min-height:200px;padding:20px 24px}.qtile.wtile b{font-size:34px}}
+.wcard{padding:20px;border:1px solid var(--line);border-radius:16px;background:var(--panel);display:flex;flex-direction:column;gap:8px;color:var(--ink);text-decoration:none}.wcard h3{margin:2px 0 0;font-size:20px;line-height:1.2}.wcard p{margin:0}
+.wcard.wlk{border-style:dashed;background:transparent}.wcard.wlk h3{color:var(--soft)}
+.wtop{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:6px}
+.wstep{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--wine)}
+.wsplurge,.wnick{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:#7b2d3b;color:#fff}.wnick{background:var(--ink);color:var(--bg)}
+.wfit{padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--wine) 9%,var(--panel))}
+.wvint{display:flex;flex-wrap:wrap;gap:6px}.wvint span{font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}.wvint span b{font-weight:700}
+.wvint .rdy{border-color:color-mix(in srgb,var(--wine) 55%,var(--line));background:color-mix(in srgb,var(--wine) 7%,var(--panel))}.wvint .fut{border-style:dashed}
+.wbtns{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:4px}
+.wfav{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:inherit;font:inherit;font-size:14px;cursor:pointer}.wfav.on{border-color:var(--wine);background:color-mix(in srgb,var(--wine) 14%,var(--panel));font-weight:600}
+.wdeep{border-top:1px solid var(--line);padding-top:12px;margin-top:4px;display:grid;gap:12px}.wdeep h4{margin:0 0 3px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.wnext{display:flex;flex-wrap:wrap;gap:6px}.wnext a{padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.wladder h2{display:flex;flex-direction:column;gap:2px;margin:34px 0 4px;font-size:26px}.wladder h2 .n{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--wine);font-family:inherit}
+.wlvls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.wlvl{text-align:left;padding:18px;border:1.5px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:4px}.wlvl:hover{border-color:var(--wine)}.wlvl b{font-size:19px}.wlvl span{color:var(--soft);font-size:14.5px}.wlvl em{font-style:normal;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--wine)}
+.wdoors{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}.wdoor{display:block;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel);color:var(--ink);text-decoration:none}.wdoor:hover{border-color:var(--wine)}.wdoor b{display:block;font-size:18px}.wdoor span{display:block;color:var(--soft);font-size:14.5px;margin-top:4px}
+.wready{border-color:color-mix(in srgb,var(--wine) 45%,var(--line))}
+.wsample{display:inline-block;margin:0 0 12px;padding:6px 12px;border-radius:10px;background:color-mix(in srgb,#d9a03a 16%,var(--panel));font-size:14px}
+.wgate{margin-top:22px;border-color:color-mix(in srgb,var(--wine) 45%,var(--line))}
+.wsteps{display:grid;gap:10px;margin:18px 0 0}.wsrow{padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}.wsrow p{margin:4px 0 0}.wsrow.wlk{border-style:dashed;background:transparent;color:var(--soft)}
+.wrest .mxgo{margin-top:auto;font-weight:600;color:var(--wine)}
+.wchips{display:flex;flex-wrap:wrap;gap:6px}.wchips span{font-size:13.5px;padding:5px 11px;border-radius:999px;background:color-mix(in srgb,var(--wine) 9%,var(--panel))}
+.wform label{display:block;font-weight:600;margin:14px 0 5px}.wform input:not([type=checkbox]),.wform select,.wform textarea{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit;box-sizing:border-box}
+.wform textarea{font-family:ui-monospace,monospace;font-size:13px;resize:vertical}
+.wchecks{border:0;padding:0;margin:14px 0 0}.wchecks legend{font-weight:600;padding:0;margin-bottom:6px}.wchecks label,.wconsent{display:flex!important;gap:10px;align-items:center;font-weight:400!important;margin:6px 0!important}.wchecks input,.wconsent input{width:20px;height:20px;flex:none}
+
+.plans{display:grid;gap:8px;margin-top:6px}.plan{display:flex;align-items:center;justify-content:space-between;gap:14px;text-align:left;padding:14px 16px;border:1.5px solid var(--line);border-radius:14px;background:var(--panel);color:var(--ink);font:inherit;cursor:pointer}.plan.on{border-color:var(--wine);background:color-mix(in srgb,var(--wine) 6%,var(--panel))}.plan b{display:block;font-size:16px}.plan em{display:block;font-style:normal;color:var(--soft);font-size:13.5px;margin-top:2px;line-height:1.35}.plan span{flex:1;min-width:0}.plan strong{flex:none;font-size:17px;white-space:nowrap}
+.paywall .plans{margin:14px 0 4px}
+.wmoms{display:flex;flex-wrap:wrap;gap:8px}.wmoms .chip{display:inline-flex;align-items:center;text-decoration:none;color:var(--ink)}.wmoms .chip.on{color:var(--bg)}
+
+/* 2.0 core */
+.qtiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:700px){.qtiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+@media(min-width:1100px){.qtiles{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.hl2{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.hl2 .season{min-height:0;aspect-ratio:5/2;padding:14px 16px;gap:3px}
+.hl2 .season .tag{font-size:10.5px;padding:3px 9px}
+.hl2 .season h3{font-size:21px}
+.hl2 .season p{flex:none;font-size:13px;line-height:1.35;max-width:44ch;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.hl2 .season .mxgo{font-size:13px;padding:5px 11px}
+@media(min-width:1100px){.hl2 .season{aspect-ratio:3/1}}
+@media(max-width:600px){.hl2 .season{aspect-ratio:8/3;padding:12px 14px}.hl2 .season h3{font-size:19px}.hl2 .season p{-webkit-line-clamp:1}}
+.skime{position:absolute;width:18px;height:18px;margin:-9px 0 0 -9px;border-radius:50%;background:#1a73e8;border:3px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.45);z-index:6;pointer-events:none}
+.skime::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(26,115,232,.6);animation:lpulse 2s ease-out infinite}
+@keyframes lpulse{from{transform:scale(.45);opacity:1}to{transform:scale(1.5);opacity:0}}
+@media (prefers-reduced-motion:reduce){.skime::after{animation:none}}
+.skiacc{position:absolute;aspect-ratio:1;min-width:24px;transform:translate(-50%,-50%);border-radius:50%;background:rgba(26,115,232,.14);border:1px solid rgba(26,115,232,.4);z-index:5;pointer-events:none}
+.skipin{position:absolute;width:0;height:0;z-index:6;pointer-events:none;line-height:1.2}
+.skipin i{position:absolute;left:-15px;top:-15px;width:30px;height:30px;border-radius:50%;background:#e2557a;color:#fff;font:700 14px/26px system-ui,sans-serif;font-style:normal;text-align:center;border:2px solid #fff;box-shadow:0 1px 5px rgba(0,0,0,.45);box-sizing:border-box}
+.skipin span{position:absolute;left:0;top:18px;transform:translateX(-50%);background:rgba(11,15,20,.86);color:#fff;font:600 11.5px/1.2 system-ui,sans-serif;padding:3px 8px;border-radius:99px;white-space:nowrap}
+.liftbar .lme{display:inline-flex;align-items:center;gap:5px}
+.liftbar .lme.on{background:#1a73e8;border-color:#1a73e8;color:#fff}
+@media(max-width:430px){.liftbar .lhint{display:none}}
+.livepill{position:absolute;left:12px;right:12px;bottom:calc(env(safe-area-inset-bottom) + 36px);z-index:10;display:flex;gap:8px;align-items:center;flex-wrap:wrap;max-width:620px;margin:0 auto;background:#fff;color:#16233a;border-radius:16px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:14px;line-height:1.3}
+.livepill[hidden]{display:none}
+.livepill>span{flex:1 1 180px;display:flex;align-items:center;gap:8px;font-weight:600;flex-wrap:wrap}
+.livepill em{font-style:normal;font-weight:400;color:#5b6673;font-size:12.5px}
+.livepill .btn.ghost{color:#16233a;border-color:#c9d1db}
+.ldot{width:10px;height:10px;border-radius:50%;background:#1a73e8;box-shadow:0 0 0 3px rgba(26,115,232,.25);flex:none}
+.livesheet{z-index:11;color:#16233a}
+.livesheet p,.livesheet label{flex:1 1 100%}
+.livesheet input{flex:1 1 100%;font:inherit;padding:10px 12px;border:1px solid #c9d1db;border-radius:10px;background:#fff;color:#16233a}
+.livesheet .plans{flex:1 1 100%}
+.livesheet .btns{margin:0}
+.livegate ul li{margin:4px 0}
+.srow{display:flex;gap:8px;margin-top:6px}.srow input{flex:1;min-width:0;font:inherit;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink)}
+.spots{display:flex;flex-direction:column;gap:12px;margin:4px 0 16px}
+.spot{display:flex;align-items:center;gap:10px}
+.spot>i{font-style:normal;width:36px;height:36px;border-radius:50%;background:#e2557a;color:#fff;font-weight:700;display:grid;place-items:center;flex:none}
+.spot>span{flex:1;min-width:0;display:flex;flex-direction:column}
+.spot em{font-style:normal;font-size:13px;color:var(--soft)}
+.wrank{display:inline-grid;place-items:center;min-width:28px;height:28px;border-radius:99px;background:var(--wine);color:#fff;font-weight:700;font-size:13.5px;padding:0 8px;box-sizing:border-box}
+.wnsay{border-left:3px solid var(--wine);padding:2px 0 2px 10px}
+.wnsay .st{color:#c8901c;letter-spacing:1px}
+.wask{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:14px}
+.wask span{font-weight:600}
+.wcopy{font:inherit;font-size:12.5px;font-weight:600;padding:3px 10px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.wsrow2{display:flex;gap:10px;flex-wrap:wrap;max-width:720px}.wsrow2 .search{flex:1 1 260px;min-width:0}.wsrow2 select{font:inherit;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);flex:0 1 220px}
+.wgrapes{grid-template-columns:repeat(auto-fill,minmax(min(100%,165px),1fr));gap:10px}.wgr{padding:14px}.wgr h3{font-size:19px;margin:4px 0 2px}.wgr p{margin:2px 0 0;font-size:12.5px;line-height:1.35}
+.won{font-size:11.5px;font-weight:700;padding:3px 10px;border-radius:999px;background:#1f7a45;color:#fff}
+.watp{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 20px;font-weight:600}
+.watp select{font:inherit;font-weight:500;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);max-width:100%}
+
+.hero-ph.slim{aspect-ratio:16/5;max-height:260px;margin:4px 0 22px}
+@media(max-width:700px){.hero-ph.slim{aspect-ratio:16/7}}
+.rstrip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 22px}
+.rstrip div{border-top:2px solid var(--coral);padding-top:8px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.rstrip b{font-family:"Instrument Serif",serif;font-size:34px;font-weight:400;line-height:1}
+.rstrip span{font-size:14px;line-height:1.3}
+.rstrip small{font-size:12px;color:var(--muted)}
+@media(max-width:600px){.rstrip{gap:8px}.rstrip b{font-size:26px}.rstrip span{font-size:12.5px}.rstrip small{font-size:11px}}
+.cmp-cards,.cmp-hint{display:none}
+.cmp-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;padding:0 16px 16px}
+.cmp-ph{display:block;margin:0 -16px 10px;aspect-ratio:16/8;background:var(--line)}
+.cmp-ph img{width:100%;height:100%;object-fit:cover;display:block}
+.cmp-card h3{margin:0 0 8px}.cmp-card h3 a{color:inherit;text-decoration:none}
+.cmp-nums{display:flex;gap:18px;margin:0 0 10px}.cmp-nums small{display:block;color:var(--muted);font-size:12px}.cmp-nums b{font-size:19px}
+.cmp-card dl{margin:0}.cmp-card dt{font-weight:600;font-size:13px;margin-top:8px}.cmp-card dd{margin:2px 0 0;font-size:15px;line-height:1.45}
+@media(max-width:700px){#cmp.scroll{overflow:visible}.cmp-t{display:none}.cmp-hint{display:block;margin:8px 0 0;text-align:center}
+ .cmp-cards{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin:0 -4px}
+ .cmp-card{flex:0 0 88%;scroll-snap-align:center}}
+#list.grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px}
+#list .card{padding:14px;gap:6px}#list .card .ph{margin:-14px -14px 4px;aspect-ratio:16/8}
+#list .card h3{font-size:21px}
+@media(max-width:600px){#list.grid{grid-template-columns:1fr 1fr;gap:10px}#list .card{padding:10px;gap:4px}#list .card .ph{margin:-10px -10px 4px;aspect-ratio:4/3}
+ #list .card h3{font-size:17px;line-height:1.15}#list .card p.clamp2{font-size:13px!important;-webkit-line-clamp:2}#list .card .meta{font-size:11px;gap:4px}#list .card .meta span{padding:2px 6px}}
+.tweek{margin:18px 0 0;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.tweek.tw-top{margin:0 0 22px}
+.twh{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.twh h3{margin:0}
+.tweek ul{list-style:none;margin:0;padding:0}
+.tweek li{display:flex;align-items:center;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.twd{display:flex;flex-direction:column;align-items:center;min-width:42px;font-size:11px;text-transform:uppercase;color:var(--muted);line-height:1.1}
+.twd b{font-size:20px;color:var(--ink)}
+.twa{flex:1;min-width:0;display:flex;flex-direction:column}.twa b{font-size:15px}.twa small{color:var(--muted);font-size:12.5px}
 </style>
 </head>
 <body>
@@ -354,7 +488,7 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 <a class="brand" href="#home" aria-label="Nick Bruce Colorado Guide, home"><span>Colorado Guide</span></a>
 <nav id="nav" aria-label="Main">
 <div class="dd" id="dd"><button class="ddbtn" id="ddbtn" aria-expanded="false" aria-haspopup="true" aria-controls="ddmenu">Explore <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-<div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>32 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>25 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>13 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
+<div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>41 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>25 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>13 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
 <a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a>
 </nav>
 <div class="hact"><a href="#match" class="hfm">Find my match</a><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ml">Menu</span></button></div></div></header>
@@ -384,7 +518,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 let saved=store.get('ng-saved',[]);
 const FREE=['cherry-creek','washington-park','highland-lohi','boulder','golden','vail'];
 const PRICE=()=>window.GUIDE_PRICE||'$4.99';
-const APP_VERSION='1.2';
+const APP_VERSION='2.0';
 let unlocked=store.get('ng-unlocked',false);
 const native=()=>!!window.Capacitor?.isNativePlatform?.();
 const isOpen=id=>unlocked||FREE.includes(id);
@@ -392,13 +526,13 @@ const lockIcon='<svg width="11" height="11" viewBox="0 0 24 24" fill="currentCol
 function paywall(what){
   const nat=native();
   return `<div class="paywall"><h3>Unlock the full guide</h3>
-  <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} ${nat?'One time, '+PRICE()+'.':'Free on the web with your email, or '+PRICE()+' in the app.'}</p>
+  <p style="margin:0">${what?esc(what)+' is part of the full guide.':'The full guide opens every place and tool.'} ${nat?'One time purchase.':'Free on the web with your email, or '+PRICE()+' in the app.'}</p>
   <ul><li>All 79 neighborhoods, Front Range towns and mountain towns</li><li>Every match result: mountains, trails, restaurants, shows, coffee, bars and golf</li><li>Census snapshots for every place</li><li>Side by side compare</li><li>Active Life: pickleball, golf, running clubs, cycling and skiing, with local picks</li><li>Living in Colorado for Denver and Boulder</li><li>Weekly market updates, forever</li></ul>
-  <div class="btns">${nat?`<button class="btn" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<button class="btn" data-lead="unlock">Unlock free with your email</button><a class="btn ghost sm" href="#get-app">Get the app</a>`}</div>
+  ${nat?planPicker('guide'):''}<div class="btns">${nat?`<button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button>`:`<button class="btn" data-lead="unlock">Unlock free with your email</button><a class="btn ghost sm" href="#get-app">Get the app</a>`}</div>
   <p class="small muted" style="margin:12px 0 0">Have a code from your agent? Tap I have a code.</p></div>`;
 }
 function gateMore(what){const nat=native();return `<div class="panel" style="margin-top:18px;text-align:center"><h3 style="margin:0 0 6px">${esc(what)} in the full guide</h3><p class="muted" style="margin:0 0 12px">Free shows your top three. The full guide shows six.</p><div class="btns" style="justify-content:center">${nat?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div></div>`}
-const SEC={denver:['Denver neighborhoods','Thirty two profiles inside the city, from historic blocks to downtown condos.'],metro:['Metro & Front Range','Twenty five communities from Boulder County to Castle Rock, everything up to the foot of Lookout Mountain.'],mountains:['Mountain towns','Thirteen mountain towns past Lookout Mountain, for ski weekends, summers and second homes.']};
+const SEC={denver:['Denver neighborhoods','Forty one profiles inside the city, from historic blocks to downtown condos.'],metro:['Metro & Front Range','Twenty five communities from Boulder County to Castle Rock, everything up to the foot of Lookout Mountain.'],mountains:['Mountain towns','Thirteen mountain towns past Lookout Mountain, for ski weekends, summers and second homes.']};
 const heartSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
 const P=id=>G.profiles.find(p=>p.id===id);
@@ -461,10 +595,22 @@ function shortlistSets(){
   </div></section>`;
 }
 function filmTag(){const t=matchMedia('(max-aspect-ratio:1/1)').matches;return `<video class="film-v" autoplay muted loop playsinline preload="auto" poster="img/film/${t?'poster-tall':'poster'}.jpg" aria-hidden="true"><source src="img/film/${t?'home-video-tall':'home-video'}.mp4" type="video/mp4"></video>`}
+
+function thisWeek(opt){
+  const S=(CN&&CN.shows)||[],V={};((MX&&MX.show&&MX.show.items)||[]).forEach(v=>V[v.id]=v);if(!S.length)return '';
+  const pad=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  const d0=new Date(),t0=iso(d0),d1=new Date(d0);d1.setDate(d1.getDate()+6);const t1=iso(d1);
+  const tier=v=>v.tags.includes('big')?3:['fillmore','paramount','boettcher','ogden'].includes(v.id)?2:1;
+  const L=S.filter(x=>{const v=V[x.v];return v&&(v.tags.includes('denver')||v.tags.includes('metro'))&&(x.end||x.d)>=t0&&x.d<=t1})
+    .sort((a,b)=>tier(V[b.v])-tier(V[a.v])||a.d.localeCompare(b.d)).slice(0,opt&&opt.n||5).sort((a,b)=>(a.d<t0?t0:a.d).localeCompare(b.d<t0?t0:b.d));
+  if(!L.length)return '';
+  const row=x=>{const v=V[x.v],ds=x.d<t0?t0:x.d,dd=new Date(ds+'T12:00:00');return `<li><span class="twd"><b>${dd.getDate()}</b>${dd.toLocaleString('en-US',{month:'short'})}</span><span class="twa"><b>${esc(x.a)}</b><small>${esc(v.name)}${x.end&&x.end!==x.d?' · through '+esc(new Date(x.end+'T12:00:00').toLocaleString('en-US',{month:'short',day:'numeric'})):''}</small></span>${v.url?`<a class="btn ghost sm" href="${esc(v.url)}" target="_blank" rel="noopener" data-trk="week-tickets">Tickets</a>`:''}</li>`};
+  return `<div class="tweek${opt&&opt.cls?' '+opt.cls:''}"><div class="twh"><h3>This week in Denver</h3><a class="small" href="#match-show">Find my show →</a></div><p class="small muted" style="margin:0 0 8px">The biggest stages in the next seven days.</p><ul>${L.map(row).join('')}</ul></div>`;
+}
 function seasonCard(){const mo=new Date().getMonth(),w=mo>=10||mo<=3;
   const c=w?{h:'#lift',img:'img/hero/ski-maps.jpg',tag:'Ski season',t:'Ski & ride maps',d:'Painted trail maps for 17 mountains. Every run and lift, and they open on the chairlift with no signal.',go:'Open the maps'}
            :{h:'#match-trails',img:'img/hero/my-log.jpg',tag:'Trail season',t:'Trails',d:'Hikes, runs, mountain bike trails and road rides matched to how you like to get outside.',go:'Find my trail'};
-  return `<section class="band" style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:16px">Right now in Colorado</h2><div class="hl2"><a class="mxcard ph season" href="${c.h}" style="--c:var(--glacier)"><img src="${c.img}" alt="" decoding="async"><span class="tag">${c.tag}</span><h3>${c.t}</h3><p>${c.d}</p><span class="mxgo">${c.go} →</span></a><a class="mxcard ph season" href="#match-show" style="--c:#0e7490"><img src="img/film/show-wide.jpg" alt="" loading="lazy" decoding="async"><span class="tag">This month</span><h3>Shows</h3><p>Real shows on Colorado stages this month, from Red Rocks to the jazz clubs, matched to your sound.</p><span class="mxgo">Find my show →</span></a></div></div></section>`}
+  return `<section class="band" style="padding-top:0"><div class="wrap"><h2 style="margin-bottom:16px">Right now in Colorado</h2><div class="hl2"><a class="mxcard ph season" href="${c.h}" style="--c:var(--glacier)"><img src="${c.img}" alt="" decoding="async"><span class="tag">${c.tag}</span><h3>${c.t}</h3><p>${c.d}</p><span class="mxgo">${c.go} →</span></a><a class="mxcard ph season" href="#match-show" style="--c:#0e7490"><img src="img/film/show-wide.jpg" alt="" loading="lazy" decoding="async"><span class="tag">This month</span><h3>Shows</h3><p>Real shows on Colorado stages this month, from Red Rocks to the jazz clubs, matched to your sound.</p><span class="mxgo">Find my show →</span></a></div>${thisWeek()}</div></section>`}
 const MXPH={quiz:['img/film/homes.jpg','var(--gold)'],ski:['img/film/ski.jpg','var(--glacier)'],trails:['img/film/trails.jpg','var(--pine)'],eat:['img/film/eat.jpg','var(--coral)'],coffee:['img/film/coffee.jpg','#8a5a3b'],show:['img/film/show.jpg','#0e7490'],lounge:['img/film/lounge.jpg','var(--plum)'],golf:['img/me/golf.jpg','#2f6b3a']};
 function mxCards(){const c=[{k:'quiz',p:'quiz',t:'Neighborhoods',d:`${['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'][QS.length]||QS.length} quick questions to find the Colorado neighborhoods that fit how you live.`,n:QS.length},...MX.order.map(k=>({k:'match-'+k,p:k,t:MX[k].title,d:MX[k].intro,n:MX[k].questions.length}))];return c.sort((a,b)=>ABC(a.t,b.t))}
 const mxDone=c=>c.p==='quiz'?quiz.step>=QS.length:!!(mstate[c.p]&&MX[c.p]&&mstate[c.p].step>=MX[c.p].questions.length);
@@ -474,7 +620,7 @@ function homeTiles(){if(!MX||!MX.order)return '';const cs=mxCards();
   const tools=`<a class="qtile tool" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">17 mountains</span><b>Ski &amp; ride maps</b></a><a class="qtile tool" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">${Object.keys(MYLOG).length?Object.keys(MYLOG).length+' logged':'Your season'}</span><b>My Colorado log</b></a>`;
   const done=cs.filter(mxDone),sv=(store.get('ng-saved',[])||[]).length;
   const resume=(done.length||sv)?`<div class="resume"><span class="small muted">Pick up where you left off</span><div class="rchips">${done.slice(0,4).map(c=>`<a href="#${c.k}">${MXRES[c.p]} →</a>`).join('')}${sv?`<a href="#saved">My shortlist (${sv}) →</a>`:''}</div></div>`:'';
-  return `<section class="band qband"><div class="wrap"><div class="sec-head qhead"><h2>Find my match</h2><a class="qall" href="#match">All matches →</a></div><p class="muted" style="margin:6px 0 0">Pick one. A few quick questions, then picks that fit you.</p>${resume}<div class="qtiles">${cs.map(tile).join('')}${tools}</div></div></section>`}
+  return `<section class="band qband"><div class="wrap"><div class="sec-head qhead"><h2>Find my match</h2><a class="qall" href="#match">All matches →</a></div><p class="muted" style="margin:6px 0 0">Pick one. A few quick questions, then picks that fit you.</p>${resume}<div class="qtiles">${homeGrid(cs,tile,tools)}</div></div></section>`}
 function home(){
   const ms=M.metro,S=sky();window._phase=S.k;
   return `<section class="hero film">${filmTag()}<div class="film-shade"></div><div class="wrap">
@@ -483,6 +629,7 @@ function home(){
   <p style="max-width:52ch">79 places worth knowing, from the coffee to the trails. Find the ones that fit you.</p>
   <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#explore">Explore Colorado</a></div>
   </div></section>
+  ${homeSearch()}
   ${homeTiles()}
   ${seasonCard()}
 `;
@@ -548,17 +695,19 @@ function profile(id){
 function living(){
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / Living in Colorado</div>
-  <h1>Living in Colorado</h1><p class="muted" style="margin:10px 0 22px">A relocation guide to Denver and Boulder, the two places most people start.</p>
+  <img class="hero-ph slim" src="img/n/city-park.jpg" alt="Denver skyline from City Park at sunset" decoding="async"><h1>Living in Colorado</h1><p class="muted" style="margin:10px 0 18px">A relocation guide to Denver and Boulder, the two places most people start.</p>
+  <div class="rstrip" id="lrank"></div>
   <div class="chips" id="city"><button class="chip on" data-city="denver">Denver</button><button class="chip" data-city="boulder">Boulder</button></div>
   <div class="tabs" id="ltabs">${['Overview','Economy','Getting around','Schools','Food','Music','Things to do','Active life','Shopping','Events','Fun facts'].map((t,i)=>`<button class="${i?'':'on'}" data-tab="${i}">${t}</button>`).join('')}</div>
   <div id="lbody"></div></div></section>`;
 }
 function renderLiving(){
   const C=R[$('#city .on').dataset.city],t=+$('#ltabs .on').dataset.tab;
+  const lr=$('#lrank');if(lr)lr.innerHTML=(C.rankings||[]).slice(0,3).map(r=>`<div><b>${esc(r[0])}</b><span>${esc(r[1])}</span><small>${esc(r[2])}</small></div>`).join('');
   const L=(o)=>`<div class="lists">${Object.entries(o).map(([k,v])=>`<div><h4>${esc(k)}</h4><ul>${v.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}</div>`;
   const pop=C.population;
   const body=[
-   ()=>`<div class="split"><div><h2>${esc(C.city)}</h2>${C.intro.map(x=>`<p>${esc(x)}</p>`).join('')}</div><div><div class="rank">${C.rankings.map(r=>`<div><b>${esc(r[0])}</b>${esc(r[1])}<br><small class="muted">${esc(r[2])}</small></div>`).join('')}</div>
+   ()=>`<div class="split"><div><h2>${esc(C.city)}</h2>${C.intro.map(x=>`<p>${esc(x)}</p>`).join('')}</div><div>
      <div class="panel"><h4>In the news</h4><p style="margin:0">${esc(C.news)}</p></div></div></div>
      <h3 style="margin:28px 0 12px">Climate</h3>${C.climateNote?`<p class="muted">${esc(C.climateNote)}</p>`:''}<div class="grid">${C.climate.map(c=>`<div class="panel"><h4>${esc(c[0])}</h4><p style="margin:0">${esc(c[1])}</p></div>`).join('')}</div>`,
    ()=>`<div class="stats" style="margin-bottom:12px"><div class="stat"><small>${esc(pop.label)}</small><b>${esc(pop.value)}</b><small>${esc(pop.note)}</small></div>${pop.facts.map(f=>`<div class="stat"><small>${esc(f[0])}</small><b>${esc(f[1])}</b></div>`).join('')}</div>
@@ -583,7 +732,7 @@ function compare(){
   const pick=store.get('ng-cmp',['cherry-creek','washington-park','hilltop']);
   const sel=i=>`<select data-cmp="${i}" aria-label="Place ${i+1}"><option value="">Choose a place</option>${['denver','metro'].map(k=>`<optgroup label="${SEC[k][0]}">${opts.filter(p=>p.section===k).map(p=>`<option value="${p.id}"${pick[i]===p.id?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>`;
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Compare</div>
-  <h1>Compare places side by side</h1><p class="muted" style="margin:10px 0 22px">Choose up to three neighborhoods or towns.</p>
+  <img class="hero-ph slim" src="img/n/boulder.jpg" alt="Boulder from above, with the Flatirons behind" decoding="async"><h1>Compare places side by side</h1><p class="muted" style="margin:10px 0 22px">Choose up to three neighborhoods or towns. On a phone, swipe through the cards.</p>
   <div class="three" style="margin-bottom:24px">${[0,1,2].map(sel).join('')}</div><div class="scroll" id="cmp"></div></div></section>`;
 }
 function renderCompare(){
@@ -592,7 +741,9 @@ function renderCompare(){
   if(!ps.length){$('#cmp').innerHTML='<div class="empty">Choose a place to start.</div>';return}
   const row=(l,f,n)=>`<tr><th scope="row">${l}</th>${ps.map(p=>`<td class="${n?'n':''}">${f(p)}</td>`).join('')}</tr>`;
   const c=p=>p.census;
-  $('#cmp').innerHTML=`<table><thead><tr><th></th>${ps.map(p=>`<th><a href="#p-${p.id}">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>
+  const hv=p=>M.areas[p.id]?.median,rs=p=>c(p)?fmt(c(p).residents):p.census2?fmt(p.census2.residents):'—';
+  const card=p=>`<article class="cmp-card"><a class="cmp-ph" href="#p-${p.id}"><img src="img/n/${p.id}-s.jpg" alt="" loading="lazy" decoding="async"></a><h3><a href="#p-${p.id}">${esc(p.name)}</a></h3><div class="cmp-nums">${hv(p)?`<div><small>Typical home value</small><b>${esc(hv(p))}</b></div>`:''}<div><small>Residents</small><b>${rs(p)}</b></div></div><dl><dt>Homes</dt><dd>${esc(p.columns[0].text)}</dd><dt>Daily life</dt><dd>${esc(p.columns[1].text)}</dd><dt>Tradeoffs</dt><dd>${esc(p.columns[2].text)}</dd></dl></article>`;
+  $('#cmp').innerHTML=`<div class="cmp-cards">${ps.map(card).join('')}</div>${ps.length>1?'<p class="cmp-hint small muted">Swipe for the next place</p>':''}<table class="cmp-t"><thead><tr><th></th>${ps.map(p=>`<th><a href="#p-${p.id}">${esc(p.name)}</a></th>`).join('')}</tr></thead><tbody>
   ${ps.some(p=>M.areas[p.id]?.median)?row('Typical home value',p=>esc(M.areas[p.id]?.median||'—'),1):''}
   ${row('Residents',p=>c(p)?fmt(c(p).residents):p.census2?fmt(p.census2.residents):'—',1)}
   ${row('Homes',p=>esc(p.columns[0].text))}${row('Daily life',p=>esc(p.columns[1].text))}${row('Tradeoffs',p=>esc(p.columns[2].text))}
@@ -829,7 +980,7 @@ function loadAnalytics(){
 /* ===== Settings: app icon choice (iOS app only) ===== */
 const AppIconP=()=>window.Capacitor?.Plugins?.AppIcon||(window.Capacitor?.registerPlugin?window.Capacitor.registerPlugin('AppIcon'):null);
 function settingsView(){
-  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><h1>Settings</h1><p class="small muted" style="margin:6px 0 0">Nick Curates: Colorado Guide · Version ${APP_VERSION}</p>
+  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / Settings</div><img class="hero-ph slim" src="img/n/washington-park.jpg" alt="Washington Park lake in Denver" decoding="async"><h1>Settings</h1><p class="small muted" style="margin:6px 0 0">Nick Curates: Colorado Guide · Version ${APP_VERSION}</p>
   ${native()?`<div class="panel" style="margin-top:22px"><h4>App icon</h4><p class="muted" style="margin:0 0 14px">Choose the look you like on your home screen.</p>
   <div class="iconpick" id="iconpick"><button data-icon="" aria-pressed="false"><img src="icons/icon-180.png" alt=""><span>Ivory</span></button><button data-icon="AppIcon-Navy" aria-pressed="false"><img src="icons/icon-navy-180.png" alt=""><span>Navy</span></button></div></div>`:'<p class="muted">App settings live in the iPhone app.</p>'}
   <div class="panel" style="margin-top:22px"><h4>Quizzes</h4><p class="muted" style="margin:0 0 12px">Clear every quiz answer and start fresh.</p><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div><div id="alerts"></div>${native()?`<div class="panel" style="margin-top:22px"><h4>Full guide</h4><p class="muted" style="margin:0 0 12px">${unlocked?'Unlocked on this device. Thank you!':'Bought it on another device? Restore it here.'}</p><div class="btns"><button class="btn ghost sm" data-restore>Restore purchase</button><button class="btn ghost sm" data-redeem>I have a code</button></div></div>`:''}<p class="small" style="margin-top:22px"><a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html#fair-housing">Equal Housing Opportunity</a></p></div></section>`;
@@ -863,7 +1014,7 @@ function mxScore(m,a){
 function matchHub(){
   const PH=MXPH,done=mxDone,cards=mxCards();
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Find my match</div><h1>Find my match</h1><p class="lede">Quick questions, picks that fit you. Choose what you’re looking for.</p>
-  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async">${done(c)?'<span class="tag"><span class="mxdone" style="margin:0">Your results</span></span>':''}<h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}</div><div class="mxhub" style="margin-top:22px"><a class="mxcard ph" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><h3>My Colorado log <span data-logcnt>${Object.keys(MYLOG).length?'('+Object.keys(MYLOG).length+')':''}</span></h3><p>Runs you’ve ridden, trails you’ve done, courses you’ve played. Share your season with friends.</p><span class="mxgo">Open my log →</span></a><a class="mxcard ph" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><h3>Ski & ride maps</h3><p>Painted trail maps for 17 mountains. They open instantly on the chairlift, even with no signal.</p><span class="mxgo">Open the maps →</span></a></div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
+  <div class="mxhub">${cards.map(c=>`${PH[c.p]?`<a class="mxcard ph" href="#${c.k}" style="--c:${PH[c.p][1]}"><img src="${PH[c.p][0]}" alt="" loading="lazy" decoding="async">${done(c)?'<span class="tag"><span class="mxdone" style="margin:0">Your results</span></span>':''}<h3>${esc(c.t)}</h3><p>${esc(c.d)}</p><span class="mxgo">Start →</span></a>`:`<a class="mxcard" href="#${c.k}"><span class="mxic" aria-hidden="true">${c.ic}</span><h3>${esc(c.t)}</h3><p class="muted">${esc(c.d)}</p><span class="mxgo">Start →</span></a>`}`).join('')}${wineHubCard()}</div><div class="mxhub" style="margin-top:22px"><a class="mxcard ph" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><h3>My Colorado log <span data-logcnt>${Object.keys(MYLOG).length?'('+Object.keys(MYLOG).length+')':''}</span></h3><p>Runs you’ve ridden, trails you’ve done, courses you’ve played. Share your season with friends.</p><span class="mxgo">Open my log →</span></a><a class="mxcard ph" href="#golf-card" style="--c:#2f6b3a"><img src="img/me/golf.jpg" alt="" loading="lazy" decoding="async" style="object-position:70% 50%"><h3>Golf scorecard</h3><p>Keep score for your group, hole by hole. Pars are remembered for every course.</p><span class="mxgo">Open the scorecard →</span></a><a class="mxcard ph" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><h3>Ski & ride maps</h3><p>Painted trail maps for 17 mountains. They open instantly on the chairlift, even with no signal.</p><span class="mxgo">Open the maps →</span></a></div>${cards.some(done)?'<div class="btns" style="margin-top:22px"><button class="btn ghost sm" data-qresetall>Reset all my quizzes</button></div>':''}</div></section>`;
 }
 function matchView(k){
   const m=MX[k];if(!m)return matchHub();
@@ -871,7 +1022,7 @@ function matchView(k){
   if(st.step>=m.questions.length)return matchResults(k);
   const q=m.questions[st.step],cur=st.a[q.k],sel=q.type==='multi'?(cur||[]):[cur];
   return `<section class="band"><div class="wrap" style="max-width:760px">
-  <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
+  <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>${k==='show'&&!st.step?thisWeek({n:4,cls:'tw-top'}):''}
   <div class="qprog" aria-hidden="true"><span style="width:${Math.round(st.step/m.questions.length*100)}%"></span></div>
   <div class="qtop" style="margin:14px 0 4px"><p class="small muted" style="margin:0">${esc(m.title)} · Question ${st.step+1} of ${m.questions.length}</p>${st.step?`<button class="qreset" data-mxagain="${k}">Start over</button>`:''}</div>
   <h1 style="font-size:clamp(32px,5vw,48px)">${esc(q.t)}</h1>${q.sub?`<p class="muted" style="margin:8px 0 0">${esc(q.sub)}</p>`:''}
@@ -888,11 +1039,11 @@ document.addEventListener('input',e=>{if(e.target&&e.target.id==='cfq')coffeeSea
 function matchResults(k){
   const m=MX[k],st=mstate[k],nat=native(),open=unlocked,all=mxScore(m,st.a),N=open?6:3,top=all.slice(0,N);
   const maps=it=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(it.name+' '+it.area+' '+(m.mapq||''))}`;
-  const card=(r,i)=>{const lock=false;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p>${r.it.mich?`<p class="mich" style="margin:0 0 8px"><span>${esc(r.it.mich)}</span></p>`:''}<p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${k==='ski'?skiBtns(r.it):`${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">${k==='show'?'See who’s playing':'Website'}</a>`:''}${k==='trails'&&m.cotrex?`<a class="btn ghost sm" href="${esc(m.cotrex)}" target="_blank" rel="noopener">Trail map</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Directions</a>`}</div>${k==='trails'?`<div style="margin-top:10px">${logBtns('trails',r.it.id,r.it.name)}</div>`:''}${k==='golf'?`<div style="margin-top:10px">${logBtns('golf',r.it.place,r.it.name)}</div>`:''}${k==='ski'?zoneList(r.it,st.a):''}${k==='show'?showExtras(r.it):''}<div class="runbox" id="rb-${r.it.id}"></div>`}</div>`};
+  const card=(r,i)=>{const lock=false;return `<div class="mxres${lock?' locked':''}"><span class="small" style="color:var(--coral);font-weight:600">Match ${i+1}</span><h3>${esc(r.it.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(r.it.area)}</p>${r.it.mich?`<p class="mich" style="margin:0 0 8px"><span>${esc(r.it.mich)}</span></p>`:''}<p style="margin:0 0 10px">${esc(r.it.note)}</p><div class="meta">${r.why.map(w=>`<span>${esc(w)}</span>`).join('')}</div>${lock?'':`<div class="btns" style="margin-top:12px">${k==='ski'?skiBtns(r.it):`${r.it.url?`<a class="btn ghost sm" href="${esc(r.it.url)}" target="_blank" rel="noopener">${k==='show'?'See who’s playing':'Website'}</a>`:''}${k==='trails'&&m.cotrex?`<a class="btn ghost sm" href="${esc(m.cotrex)}" target="_blank" rel="noopener">Trail map</a>`:''}<a class="btn ghost sm" href="${maps(r.it)}" target="_blank" rel="noopener">Directions</a>`}</div>${k==='trails'?`<div style="margin-top:10px">${logBtns('trails',r.it.id,r.it.name)}</div>`:''}${k==='golf'?`<div style="margin-top:10px">${logBtns('golf',r.it.place,r.it.name)} <a class="btn ghost sm" href="#golf-card-${r.it.id}" data-gcnew="${r.it.id}">Scorecard</a></div>`:''}${k==='ski'?zoneList(r.it,st.a):''}${k==='show'?showExtras(r.it):''}<div class="runbox" id="rb-${r.it.id}"></div>`}</div>`};
   const gate=!open&&all.length>3?gateMore('Three more picks'):'';
   return `<section class="band"><div class="wrap">
   <div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / ${esc(m.emoji)}</div>
-  ${k==='show'?'<img class="hero-ph" src="img/film/show-wide.jpg" alt="Hands making a heart shape at a concert" decoding="async">':''}${k==='coffee'?'<video class="hero-ph" autoplay muted loop playsinline preload="auto" poster="img/film/coffee-pour.jpg" aria-hidden="true"><source src="img/film/coffee-pour.mp4" type="video/mp4"></video>':''}<h1>${k==='show'?'Your concert matches':`Your ${esc(m.res||m.emoji.toLowerCase())} matches`}</h1><p class="lede">${top.length?'Your best fits, ranked.':'Nothing fits all of that. Try loosening one answer.'}</p><div class="btns" style="margin:4px 0 18px"><button class="btn ghost sm" data-mxagain="${k}">Retake this quiz</button></div>
+  ${k==='show'?'<img class="hero-ph" src="img/film/show-wide.jpg" alt="Hands making a heart shape at a concert" decoding="async">'+thisWeek({n:4,cls:'tw-top'}):''}${k==='coffee'?'<video class="hero-ph" autoplay muted loop playsinline preload="auto" poster="img/film/coffee-pour.jpg" aria-hidden="true"><source src="img/film/coffee-pour.mp4" type="video/mp4"></video>':''}<h1>${k==='show'?'Your concert matches':`Your ${esc(m.res||m.emoji.toLowerCase())} matches`}</h1><p class="lede">${top.length?'Your best fits, ranked.':'Nothing fits all of that. Try loosening one answer.'}</p><div class="btns" style="margin:4px 0 18px"><button class="btn ghost sm" data-mxagain="${k}">Retake this quiz</button></div>
   ${k==='show'?showTabs(st):''}${k==='show'&&st.tab==='month'?showMonth(m,st,all):`<div class="grid">${top.map(card).join('')}</div>${gate}`}${k==='ski'?liftBand()+runPicker(st.a):''}${k==='coffee'?coffeeTools(m):''}
   <div class="panel" style="margin-top:24px"><p style="margin:0">${esc(m.cta)}</p>
   <div class="btns" style="margin-top:12px"><a class="btn ghost sm" href="#match">Try another match</a></div></div>
@@ -1030,7 +1181,7 @@ function skiScale(wrap,z){const svg=wrap.querySelector('.skisvg');if(!svg)return
   svg.classList.toggle('z1',fs*sc>=3.4);svg.classList.toggle('z2',fs*sc>=6.5)}
 function skiWrap(id,m,i,hl){return `<div class="skiwrap"><img class="skibg" src="${skiPainted(id,i)}" alt="" onerror="this.remove()">${skiLayer(id,m,hl,i)}</div>`}
 function skiViewer(id,m,i,hl){
-  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><span class="small" style="color:#fff;margin-right:auto;align-self:center">Pinch to zoom. Tap a run name to log it.</span><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc skisc">${skiWrap(id,m,i,hl)}</div><div class="skicr">Map data © OpenStreetMap contributors · OpenSkiMap · elevation: USGS, via AWS Terrain Tiles · painted by Nick Curates</div>`;
+  const o=document.createElement('div');o.className='liftov';o.innerHTML=`<div class="liftbar"><span class="small" style="color:#fff;margin-right:auto;align-self:center"><span class="lhint">Pinch to zoom. Tap a run name to log it.</span></span><button class="btn sm lme" data-lme aria-label="Show me on the map"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg> Me</button><button class="btn sm" data-lz="-1" aria-label="Zoom out">−</button><button class="btn sm" data-lz="1" aria-label="Zoom in">+</button><button class="btn sm" data-lclose>Done</button></div><div class="liftsc skisc">${skiWrap(id,m,i,hl)}</div><div class="skicr">Map data © OpenStreetMap contributors · OpenSkiMap · elevation: USGS, via AWS Terrain Tiles · painted by Nick Curates</div>`;
   document.body.appendChild(o);document.body.style.overflow='hidden';
   const sc=o.querySelector('.liftsc'),im=o.querySelector('.skiwrap');let z=1;const maxZ=Math.max(4,Math.min(16,m.w/700));
   const setZ=(nz,cx,cy)=>{nz=Math.max(1,Math.min(maxZ,nz));const r=sc.getBoundingClientRect();cx=cx??r.width/2;cy=cy??r.height/2;const fx=(sc.scrollLeft+cx)/im.offsetWidth,fy=(sc.scrollTop+cy)/im.offsetHeight;z=nz;im.style.width=(z*100)+'%';skiScale(im,z);sc.scrollLeft=fx*im.offsetWidth-cx;sc.scrollTop=fy*im.offsetHeight-cy};
@@ -1040,10 +1191,10 @@ function skiViewer(id,m,i,hl){
   sc.addEventListener('touchmove',e=>{if(e.touches.length===2&&d0){e.preventDefault();const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY),r=sc.getBoundingClientRect();setZ(z0*d/d0,(e.touches[0].clientX+e.touches[1].clientX)/2-r.left,(e.touches[0].clientY+e.touches[1].clientY)/2-r.top)}},{passive:false});
   sc.addEventListener('touchend',()=>{d0=0});
   sc.addEventListener('dblclick',e=>{const r=sc.getBoundingClientRect();setZ(z>1.5?1:3,e.clientX-r.left,e.clientY-r.top)});
-  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.6:1/1.6));return}if(e.target.closest('[data-lclose]')){o.remove();document.body.style.overflow='';return}
+  o.addEventListener('click',e=>{const b=e.target.closest('[data-lz]');if(b){setZ(z*(b.dataset.lz>0?1.6:1/1.6));return}if(e.target.closest('[data-lclose]')){o._liveStop&&o._liveStop();o.remove();document.body.style.overflow='';return}
     const t=e.target.closest('.skisvg text:not(.LL)');if(t){const n=t.textContent;o.querySelector('.runsheet')?.remove();const sh=document.createElement('div');sh.className='runsheet';sh.innerHTML=`<b>${esc(n)}</b>${logBtns('ski',id,n)}<button class="qreset" data-rsclose>Close</button>`;o.appendChild(sh);return}
     if(e.target.closest('[data-rsclose]'))o.querySelector('.runsheet')?.remove()});
-  return {setZ};
+  liveAttach(o,id,m,i,arguments[4]||{},setZ);return {setZ};
 }
 function skiSrc(svg){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg)}
 async function skiMapBox(id){const box=document.getElementById('skimapbox');if(!box)return;
@@ -1155,7 +1306,7 @@ function areaBlock(id){
   ${rid&&DN.runs&&DN.runs[rid]?`<div class="dn"><h3>Runs worth your time</h3>${runList(rid,a)}</div>`:''}`;
 }
 
-function census2Panel(p){const c=p.census2;return `<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4><div class="big2"><div><b>${fmt(c.residents)}</b><small>Residents</small></div>${c.home?`${c.home?`<div><b>${esc(c.home)}</b><small>Median owner home value (Census)</small></div>`:`<div><b>n/a</b><small>Home value not published for an area this small</small></div>`}`:`<div><b>n/a</b><small>Home value not published for an area this small</small></div>`}</div><p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. U.S. Census Bureau, American Community Survey.</p></div>`}
+function census2Panel(p){const c=p.census2;return `<div class="panel"><h4>Census snapshot · ${esc(c.vintage)}</h4><div class="big2"><div><b>${fmt(c.residents)}</b><small>Residents</small></div>${c.home?`<div><b>${esc(c.home)}</b><small>Median owner home value (Census)</small></div>`:`<div><b>n/a</b><small>Home value not published for an area this small</small></div>`}</div><p class="small muted" style="margin:0">Area measured: ${esc(c.area)}. U.S. Census Bureau, American Community Survey.</p></div>`}
 function deeperPanel(p){return ''}
 const AGENT={name:'Nick Bruce',first:'Nick',title:'Real estate agent, Compass',photo:'img/agent.jpg',phone:'720.829.8938',tel:'+17208298938',
  disclosure:'Nick Bruce is a licensed real estate broker in Colorado affiliated with Compass, Colorado license FA100092528. Compass Colorado, LLC d/b/a Compass is a licensed real estate broker and abides by equal housing opportunity laws. Equal Housing Opportunity.'};
@@ -1206,15 +1357,645 @@ function exploreView(){
   const nS=k=>G.profiles.filter(p=>p.section===k).length;const c=[['denver','Denver neighborhoods',nS('denver')+' neighborhoods, from Baker to Wellshire.','cherry-creek'],['metro','Metro & Front Range',nS('metro')+' towns, from Longmont to Castle Rock.','boulder'],['mountains','Mountain towns',nS('mountains')+' mountain towns, from Evergreen to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park'],['living','Living in Colorado','Denver and Boulder: climate, schools, food, music, shopping and the year’s events.','highland-lohi']];
   const ms=M.metro;if(ms&&ms.stats&&ms.stats.length)c.push(['market','The market right now','Metro detached median '+ms.stats[0][1]+' ('+String(ms.stats[0][2]).replace(/\.$/,'')+'). Pick a neighborhood to see its numbers.','img/film/homes.jpg']);
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Explore</div><h1>Explore Colorado</h1><p class="lede">${G.profiles.length} places, from Denver to the mountain towns. Where do you want to start?</p>
+  <div style="margin:0 0 22px">${searchBar('sq-ex','')}</div>
   <div class="exgrid">${c.map(x=>`<a class="excard" href="#${x[0]}"><img src="${x[3].includes('/')?x[3]:'img/n/'+x[3]+'-s.jpg'}" alt="" loading="lazy"><div><h3>${esc(x[1])}</h3><p class="muted">${esc(x[2])}</p></div></a>`).join('')}</div></div></section>${homeTools()}${shortlistSets()}`;
 }
 window.updCnt=updCnt;function updCnt(){const n=(store.get('ng-saved',[])||[]).length;document.querySelectorAll('.cnt').forEach(c=>{c.hidden=!n;c.textContent=n})}
 const ABK=s=>String(s||'').replace(/^the\s+/i,'').trim();const ABC=(a,b)=>ABK(a).localeCompare(ABK(b),'en',{sensitivity:'base',numeric:true});
+
+const SGROUPS=['Places','Après ski','Restaurants','Bars','Coffee','Golf','Trails','Mountains','Shows','Events','Wine'];
+const SPOP=['Après ski','Rooftop','Sushi','Patio','Live music','Brunch','Steakhouse','Hikes','Breckenridge','Speakeasy'];
+const SSYN={apres:['apres','aprs','after ski','afterski','apresski'],rooftop:['rooftop','roof'],patio:['patio','deck','terrace','outdoor'],brunch:['brunch','breakfast','benedict'],sushi:['sushi','omakase','japanese'],steak:['steak','steakhouse','chophouse'],steakhouse:['steak','steakhouse','chophouse'],music:['music','jazz','band','concert'],live:['live','jazz','band'],dog:['dog','dogs','pup'],taco:['taco','tacos','mexican'],tacos:['taco','tacos','mexican'],hike:['hike','hiking','trail'],hikes:['hike','hiking','trail'],ski:['ski','skiing','resort','mountain'],bike:['bike','biking','mtb','ride'],cocktail:['cocktail','cocktails','bar'],cocktails:['cocktail','cocktails','bar'],wine:['wine','vino'],speakeasy:['speakeasy','hidden','secret'],breck:['breck','breckenridge'],cb:['crested butte'],steamboat:['steamboat']};
+const snorm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9& ]+/g,' ').replace(/\s+/g,' ').trim();
+let SIDX=null;
+function searchIndex(){
+  if(SIDX)return SIDX;const L=[],seen=new Set(),pn=id=>(P(id)||{}).name||'';
+  const add=(o)=>{const k=o.g+'|'+snorm(o.n)+'|'+snorm(o.w);if(seen.has(k))return;seen.add(k);o.f=[snorm(o.n),snorm((o.t||'')+' '+(o.kw||'')),snorm(o.w),snorm(o.d)];L.push(o)};
+  const lab=k=>{const m=MX[k],o={};(m&&m.questions||[]).forEach(q=>(q.o||[]).forEach(x=>o[x[0]]=x[1]));return o};
+  const secN={denver:'Denver neighborhood',metro:'Metro & Front Range',mountains:'Mountain town'};
+  (G.profiles||[]).forEach(p=>add({g:'Places',n:p.name,t:secN[p.section]||'',w:'',d:(p.intro||'').split('. ')[0]+'.',href:'#p-'+p.id}));
+  Object.entries(DN.towns||{}).forEach(([tid,t])=>{(t.apres||[]).forEach(x=>add({g:'Après ski',n:x.n,t:'Après ski',kw:'apres',w:pn(tid),d:x.d,town:tid}));(t.eat||[]).forEach(x=>add({g:'Restaurants',n:x.n,t:x.t,w:pn(tid),d:x.d,town:tid}))});
+  [['eat','Restaurants'],['lounge','Bars'],['coffee','Coffee'],['trails','Trails']].forEach(([k,g])=>{const m=MX[k],lb=lab(k);(m&&m.items||[]).forEach(it=>add({g,n:it.name,t:it.mich||'',kw:(it.tags||[]).map(x=>(lb[x]||'')+' '+x).join(' '),w:it.area,d:it.note,url:it.url,mapq:m.mapq||'',k}))});
+  Object.entries(LC.coffee||{}).forEach(([pid,a])=>(a||[]).forEach(x=>add({g:'Coffee',n:x.n,t:x.t,w:(LC.loc||{})[x.n]&&P((LC.loc||{})[x.n])?pn(LC.loc[x.n]):((LC.loc||{})[x.n]||pn(pid)),d:x.d,mapq:'coffee'})));
+  Object.entries(LC.golf||{}).forEach(([pid,a])=>(a||[]).forEach(x=>add({g:'Golf',n:x.n,t:x.t,kw:'golf course',w:(LC.loc||{})[x.n]&&P((LC.loc||{})[x.n])?pn(LC.loc[x.n]):((LC.loc||{})[x.n]||pn(pid)),d:x.d,mapq:'golf'})));
+  (MX.ski&&MX.ski.items||[]).forEach(it=>add({g:'Mountains',n:it.name,t:(it.tags||[]).join(' '),kw:'ski snowboard resort '+(it.zones||[]).map(z=>z.n).join(' '),w:it.area,d:it.note,href:'#lift-'+it.id}));
+  const ven={};(MX.show&&MX.show.items||[]).forEach(it=>{ven[it.id]=it;add({g:'Shows',n:it.name,t:'Venue',kw:'concert music '+(it.tags||[]).join(' '),w:it.area,d:it.note,url:it.url})});
+  const today=new Date().toISOString().slice(0,10),fmt=d=>{try{return new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'})}catch(e){return d}};
+  ((CN&&CN.shows)||[]).filter(s=>s.d>=today).forEach(s=>{const v=ven[s.v]||{};add({g:'Shows',n:s.a,t:fmt(s.d),kw:'concert '+(s.g||[]).join(' '),w:v.name||'',d:'',url:v.url,sort:s.d})});
+  ['denver','boulder'].forEach(c=>{const ev=(R&&R[c]&&R[c].events)||{};Object.entries(ev).forEach(([mo,a])=>(Array.isArray(a)?a:[]).forEach(x=>add({g:'Events',n:x,t:mo,w:c==='denver'?'Denver':'Boulder',d:'',href:'#living'})))});
+  ((WN&&WN.wines)||[]).forEach(w=>add({g:'Wine',n:w.n,t:WCOL[w.c]+' · '+w.g,kw:'wine '+w.g+' '+w.r+' '+w.co+(w.flag?' splurge':''),w:w.r+', '+w.co,d:w.why,href:'#wine-w-'+w.id}));
+  return SIDX=L;
+}
+function searchRun(q){
+  const toks=snorm(q).split(' ').filter(t=>t.length>1&&!['in','the','and','near','a','of','for','to','me','best','good'].includes(t));if(!toks.length)return [];
+  const alts=t=>SSYN[t]||[t];const lev1=(a,b)=>{if(Math.abs(a.length-b.length)>1)return false;let i=0,j=0,e=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++e>1)return false;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}return e+(a.length-i)+(b.length-j)<=1};
+  const W=[6,3,3,1],out=[];
+  for(const o of searchIndex()){let s=0,ok=true;for(const t of toks){let best=0;for(const a of alts(t)){o.f.forEach((f,i)=>{if(!f)return;if((' '+f).includes(' '+a))best=Math.max(best,W[i]+1);else if(f.includes(a))best=Math.max(best,W[i]);else if(a.length>=5&&f.split(' ').some(w=>lev1(w,a)))best=Math.max(best,W[i]*.6)})}if(!best){ok=false;break}s+=best}if(ok)out.push([s,o])}
+  return out.sort((a,b)=>b[0]-a[0]||(a[1].sort||'').localeCompare(b[1].sort||'')).map(x=>x[1]);
+}
+function searchBar(id,val){return `<form class="sbar" data-sform role="search"><input id="${id}" type="search" value="${esc(val||'')}" placeholder="Search après, sushi, patios, Vail…" aria-label="Search the guide" enterkeyhint="search" autocomplete="off"></form>`}
+function searchChips(){const rec=(store.get('ng-recent',[])||[]).slice(0,3),seen=new Set(),L=[...rec,...SPOP].filter(x=>{const k=snorm(x);if(seen.has(k))return false;seen.add(k);return true}).slice(0,7);return `<div class="schips">${L.map(x=>`<button type="button" data-sq="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
+function homeSearch(){return `<section class="band shome"><div class="wrap" style="max-width:760px">${searchBar('sq-home','')}${searchChips()}</div></section>`}
+function searchView(q){return `<section class="band"><div class="wrap" style="max-width:860px"><div class="crumb"><a href="#home">Guide</a> / Search</div><h1>Search the guide</h1><p class="lede">Every place, restaurant, bar, après spot, coffee shop, course, trail, mountain and show in the guide.</p>${searchBar('sq',q)}${searchChips()}<div id="sres">${searchResults(q)}</div></div></section>`}
+function searchResults(q){
+  q=(q||'').trim();if(q.length<2)return `<p class="muted" style="margin-top:22px">Try “après Vail”, “rooftop”, “sushi”, “dog friendly patio” or a town name.</p>`;
+  const hits=searchRun(q);if(!hits.length)return `<p class="muted" style="margin-top:22px">Nothing in the guide matches “${esc(q)}” yet. Try fewer words or a town name.</p>`;
+  const gmap=o=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.n+' '+(o.w||'')+' '+(o.mapq||'')+' Colorado')}`;
+  const row=o=>{const where=[o.t,o.w].filter(Boolean).join(' · ');const btns=o.href?'':`<div class="btns">${o.url?`<a class="btn ghost sm" href="${esc(o.url)}" target="_blank" rel="noopener">${o.g==='Shows'?'Tickets':'Website'}</a>`:''}${o.g!=='Events'?`<a class="btn ghost sm" href="${gmap(o)}" target="_blank" rel="noopener">Directions</a>`:''}${o.town?`<a class="btn ghost sm" href="#p-${o.town}">${esc((P(o.town)||{}).name||'Town')} guide</a>`:''}</div>`;
+    const inner=`<b>${esc(o.n)}</b>${where?`<span class="small muted">${esc(where)}</span>`:''}${o.d?`<p>${esc(o.d)}</p>`:''}`;return o.href?`<a class="sres" href="${o.href}">${inner}</a>`:`<div class="sres">${inner}${btns}</div>`};
+  const by={};hits.forEach(o=>(by[o.g]=by[o.g]||[]).push(o));const order=SGROUPS.filter(g=>by[g]).sort((a,b)=>hits.findIndex(o=>o.g===a)-hits.findIndex(o=>o.g===b));
+  return `<p class="small muted" style="margin:16px 0 0">${hits.length} result${hits.length===1?'':'s'}</p>`+order.map(g=>{const a=by[g],lim=(unlocked||g==='Places')?a.length:Math.min(3,a.length);return `<div class="sgrp"><h2>${esc(g)} <span class="small muted">${a.length}</span></h2>${a.slice(0,lim).map(row).join('')}${a.length>lim?`<div class="dnmore" style="margin-top:8px"><span class="small">Free shows the top three. The full guide shows all ${a.length}.</span>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div>`:''}</div>`}).join('');
+}
+function searchGo(q){q=(q||'').trim();if(q.length<2)return;const r=(store.get('ng-recent',[])||[]).filter(x=>x.toLowerCase()!==q.toLowerCase());r.unshift(q);store.set('ng-recent',r.slice(0,6));const top=searchRun(q)[0];track('search/'+(top?snorm(top.g).replace(/ /g,'-'):'none'),1);if(location.hash.startsWith('#search')){history.replaceState(null,'','#search?q='+encodeURIComponent(q));const b=document.getElementById('sres');if(b)b.innerHTML=searchResults(q);const i=document.getElementById('sq');if(i&&i.value!==q)i.value=q}else location.hash='#search?q='+encodeURIComponent(q)}
+document.addEventListener('submit',e=>{const f=e.target.closest('[data-sform]');if(!f)return;e.preventDefault();const i=f.querySelector('input');i.blur();searchGo(i.value)});
+document.addEventListener('click',e=>{const c=e.target.closest('[data-sq]');if(c){e.preventDefault();searchGo(c.dataset.sq)}});
+let _stm=null;document.addEventListener('input',e=>{if(e.target&&e.target.id==='sq'){const v=e.target.value;clearTimeout(_stm);_stm=setTimeout(()=>{const b=document.getElementById('sres');if(b)b.innerHTML=searchResults(v);history.replaceState(null,'','#search'+(v.trim()?'?q='+encodeURIComponent(v.trim()):''))},180)}});
+
+/* ===== Golf scorecard (2.0) ===== */
+const GPAR=store.get('ng-golf-pars',{});let GCUR=store.get('ng-golf-cur',null);
+const gCourses=()=>((MX.golf&&MX.golf.items)||[]);
+function gNew(id){const c=gCourses().find(x=>x.id===id);if(!c)return;const nine=/Harvard Gulch|Sunset Golf/.test(c.name);const n=nine?9:18;
+  const pars=(GPAR[c.id]&&GPAR[c.id].length===n)?GPAR[c.id].slice():Array(n).fill(/Harvard Gulch/.test(c.name)?3:4);
+  GCUR={id:c.id,name:c.name,place:c.place,n,pars,players:[{nm:'Me',s:Array(n).fill(0),p:Array(n).fill(0)}],hole:0,t:Date.now()};store.set('ng-golf-cur',GCUR);track('golf-card-start',1)}
+const gSum=(a,from,to)=>a.slice(from,to).reduce((x,y)=>x+(+y||0),0);
+function gVs(pl,pars){let s=0,p=0;pl.s.forEach((v,i)=>{if(v){s+=v;p+=pars[i]}});return s?s-p:null}
+const gFmt=v=>v==null?'':(v===0?'E':(v>0?'+'+v:String(v)));
+function golfPicker(){const L=gCourses().filter(c=>c.tags.includes('public')||c.tags.includes('private'));const rounds=store.get('ng-golf-rounds',[]);
+  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / <a href="#match">Find my match</a> / Scorecard</div><h1>Golf scorecard</h1><p class="lede">Keep score for up to four players. Pars are remembered for each course, and rounds stay on your phone.</p>
+  ${GCUR?`<div class="panel" style="margin-bottom:16px"><h3 style="margin:0 0 4px">Round in progress</h3><p class="muted" style="margin:0 0 10px">${esc(GCUR.name)} · hole ${GCUR.hole+1}</p><a class="btn sm" href="#golf-card-${GCUR.id}">Keep playing</a></div>`:''}
+  <input id="gcq" class="search" type="search" placeholder="Find your course" aria-label="Find your course" style="width:100%;margin-bottom:8px" autocomplete="off">
+  <div id="gclist">${gList(L,'')}</div>
+  ${rounds.length?`<h2 style="margin:28px 0 6px">My rounds</h2>${rounds.slice(0,12).map(r=>`<div class="sres"><b>${esc(r.name)} · ${r.score}${r.vs!=null?' ('+gFmt(r.vs)+')':''}</b><span class="small muted">${new Date(r.t).toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})} · ${r.n} holes${r.others?' · with '+esc(r.others):''}</span></div>`).join('')}`:''}
+  </div></section>`}
+function gList(L,q){q=snorm(q);const f=L.filter(c=>!q||snorm(c.name+' '+c.area).includes(q));return f.map(c=>`<a class="sres" href="#golf-card-${c.id}" data-gcnew="${c.id}"><b>${esc(c.name)}</b><span class="small muted">${esc(c.area)}</span></a>`).join('')||'<p class="muted">No course by that name in the guide yet.</p>'}
+document.addEventListener('input',e=>{if(e.target&&e.target.id==='gcq'){const b=document.getElementById('gclist');if(b)b.innerHTML=gList(gCourses(),e.target.value)}});
+function golfCardView(id){
+  if(!GCUR||GCUR.id!==id){if(GCUR&&GCUR.id!==id&&GCUR.players.some(p=>p.s.some(Boolean))&&!window._gcSwitch){return `<section class="band"><div class="wrap" style="max-width:640px"><h1>Start a new round?</h1><p class="lede">You have a round in progress at ${esc(GCUR.name)}.</p><div class="btns"><a class="btn" href="#golf-card-${GCUR.id}">Keep that round</a><button class="btn ghost" data-gcswitch="${esc(id)}">Start a new one</button></div></div></section>`}gNew(id)}
+  window._gcSwitch=false;const R=GCUR,i=R.hole,par=R.pars[i];
+  const step=(pi,k,v,lab)=>`<div class="gc-step"><button data-gcstep="${pi}|${k}|-1" aria-label="Less ${lab}">−</button><div><b>${v||'–'}</b><small>${lab}</small></div><button data-gcstep="${pi}|${k}|1" aria-label="More ${lab}">+</button></div>`;
+  const row=(lab,arr,from,to,cls)=>`<tr><td class="lab">${esc(lab)}</td>${arr.slice(from,to).map((v,j)=>`<td data-gchole="${from+j}"${from+j===i?' class="cur"':''}>${v||''}</td>`).join('')}<td><b>${gSum(arr,from,to)||''}</b></td></tr>`;
+  const half=(from,to,lab)=>`<table class="gc-grid"><tr><th class="lab">${lab}</th>${R.pars.slice(from,to).map((_,j)=>`<th data-gchole="${from+j}">${from+j+1}</th>`).join('')}<th>${lab==='Front'?'Out':'In'}</th></tr>${row('Par',R.pars,from,to)}${R.players.map(pl=>row(pl.nm,pl.s,from,to)).join('')}</table>`;
+  return `<section class="band"><div class="wrap" style="max-width:760px"><div class="crumb"><a href="#home">Guide</a> / <a href="#golf-card">Scorecard</a> / ${esc(R.name)}</div>
+  <div class="gc-hole"><h2>Hole ${i+1}</h2><div class="gc-par" role="group" aria-label="Par for this hole"><span class="small muted">Par</span>${[3,4,5].map(v=>`<button data-gcpar="${v}" class="${v===par?'on':''}" aria-pressed="${v===par}">${v}</button>`).join('')}</div></div>
+  ${R.players.map((pl,pi)=>`<div class="gc-pl"><input value="${esc(pl.nm)}" data-gcname="${pi}" aria-label="Player name">${step(pi,'s',pl.s[i],'strokes')}${step(pi,'p',pl.p[i],'putts')}</div>`).join('')}
+  <div class="btns" style="margin:12px 0 4px">${R.players.length<4?'<button class="btn ghost sm" data-gcadd>Add a player</button>':''}<button class="btn ghost sm" data-gcmeasure>Measure a shot</button></div>
+  <div class="btns" style="margin:14px 0"><button class="btn ghost" data-gcgo="-1"${i?'':' disabled'}>Previous</button>${i<R.n-1?'<button class="btn" data-gcgo="1">Next hole</button>':'<button class="btn" data-gcfinish>Finish round</button>'}</div>
+  <div id="gcmeasure"></div>
+  <div class="panel" style="margin-top:10px"><h3 style="margin:0 0 6px">Scorecard</h3><div class="gc-wrap">${half(0,Math.min(9,R.n),'Front')}${R.n>9?half(9,R.n,'Back'):''}</div>
+  <p style="margin:12px 0 0">${R.players.map(pl=>`<b>${esc(pl.nm)}</b> ${gSum(pl.s,0,R.n)||0}${gVs(pl,R.pars)!=null?` <span class="${gVs(pl,R.pars)<0?'gc-under':gVs(pl,R.pars)>0?'gc-over':''}">(${gFmt(gVs(pl,R.pars))})</span>`:''} · ${gSum(pl.p,0,R.n)} putts`).join('<br>')}</p></div>
+  <div class="btns" style="margin-top:14px"><button class="btn ghost sm" data-gcshare>Share scorecard</button>${i<R.n-1?'<button class="btn ghost sm" data-gcfinish>Finish early</button>':''}</div>
+  <p class="small muted" style="margin-top:14px">Tap a hole number to jump to it. Set each hole’s par once and it’s remembered for this course.</p></div></section>`}
+function gSave(){store.set('ng-golf-cur',GCUR)}
+function gRe(){const y=window.scrollY;app.innerHTML=golfCardView(GCUR.id);window.scrollTo(0,y)}
+let GMW=null,GMS=null;
+function gMeasureStop(){if(GMW!=null&&navigator.geolocation)navigator.geolocation.clearWatch(GMW);GMW=null}
+function gYards(a,b){const R=6371000,t=x=>x*Math.PI/180,dl=t(b.latitude-a.latitude),dg=t(b.longitude-a.longitude),q=Math.sin(dl/2)**2+Math.cos(t(a.latitude))*Math.cos(t(b.latitude))*Math.sin(dg/2)**2;return 2*R*Math.asin(Math.sqrt(q))*1.09361}
+function gMeasure(){const box=document.getElementById('gcmeasure');if(!box)return;if(!navigator.geolocation){box.innerHTML='<div class="panel">Location isn’t available on this device.</div>';return}
+  box.innerHTML='<div class="panel"><h3 style="margin:0 0 6px">Measure a shot</h3><p class="muted" style="margin:0 0 10px">Stand at your ball and tap Start. Walk to where it landed and watch the yards.</p><button class="btn sm" data-gcmstart>Start at my ball</button> <button class="btn ghost sm" data-gcmstop>Close</button><div class="gc-meas" id="gcyd"></div><p class="small muted" id="gcacc" style="margin:0"></p></div>'}
+function gMStart(){const yd=document.getElementById('gcyd'),ac=document.getElementById('gcacc');yd.textContent='…';GMS=null;gMeasureStop();
+  GMW=navigator.geolocation.watchPosition(pos=>{if(!GMS){GMS=pos.coords;yd.textContent='0 yds';}else{yd.textContent=Math.round(gYards(GMS,pos.coords))+' yds'}ac.textContent='GPS accuracy about '+Math.round(pos.coords.accuracy*1.09361)+' yds';},err=>{yd.textContent='';ac.textContent=err.code===1?'Location is off for this app. Turn it on in Settings to measure shots.':'Couldn’t get a GPS fix. Try again in the open.'},{enableHighAccuracy:true,maximumAge:0,timeout:20000});track('golf-measure',1)}
+document.addEventListener('click',e=>{
+  const nw=e.target.closest('[data-gcnew]');if(nw&&GCUR&&GCUR.id!==nw.dataset.gcnew&&!GCUR.players.some(p=>p.s.some(Boolean))){GCUR=null}
+  const sw=e.target.closest('[data-gcswitch]');if(sw){window._gcSwitch=true;GCUR=null;app.innerHTML=golfCardView(sw.dataset.gcswitch);return}
+  if(!GCUR||!location.hash.startsWith('#golf-card-'))return;
+  const pb=e.target.closest('[data-gcpar]');if(pb){GCUR.pars[GCUR.hole]=+pb.dataset.gcpar;GPAR[GCUR.id]=GCUR.pars.slice();store.set('ng-golf-pars',GPAR);gSave();gRe();return}
+  const st=e.target.closest('[data-gcstep]');if(st){const [pi,k,d]=st.dataset.gcstep.split('|');const a=GCUR.players[+pi][k];let v=(a[GCUR.hole]||0)+(+d);if(k==='s'&&!a[GCUR.hole]&&+d>0)v=GCUR.pars[GCUR.hole];a[GCUR.hole]=Math.max(0,Math.min(15,v));gSave();gRe();return}
+  const go=e.target.closest('[data-gcgo]');if(go){GCUR.hole=Math.max(0,Math.min(GCUR.n-1,GCUR.hole+(+go.dataset.gcgo)));gSave();gMeasureStop();gRe();window.scrollTo(0,0);return}
+  const hj=e.target.closest('[data-gchole]');if(hj){GCUR.hole=+hj.dataset.gchole;gSave();gRe();window.scrollTo(0,0);return}
+  if(e.target.closest('[data-gcadd]')){GCUR.players.push({nm:'Player '+(GCUR.players.length+1),s:Array(GCUR.n).fill(0),p:Array(GCUR.n).fill(0)});gSave();gRe();return}
+  if(e.target.closest('[data-gcmeasure]')){gMeasure();return}
+  if(e.target.closest('[data-gcmstart]')){gMStart();return}
+  if(e.target.closest('[data-gcmstop]')){gMeasureStop();document.getElementById('gcmeasure').innerHTML='';return}
+  if(e.target.closest('[data-gcshare]')){const R=GCUR;const txt=`${R.name} scorecard\n`+R.players.map(pl=>`${pl.nm}: ${gSum(pl.s,0,R.n)||0}${gVs(pl,R.pars)!=null?' ('+gFmt(gVs(pl,R.pars))+')':''}, ${gSum(pl.p,0,R.n)} putts`).join('\n')+'\n\nKept with the Nick Curates Colorado Guide';if(navigator.share)navigator.share({text:txt}).catch(()=>{});else{navigator.clipboard?.writeText(txt).then(()=>toast('Scorecard copied')).catch(()=>{})}track('golf-card-share',1);return}
+  if(e.target.closest('[data-gcfinish]')){const R=GCUR,me=R.players[0],holes=me.s.filter(Boolean).length;if(!holes){toast('Add at least one score first');return}
+    const rounds=store.get('ng-golf-rounds',[]);rounds.unshift({id:R.id,name:R.name,t:Date.now(),n:holes,score:gSum(me.s,0,R.n),vs:gVs(me,R.pars),others:R.players.slice(1).map(p=>p.nm).join(', ')});store.set('ng-golf-rounds',rounds.slice(0,100));
+    logDo(logKey('golf',R.place,R.name),'rode');gMeasureStop();GCUR=null;store.set('ng-golf-cur',null);track('golf-card-finish',1);location.hash='#golf-card';return}
+});
+document.addEventListener('change',e=>{const n=e.target.closest&&e.target.closest('[data-gcname]');if(n&&GCUR){GCUR.players[+n.dataset.gcname].nm=n.value.trim()||'Player';gSave()}});
+/* ===== Wine (2.0): three quizzes, the ladder, splurge flag, restaurant wine books, friends, sommelier connect ===== */
+let WN=null,wst=store.get('ng-wine-st',{lvl:'',step:0,a:{}}),wopen=!!store.get('ng-wine',false),wfav=store.get('ng-wine-fav',{}),wfr=store.get('ng-wine-fr',[]);
+const wSave=()=>{store.set('ng-wine-st',wst);store.set('ng-wine-fav',wfav);store.set('ng-wine-fr',wfr)};
+const WPRICE=()=>(window.Store&&Store.prices&&Store.prices.wine)||'$2.99';
+/* Pricing (Nick, Dec 11): guide and quizzes $4.99, wine $2.99, both $6.99, everything $10.99, plus all access every 3, 6 or 12 months (prices to set) */
+const PLAN=[['guide','Guide and quizzes','$4.99','All 79 places and every match quiz.'],['wine','Wine','$2.99','Your wine ladder, the library, restaurant wine books and friends.'],['both','Guide and wine','$6.99','Both, for less than buying them separately.'],['all','Everything','$10.99','Guide, quizzes and wine, plus Live Maps and every premium feature as it ships.']];
+const SUBP={sub3:['All access, every 3 months',null],sub6:['All access, every 6 months',null],sub12:['All access, every 12 months',null]};/* null = hidden until Nick sets the price */
+const planPrice=(k,f)=>(window.Store&&Store.prices&&Store.prices[k])||f;
+function planPicker(focus){
+  const all=!!store.get('ng-all',false),g=unlocked||all,wi=wopen||all;
+  const hide=k=>all||(k==='guide'&&g)||(k==='wine'&&wi)||(k==='both'&&(g||wi));
+  const L=PLAN.filter(p=>!hide(p[0])).sort((a,b)=>(b[0]===focus)-(a[0]===focus)),subs=Object.entries(SUBP).filter(([k,v])=>v[1]&&!all);
+  if(!L.length&&!subs.length)return '';
+  return `<div class="plans">${L.map(p=>`<button class="plan${p[0]===focus?' on':''}" data-plan="${p[0]}"><span><b>${esc(p[1])}</b><em>${esc(p[3])}</em></span><strong>${esc(planPrice(p[0],p[2]))}</strong></button>`).join('')}${subs.map(([k,v])=>`<button class="plan" data-plan="${k}"><span><b>${esc(v[0])}</b><em>Everything, renews automatically. Cancel anytime.</em></span><strong>${esc(planPrice(k,v[1]))}</strong></button>`).join('')}</div>
+  ${native()?'':'<p class="small muted" style="margin:8px 0 0">Purchases happen in the iPhone and iPad app. Wine and Everything arrive there with the next app update.</p>'}${subs.length?'<p class="small muted" style="margin:8px 0 0">Subscriptions renew until you cancel in your Apple account settings. <a href="terms.html">Terms of Use</a> · <a href="privacy.html">Privacy Policy</a></p>':''}`;
+}
+const WCOL={sp:'Sparkling',w:'White',ro:'Rosé',r:'Red',sw:'Sweet',fo:'Fortified'};
+const WSTEP=[['tonight','Easy tonight','Open it now, no thinking.'],['guests','Easy for guests','Crowd pleasers that still show you put in effort.'],['dinner','With dinner','Matched to what’s on the plate.'],['splurge','Worth the splurge','Earned on producer, site, vintage, complexity and longevity.'],['grow','Grow your palate','One step past your comfort zone, chosen from your answers.']];
+const WSTEPN=Object.fromEntries(WSTEP.map(s=>[s[0],s[1]]));
+const WIG={cal:'California',orw:'Oregon and Washington',fra:'France',ita:'Italy',spa:'Spain and Portugal',sa:'Argentina and Chile',anz:'Australia and New Zealand',ger:'Germany and Austria'};
+const WGK={cab:'Cabernet Sauvignon',pn:'Pinot Noir',mer:'Merlot',syr:'Syrah',mal:'Malbec',zin:'Zinfandel',san:'Sangiovese',ch:'Chardonnay',sb:'Sauvignon Blanc',rie:'Riesling',pg:'Pinot Grigio',spk:'Sparkling wine'};
+const WPOP=new Set(['meiomi','josh','rombauer','la-crema','santa-margherita','whispering-angel','minuty','six-grapes','caymus','dr-loosen','martini','footbolt','montes-alpha','gruet']);/* crowd pleasers: fine for most, not what a connoisseur came for */
+const WNOT=/orange wine|skin.contact|ramato|amber wine|qvevri/i;/* never suggest orange wine */
+const wOk=()=>!!(WN&&WN.wines);
+const wList=()=>((WN&&WN.wines)||[]).filter(w=>!WNOT.test(w.n+' '+w.g+' '+w.why+' '+w.notes+' '+w.story));
+const wById=id=>wList().find(w=>w.id===id);
+const wQ=()=>WN&&WN.quiz&&WN.quiz[wst.lvl];
+const wDone=()=>!!(wQ()&&wst.step>=wQ().q.length);
+const wMaps=q=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const wMissing=()=>`<section class="band"><div class="wrap"><h1>Wine</h1><p class="lede">The wine section couldn’t load. Check your connection and try again.</p></div></section>`;
+
+function wProf(src){
+  const s=src||wst,a=s.a||{},lvl=s.lvl;
+  const P={lvl,col:{r:1,w:1,sp:1,ro:1,sw:.6,fo:.6},body:3,sweet:.5,acid:3.5,tan:3,oak:1.2,fruit:3.5,funk:0,regs:new Set(),next:new Set(),igs:new Set(),grapes:new Set(),lo:1,budget:2,ceil:3,occ:a.occ||'',world:'any',style:'',age:'',vint:'',coffee:a.coffee||'',bub:a.bub||'',fav:src?(src.fav||{}):wfav};
+  if(lvl==='new'){
+    const cf={black:{tan:4,body:4,sweet:0},cream:{tan:3,body:3,sweet:.5},sweet:{tan:2,body:3,sweet:2}}[a.coffee];if(cf)Object.assign(P,cf);
+    const fr={citrus:{col:{w:2,sp:1.6,r:.4,ro:1,sw:.6,fo:.3},acid:4.3,body:2,fruit:3.5},stone:{col:{w:2,sp:1.4,ro:1.2,r:.4,sw:1,fo:.3},fruit:5,acid:3},red:{col:{r:1.8,ro:1.8,sp:1,w:.6,sw:.6,fo:.4},body:2.3,tan:2,fruit:4.5},dark:{col:{r:2.2,w:.3,sp:.5,ro:.5,sw:.4,fo:.8},body:4.2,fruit:4.5}}[a.fruit];
+    if(fr){P.col={...fr.col};Object.entries(fr).forEach(([k,v])=>{if(k!=='col')P[k]=v})}
+    P.sweet=a.sweet==='sweet'?3:a.sweet==='touch'?1.5:a.sweet==='dry'?0:P.sweet;if(a.sweet==='sweet')P.col.sw=Math.max(P.col.sw,1.6);
+    P.col.sp*=a.bub==='love'?1.8:a.bub==='no'?.3:1;
+  }else if(lvl==='mid'){
+    P.col={...({red:{r:2,w:.3,sp:.6,ro:.5,sw:.3,fo:.5},white:{w:2,r:.3,sp:1,ro:.8,sw:.5,fo:.3},both:{r:1.5,w:1.5,sp:1,ro:1,sw:.4,fo:.4},bubrose:{sp:2,ro:2,w:1,r:.4,sw:.5,fo:.3}}[a.col]||P.col)};
+    (a.grapes||[]).forEach(g=>P.grapes.add(g));
+    P.body={light:2,med:3,full:4.5}[a.body]||3;
+    P.oak={love:2.6,little:1.2,none:.2}[a.oak]??1.2;
+    (a.regs||[]).filter(r=>r!=='unsure').forEach(r=>P.igs.add(r));
+    {const sp={'30':[1,1,2],'75':[1,2,3],'125':[2,3,4],'any':[3,6,6],'1':[1,1,2],'2':[1,2,3],'3':[2,3,4],'4':[3,6,6]}[a.spend]||[1,2,3];P.lo=sp[0];P.budget=sp[1];P.ceil=sp[2]}
+    P.sweet=P.grapes.has('rie')?1.2:.4;if(P.grapes.has('spk'))P.col.sp=Math.max(P.col.sp,1.8);
+  }else if(lvl==='pro'){
+    P.col={r:2,w:1.4,sp:1.2,ro:.7,sw:.6,fo:.6};P.sweet=.3;P.body=3.5;
+    {const OW=new Set(['bdx','bur','rho','cha','loi','pie','tus','spa','ger']),NW=new Set(['nap','orw','sh']),hs=a.home||[];P.world=a.world||(hs.length&&hs.every(r=>OW.has(r))?'o':hs.length&&hs.every(r=>NW.has(r))?'n':'any')}(a.home||[]).forEach(r=>P.regs.add(r));(a.next||[]).forEach(r=>P.next.add(r));
+    if(P.regs.has('cha')||P.next.has('cha'))P.col.sp=2;
+    P.fruit={fruit:4.5,bal:3,earth:1.5}[a.fruit]||3;
+    const st={firm:4.6,med:3.3,soft:2.3}[a.struct];if(st){P.acid=st;P.tan=st}
+    P.style=a.style||'';P.oak=a.style==='trad'?.8:a.style==='mod'?2.4:null;
+    P.age=a.age||'';P.vint=a.vint||'';P.funk=+(a.funk||0);
+    const sp={'50':[1,2,3],'150':[2,3,4],'500':[3,5,6],'any':[4,6,6]}[a.spend]||[2,3,4];P.lo=sp[0];P.budget=sp[1];P.ceil=sp[2];
+  }
+  const CA={red:['r'],white:['w'],both:['r','w'],bubrose:['sp','ro']}[a.col];
+  if(CA){P.allow=new Set(CA);P.rsp=a.col==='red'||a.col==='both';if(P.sweet>=1.5&&(a.col==='white'||a.col==='both'))P.allow.add('sw');/* dessert whites only; Port and sherry stay out of red and white lists */
+    if(lvl!=='mid')Object.keys(P.col).forEach(k=>{if(P.allow.has(k))P.col[k]=Math.max(P.col[k],1.8)})}
+  return P;
+}
+function wScore(w,P){
+  let s=6*(P.col[w.c]??.5);
+  s-=1.5*Math.abs(w.b-P.body);
+  s-=1.2*Math.abs(w.s-P.sweet);if(P.sweet<1&&w.s>=2)s-=4;
+  s-=.7*Math.abs(w.a-P.acid);
+  if(w.c==='r')s-=Math.abs(w.t-P.tan);
+  if(P.oak!=null&&(w.c==='w'||w.c==='r'))s-=.9*Math.abs(w.o-P.oak);
+  s-=Math.abs(w.f-P.fruit);
+  if(w.k>P.funk)s-=2.5*(w.k-P.funk);
+  if(P.regs.has(w.rg))s+=3.5;if(P.igs.has(w.ig))s+=2.5;if(P.grapes.has(w.gk))s+=3;
+  if(P.world==='o'||P.world==='n')s+=w.wo===P.world?1.5:-.8;
+  if(P.style==='trad')s+=w.o<=1?1:-1;if(P.style==='mod')s+=w.o>=2?1:-.5;
+  if(P.occ&&w.oc.includes(P.occ))s+=1;
+  if(P.lvl==='pro'&&WPOP.has(w.id))s-=3;
+  const f=(P.fav||{})[w.id];if(f===-1)s-=30;if(f===1)s+=2;
+  return s;
+}
+function wLadder(P){
+  /* Price bands (2.0): 1 under $30, 2 $30-75, 3 $75-125, 4 $125-250, 5 $250-500, 6 over $500.
+     Every step stays inside the person's band, so a $25 bottle and a $1,000 bottle never share a list. */
+  const L=(P.only||wList()).filter(w=>wColOk(w,P)&&(P.fav||{})[w.id]!==-1),used=new Set(),out={},pro=P.lvl==='pro',lo=P.lo||1,hi=P.budget,ce=P.ceil;
+  const pick=(arr,n,fn)=>{const r=arr.filter(w=>!used.has(w.id)).map(w=>[fn?fn(w):wScore(w,P),w]).sort((x,y)=>y[0]-x[0]).slice(0,n).map(x=>x[1]);r.forEach(w=>used.add(w.id));return r};
+  const band=(a,b)=>L.filter(w=>w.p>=a&&w.p<=b);
+  const sLo=hi<ce?hi+1:Math.max(lo,hi-1);
+  const spl=w=>wScore(w,P)+(w.flag?3:0)+(w.p-hi)*.8+(P.vint==='value'?-(w.p-sLo)*1.5:0)+(P.vint==='prod'&&w.sp==='prod'?2:0);
+  out.splurge=pick(band(sLo,ce),2,spl);if(out.splurge.length<2)out.splurge.push(...pick(band(hi,ce),2-out.splurge.length,spl));
+  out.tonight=pick(band(lo,Math.min(hi,lo+1)).filter(w=>!w.flag||lo>=4),2);
+  out.guests=pick(band(lo,hi).filter(w=>w.oc.includes('p')),2);
+  out.dinner=pick(band(lo,hi).filter(w=>w.oc.includes('d')&&w.a>=3),2);
+  out.grow=pick(band(lo,Math.min(ce,hi+(pro?1:0))).filter(w=>!(pro&&WPOP.has(w.id))),2,w=>{let s=wScore(w,P)*.55;if(P.next.has(w.rg))s+=7;if(!P.regs.has(w.rg)&&!P.igs.has(w.ig)&&!P.grapes.has(w.gk))s+=2.5;if(Math.abs(w.b-P.body)>=1)s+=.8;return s});
+  return out;
+}
+function wWhy(w,P){
+  const r=[],pro=P.lvl==='pro';
+  if(P.regs.has(w.rg))r.push(`It’s from ${WN.regs[w.rg]}, one of your home regions`);
+  else if(P.next.has(w.rg))r.push(`It takes you to ${WN.regs[w.rg]}, where you said you want to go next`);
+  if(P.grapes.has(w.gk))r.push(`${WGK[w.gk]} is a grape you already like`);
+  if(P.igs.has(w.ig))r.push(`${WIG[w.ig]} is a region you’ve enjoyed`);
+  if(P.coffee==='black'&&w.c==='r'&&w.b>=4)r.push('It’s bold, like your black coffee');
+  if(P.bub==='love'&&w.c==='sp')r.push('Bubbles, which you said you love');
+  if(!pro&&P.sweet<.8&&w.s<=.5)r.push('It’s dry, the way you like it');
+  if(P.sweet>=1.4&&w.s>=1.5)r.push('It has the touch of sweetness you like');
+  if(!pro&&Math.abs(w.b-P.body)<=.6)r.push(P.body<2.6?'Light and fresh, like you asked':P.body>3.9?'Full and rich, the way you like it':'Medium bodied, right in your zone');
+  if(P.oak!=null&&P.oak<=.4&&w.o===0&&w.c!=='r')r.push('No oak, just fresh fruit');
+  if(P.oak!=null&&P.oak>=2.4&&w.o>=2)r.push('It has the toasty oak you love');
+  if(P.fruit<=2&&w.f<=2)r.push('Savory and earthy, your side of wine');
+  if(P.fruit>=4.4&&w.f>=4)r.push('Bright fruit up front');
+  if(pro&&P.acid>=4.5&&w.a>=4&&(w.c!=='r'||w.t>=4))r.push('It has the firm structure you asked for');
+  if(pro&&P.style==='trad'&&w.o<=1)r.push('It’s made the traditional way');
+  if(P.occ&&w.oc.includes(P.occ)&&WN.occ[P.occ])r.push(`It’s made for ${WN.occ[P.occ].toLowerCase()}`);
+  if(w.p>=(P.lo||1)&&w.p<=P.budget)r.push('It fits your usual spend');
+  return (r.length?r.slice(0,3):['It lines up with your answers across the board']).join('. ')+'.';
+}
+function wVint(w,P){
+  const C=WN.chart[w.sp];if(!C)return '';
+  if(!C.v)return `<p class="small muted" style="margin:0">${esc(C.note)}</p>`;
+  const y=new Date().getFullYear(),st=v=>{const age=y-v;return age<2?['fut','In barrel, sold as futures']:age<C.off?['cel','Cellar it']:['rdy','Ready now']};
+  const vs=P&&P.age==='young'?[...C.v].reverse():C.v;
+  return `<div class="wvint">${vs.map(v=>{const [k,t]=st(v);return `<span class="${k}"><b>${v}</b> ${t}</span>`}).join('')}</div><p class="small muted" style="margin:6px 0 0">${esc(C.n)} vintage chart, ${esc(WN.asof)}.</p>`;
+}
+const WRFIT={'barolo-grill':w=>['pie','tus'].includes(w.rg)||(w.ig==='ita'&&w.c==='r'),'tavernetta':w=>w.ig==='ita'||w.rg==='cha','frasca':w=>w.ig==='ita'||(w.rg==='bur'&&w.c==='w'),'guard-and-grace':w=>['cal','fra'].includes(w.ig)&&['r','w','sp'].includes(w.c),'a5-steakhouse':w=>w.c==='r'&&['cab','syr','mal','mer'].includes(w.gk),'rioja':w=>w.ig==='spa'||w.rg==='spa','flagstaff-house':w=>['bdx','bur','nap'].includes(w.rg),'restaurant-olivia':w=>w.ig==='ita'&&w.c!=='fo'};
+function wDeep(w){
+  const bw=['','Very light','Light','Medium','Full','Very full'][Math.round(w.b)]||'Medium';
+  const style=[bw+' body',w.s>=3?'sweet':w.s>=1.5?'off dry':'dry',w.c==='r'?(w.t>=4?'firm tannin':w.t<=2?'soft tannin':'medium tannin'):'',w.a>=5?'high acidity':w.a>=4?'bright acidity':w.a<=2?'soft acidity':'',w.o>=3?'plenty of oak':w.o>=2?'noticeable oak':w.o>=1?'a little oak':'no oak',w.f>=4.5?'fruit forward':w.f<=2?'savory and earthy':'fruit and earth in balance'].filter(Boolean).join(', ');
+  const temp={sp:'Well chilled, about 45°F.',w:w.b>=4?'Lightly chilled, about 50 to 55°F.':'Chilled, about 45 to 50°F.',ro:'Chilled, about 45 to 50°F.',r:w.b<=2?'Slightly cool, about 55°F. Fifteen minutes in the fridge helps.':w.b>=4?'Cool room temperature, about 60 to 65°F.':'About 58 to 62°F.',sw:'Chilled, about 45 to 50°F.',fo:w.s>=3?'Slightly cool, about 55 to 60°F.':'Well chilled, about 45°F.'}[w.c];
+  const dec=w.c==='r'&&w.t>=4?(w.flag?'Young bottles: decant for an hour or two. Older bottles: stand them up a day ahead and pour gently off the sediment.':'Decant for about an hour.'):w.sp==='port'?'Vintage Port throws sediment, so stand it up and decant.':'No decanting needed.';
+  const C=WN.chart[w.sp];
+  const win=w.flag?(C&&C.off?`Great years need about ${C.off} years before they’re ready, then keep for decades.`:'Ready on release, and keeps for decades.'):w.c==='r'&&w.t>=4&&w.p>=3?'Drink now with a decant, or hold up to 10 years.':w.c==='sp'&&w.p>=3?'Drink now, or hold a few years for more toast.':'Drink now and over the next two to three years.';
+  const sim=wList().filter(x=>x.id!==w.id&&x.c===w.c&&(!x.flag||w.flag)).map(x=>[Math.abs(x.b-w.b)+Math.abs(x.a-w.a)+Math.abs(x.t-w.t)+Math.abs(x.o-w.o)*.7+Math.abs(x.f-w.f)+Math.abs(x.p-w.p)*.6-(x.gk===w.gk&&x.gk!=='other'?1.5:0)-(x.rg&&x.rg===w.rg?1:0),x]).sort((a,b)=>a[0]-b[0]).slice(0,3).map(x=>x[1]);
+  const R=(WN.rest||[]).filter(r=>WRFIT[r.id]&&WRFIT[r.id](w)).slice(0,3);
+  const S=w.p>=4?WN.shops.filter(s=>/Vineyard|Argonaut/.test(s.n)):WN.shops.filter(s=>/Divino|Mondo|Wynkoop/.test(s.n));
+  return `<div><h4>Tasting notes</h4><p>${esc(w.notes)}</p></div>${w.story?`<div><h4>The story</h4><p>${esc(w.story)}</p></div>`:''}${wGrapeLinks(w)}${wPoured(w)}<div><h4>How it drinks</h4><p>${esc(style.charAt(0).toUpperCase()+style.slice(1))}.</p></div><div><h4>When to drink it</h4><p>${esc(win)}</p></div><div><h4>Serve</h4><p>${esc(temp)} ${esc(dec)}</p></div><div><h4>With food</h4><p>${esc(WN.pair[w.pa]||'')}.</p></div>
+  ${sim.length?`<div><h4>Try next</h4><div class="wnext">${sim.map(x=>`<a href="#wine-w-${x.id}">${esc(x.n)}</a>`).join('')}</div></div>`:''}
+  <div><h4>Where to look in Denver</h4><p>${w.p>=4?'Ask a fine wine shop to source it: ':'Good shops to ask: '}${S.map(s=>`${esc(s.n)} (${esc(s.area)})`).join(', ')}.</p>${R.length?`<p style="margin-top:6px">Wines like this on Denver lists: ${R.map(r=>`<a href="#wine-rest-${r.id}">${esc(r.n)}</a>`).join(', ')}. Lists change, so ask.</p>`:''}</div>`;
+}
+function wCard(w,P,step,o={}){
+  if(o.lock)return `<article class="wcard wlk"><div class="wtop">${o.rank?`<span class="wrank">${o.rank}</span>`:''}${step?`<span class="wstep">${esc(WSTEPN[step])}</span>`:''}</div><h3>A ${esc(WCOL[w.c].toLowerCase())} picked for you</h3><p class="muted">Unlock Wine to see this pick and why it fits you.</p></article>`;
+  const f=wfav[w.id];
+  return `<article class="wcard"><div class="wtop">${o.rank?`<span class="wrank">${o.rank}</span>`:''}${step?`<span class="wstep">${esc(WSTEPN[step])}</span>`:''}${w.flag&&step!=='splurge'?'<span class="wsplurge">Worth the splurge</span>':''}${o.nick?'<span class="wnick">Nick’s pick</span>':''}${wOnTag(w)}</div>
+  <h3>${esc(w.n)}</h3><p class="small muted">${esc(WCOL[w.c])} · ${esc(w.g)} · ${esc(w.r)}, ${esc(w.co)}<br>${esc(WN.tiers[w.p])} a bottle, typical shop price</p>
+  <p><b>Why it matters.</b> ${esc(w.why)}</p>${o.nick?wNickSay(w):''}${wAsk(w,o)}${P?`<p class="wfit"><b>Why it’s for you.</b> ${esc(wWhy(w,P))}</p>`:''}
+  ${w.flag&&WN.chart[w.sp]?`<div><p class="small" style="margin:0 0 6px;font-weight:600">${WN.chart[w.sp].v?'Great vintages to look for':'About the vintage'}</p>${wVint(w,P)}</div>`:''}
+  <div class="wbtns"><button class="btn ghost sm" data-wdeep="${w.id}" aria-expanded="${o.open?'true':'false'}">${o.open?'Show less':'Go deeper'}</button><button class="wfav${f===1?' on':''}" data-wfav="${w.id}" data-v="1" aria-pressed="${f===1}">♥ Love it</button><button class="wfav${f===-1?' on':''}" data-wfav="${w.id}" data-v="-1" aria-pressed="${f===-1}">Not for me</button></div>
+  <div class="wdeep"${o.open?'':' hidden'}>${o.open?wDeep(w):''}</div></article>`;
+}
+function wGate(what){return `<div class="panel wgate"><h3 style="margin:0 0 6px">${esc(what)}</h3><p class="muted" style="margin:0 0 12px">Wine is its own unlock, one time: your full ladder of matches, the whole library with Go deeper, the restaurant wine books, Tonight picks and trading guides with friends.</p>${planPicker('wine')}${native()?'<div class="btns" style="margin-top:10px"><button class="btn ghost sm" data-wrestore>Restore purchase</button></div>':''}</div>`}
+const wHead=(t,crumb)=>`<div class="crumb"><a href="#home">Guide</a> / <a href="#wine">Wine</a>${crumb?' / '+esc(crumb):''}</div>`;
+const wNick=()=>((WN.nick&&WN.nick.ids)||[]).map(wById).filter(Boolean);
+const wFoot=()=>`<p class="small muted" style="margin-top:26px">Please enjoy responsibly. You must be 21 or older to buy alcohol. Prices are typical shop ranges, ${esc(WN.asof)}.</p>`;
+function wineTile(){if(!wOk())return '';return `<a class="qtile" href="#wine" style="--c:#7b2d3b"><img src="img/film/wine.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">${wDone()?'Your results':'3 quizzes'}</span><b>Wine</b></a>`}
+function wineHubCard(){if(!wOk())return '';return `<a class="mxcard ph" href="#wine" style="--c:#7b2d3b"><img src="img/film/wine.jpg" alt="" loading="lazy" decoding="async">${wDone()?'<span class="tag"><span class="mxdone" style="margin:0">Your results</span></span>':''}<h3>Wine</h3><p>Three quizzes, from first glass to sommelier. Picks ranked from easy tonight to worth the splurge.</p><span class="mxgo">Start →</span></a>`}
+function wineHub(){
+  if(!wOk())return wMissing();
+  const done=wDone(),lv=Object.entries(WN.quiz).map(([k,q])=>`<button class="wlvl" data-wlvl="${k}"><em>${q.q.length} questions</em><b>${esc(q.t)}</b><span>${esc(q.d)}</span></button>`).join('');
+  const doors=[['#wine-tonight','Tonight','Quick picks for after golf, après ski, a hike, a dinner party or a date.'],['#wine-rest','Restaurant wine books',`What to order at ${WN.rest.length} of the best wine lists in Denver and Boulder.`],['#wine-nick','Nick’s picks','Personal favorites, updated as Nick tastes.'],['#wine-me','Your wine guide','Your flavors, your loves, and trading guides with up to 3 friends.'],['#wine-grapes','Grape guide',`${Object.keys(WN.grapes||{}).length} grapes, from Cabernet to Xinomavro. What each tastes like and where it grows.`],['#wine-all','All wines',`${wList().length} wines from around the world, everyday to legendary.`]];
+  const nick=wNick().slice(0,3),P=done?wProf():null;
+  const bars=((MX&&MX.lounge&&MX.lounge.items)||[]).filter(it=>(it.tags||[]).includes('wine')||/wine/i.test(it.note||''));
+  return `<section class="band"><div class="wrap">${wHead()}
+  <img class="hero-ph" src="img/film/wine-wide.jpg" alt="Friends toasting with glasses of red wine" decoding="async">
+  <h1>Wine</h1><p class="lede">Find what you love, order with confidence and grow your palate. Made for after golf, a hike or the last run of the day.</p>
+  ${done?`<div class="panel wready"><p class="small muted" style="margin:0">${esc(wQ().t)}</p><h3 style="margin:4px 0 10px">Your wine matches are ready</h3><div class="btns"><a class="btn" href="#wine-quiz">See my wines</a><button class="btn ghost sm" data-wagain>Retake</button><button class="btn ghost sm" data-wlvl="">Switch level</button></div></div>`:`<h2 style="margin:28px 0 6px">Find my wine</h2><p class="muted" style="margin:0 0 14px">Pick your level. The more you know, the more refined the picks.</p><div class="wlvls">${lv}</div>`}
+  <h2 style="margin:36px 0 12px">Explore wine</h2><div class="wdoors">${doors.map(d=>`<a class="wdoor" href="${d[0]}"><b>${esc(d[1])}</b><span>${esc(d[2])}</span></a>`).join('')}</div>
+  ${nick.length?`<div class="sec-head" style="margin:36px 0 12px"><h2 style="margin:0">Nick’s picks</h2><a class="qall" href="#wine-nick">All of Nick’s picks →</a></div>${WN.nick.sample?'<p class="wsample">Sample picks for the layout. Nick is choosing his first picks.</p>':''}<div class="wgrid">${nick.map(w=>wCard(w,P,'',{nick:1})).join('')}</div>`:''}
+  <h2 style="margin:36px 0 12px">Wine bars and shops</h2>
+  <div class="wgrid">${bars.map(b=>`<div class="wcard"><span class="wstep">Wine bar</span><h3>${esc(b.name)}</h3><p class="small muted">${esc(b.area)}</p><p>${esc(b.note)}</p><div class="btns"><a class="btn ghost sm" href="${wMaps(b.name+' '+b.area+' Colorado')}" target="_blank" rel="noopener">Directions</a></div></div>`).join('')}${WN.shops.map(s=>`<div class="wcard"><span class="wstep">Wine shop</span><h3>${esc(s.n)}</h3><p class="small muted">${esc(s.area)}</p><p>${esc(s.d)}</p><div class="btns"><a class="btn ghost sm" href="${wMaps(s.n+' '+s.area+' Denver')}" target="_blank" rel="noopener">Directions</a></div></div>`).join('')}</div>
+  <p class="small muted" style="margin-top:10px">${esc(WN.shopsrc)}</p>
+  <div class="panel" style="margin-top:30px"><h3 style="margin:0 0 6px">Are you a sommelier?</h3><p class="muted" style="margin:0 0 12px">Court of Master Sommeliers, WSET or Master of Wine: connect with Nick about wine dinners, events and working together.</p><a class="btn ghost sm" href="#wine-somm">Work with Nick</a></div>
+  ${wopen?'':wGate('Unlock Wine for '+WPRICE())}${wFoot()}</div></section>`;
+}
+function wineQuizView(){
+  if(!wOk())return wMissing();const Q=wQ();if(!Q)return wineHub();
+  if(wDone())return wineResults();
+  const q=Q.q[wst.step],cur=wst.a[q.k],sel=q.type==='multi'?(cur||[]):[cur];
+  return `<section class="band"><div class="wrap" style="max-width:760px">${wHead('',Q.t)}
+  <div class="qprog" aria-hidden="true"><span style="width:${Math.round(wst.step/Q.q.length*100)}%"></span></div>
+  <div class="qtop" style="margin:14px 0 4px"><p class="small muted" style="margin:0">Wine · Question ${wst.step+1} of ${Q.q.length}</p>${wst.step?'<button class="qreset" data-wagain>Start over</button>':'<button class="qreset" data-wlvl="">Change level</button>'}</div>
+  <h1 style="font-size:clamp(32px,5vw,48px)">${esc(q.t)}</h1>${q.sub?`<p class="muted" style="margin:8px 0 0">${esc(q.sub)}</p>`:''}
+  <div class="qopts" role="group" aria-label="${esc(q.t)}">${q.o.map(o=>`<button class="qopt${sel.includes(o[0])?' on':''}" data-wopt="${esc(o[0])}" aria-pressed="${sel.includes(o[0])}">${esc(o[1])}</button>`).join('')}</div>
+  <div class="btns" style="margin-top:22px">${wst.step?'<button class="btn ghost sm" data-wback>Back</button>':''}${q.type==='multi'?`<button class="btn sm" data-wnext${(cur||[]).length?'':' disabled'}>${wst.step===Q.q.length-1?'See my wines':'Next'}</button>`:''}</div>
+  </div></section>`;
+}
+function wineResultsV1(){
+  const P=wProf(),Ld=wLadder(P);let n=0;
+  const sec=WSTEP.map(([k,t,d],i)=>{const ws=Ld[k]||[];if(!ws.length)return '';return `<div class="wladder"><h2><span class="n">Step ${i+1}</span>${esc(t)}</h2><p class="muted" style="margin:0 0 12px">${esc(d)}</p><div class="wgrid">${ws.map(w=>wCard(w,P,k,{lock:!wopen&&n++>0})).join('')}</div></div>`}).join('');
+  const total=WSTEP.reduce((s,[k])=>s+(Ld[k]||[]).length,0);
+  return `<section class="band"><div class="wrap">${wHead('','Your wines')}
+  <img class="hero-ph" src="img/film/wine-wide.jpg" alt="Friends toasting with glasses of red wine" decoding="async">
+  <h1>Your wine matches</h1><p class="lede">${total} wines ranked from easy tonight to grow your palate, picked from your ${esc(wQ().t.toLowerCase())} answers.</p>
+  <div class="btns" style="margin:4px 0 8px"><button class="btn ghost sm" data-wagain>Retake</button><button class="btn ghost sm" data-wlvl="">Switch level</button><a class="btn ghost sm" href="#wine-me">Your wine guide</a></div>
+  ${sec}${wopen?'':wGate('Your full wine ladder')}
+  <div class="panel" style="margin-top:28px"><h3 style="margin:0 0 6px">Ordering out?</h3><p class="muted" style="margin:0 0 12px">See what to order at ${WN.rest.length} of the best wine lists in Denver and Boulder, matched to these answers.</p><div class="btns"><a class="btn ghost sm" href="#wine-rest">Restaurant wine books</a><a class="btn ghost sm" href="#wine-tonight">Tonight</a></div></div>
+  ${wFoot()}</div></section>`;
+}
+const WMOM=[['g','After golf','Something cold and easy after 18 holes.'],['a','Après ski','Warming reds and bubbles for the lodge.'],['h','After a hike','Light, chillable and easy to pack.'],['p','Having people over','Bottles a whole table will like.'],['t','Date night','Something special without being fussy.'],['f','A gift','Bottles that make an impression.']];
+function wineTonight(code){
+  if(!wOk())return wMissing();
+  const P=wDone()?wProf():null;code=WMOM.some(m=>m[0]===code)?code:(P&&P.occ&&WMOM.some(m=>m[0]===P.occ)?P.occ:'g');
+  const m=WMOM.find(x=>x[0]===code),big=code==='t'||code==='f',maxp=big?(P?P.ceil:4):(P?Math.max(P.budget,2):2);
+  const pool=wList().filter(w=>w.oc.includes(code)&&(big||!w.flag)&&w.p<=maxp&&(!P||P.fav[w.id]!==-1));
+  const L=pool.map(w=>[P?wScore(w,P):(big?w.p:-w.p),w]).sort((a,b)=>b[0]-a[0]).map(x=>x[1]).slice(0,4);
+  return `<section class="band"><div class="wrap">${wHead('','Tonight')}<h1>Tonight</h1><p class="lede">${P?'Quick picks matched to your answers.':'Quick picks for the moment. Take a quiz and these get matched to you.'}</p>
+  <div class="chips wmoms">${WMOM.map(x=>`<a class="chip${x[0]===code?' on':''}" href="#wine-tonight-${x[0]}">${esc(x[1])}</a>`).join('')}</div>
+  <h2 style="margin:22px 0 4px">${esc(m[1])}</h2><p class="muted" style="margin:0 0 14px">${esc(m[2])}</p>
+  <div class="wgrid">${L.map((w,i)=>wCard(w,P,'',{lock:!wopen&&i>0})).join('')}</div>${wopen?'':wGate('Every Tonight pick')}${wFoot()}</div></section>`;
+}
+function wTags(P){const t=[];if(!P)return t;const bub=P.bub==='love'||P.grapes.has('spk')||P.regs.has('cha')||(P.lvl==='mid'&&P.col.sp>=2);if(P.bub==='love')t.push('bubbles');if(P.fruit<=2.5)t.push('earth');else if(P.fruit>=4)t.push('fruit');if(P.col.w>P.col.r)t.push('white');if(bub&&!t.includes('bubbles'))t.push('bubbles');return t}
+function wineRestList(){
+  if(!wOk())return wMissing();
+  return `<section class="band"><div class="wrap">${wHead('','Restaurant wine books')}<h1>Restaurant wine books</h1><p class="lede">What to order at ${WN.rest.length} of the best wine lists in Denver and Boulder, step by step from easy to splurge.</p>
+  <div class="wgrid">${WN.rest.map(r=>`<a class="wcard wrest" href="#wine-rest-${r.id}"><span class="wstep">${esc(r.area)}${wAtN(r.id)?' · '+wAtN(r.id)+' bottles in the library':''}</span><h3>${esc(r.n)}</h3><p>${esc(r.known)}</p><span class="mxgo">What to order →</span></a>`).join('')}</div>
+  <p class="small muted" style="margin-top:16px">Updated ${esc(WN.asof)}. Wine lists change often, so treat these as a guide and ask your server or sommelier. More restaurants are joining.</p>${wFoot()}</div></section>`;
+}
+function wineRest(id){
+  if(!wOk())return wMissing();const r=(WN.rest||[]).find(x=>x.id===id);if(!r)return wineRestList();
+  const P=wDone()?wProf():null,tg=wTags(P).find(t=>r.you&&r.you[t]);
+  return `<section class="band"><div class="wrap" style="max-width:860px"><div class="crumb"><a href="#home">Guide</a> / <a href="#wine">Wine</a> / <a href="#wine-rest">Restaurant wine books</a></div>
+  <h1>${esc(r.n)}</h1><p class="small muted" style="margin:0 0 10px">${esc(r.area)} · ${esc(r.addr)}</p><p class="lede">${esc(r.known)}</p>
+  ${tg?`<p class="wfit"><b>Matched to you.</b> ${esc(r.you[tg])}</p>`:P?'':'<p class="wfit">Take a wine quiz and this page adds a line matched to you.</p>'}
+  <div class="wsteps">${WSTEP.map(([k,t],i)=>`<div class="wsrow${!wopen&&i>0?' wlk':''}"><span class="wstep">Step ${i+1} · ${esc(t)}</span><p>${!wopen&&i>0?'Unlock Wine to see this step.':esc(r.steps[k])}</p></div>`).join('')}</div>
+  ${wopen?'':wGate('The full wine book')}${wRestList(r)}
+  <div class="btns" style="margin-top:18px">${r.url?`<a class="btn ghost sm" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.urlt||'Their wine list')}</a>`:''}<a class="btn ghost sm" href="${wMaps(r.n+' '+r.area+' Colorado')}" target="_blank" rel="noopener">Directions</a></div>
+  <p class="small muted" style="margin-top:16px">Updated ${esc(WN.asof)}. Lists change often, so ask what’s drinking well tonight.</p>${wFoot()}</div></section>`;
+}
+function wineNick(){
+  if(!wOk())return wMissing();const P=wDone()?wProf():null,L=wNick();
+  return `<section class="band"><div class="wrap">${wHead('','Nick’s picks')}<h1>Nick’s picks</h1><p class="lede">Wines from Nick’s own cellar and glass, in his own words. Updated as he tastes. Nick is working toward his Level 2 sommelier certification.</p>
+  ${WN.nick.sample?'<p class="wsample">Sample picks for the layout. Nick is choosing his first picks.</p>':''}
+  <div class="wgrid">${L.map((w,i)=>wCard(w,P,'',{nick:1,lock:!wopen&&i>2})).join('')}</div>${wopen||L.length<=3?'':wGate('All of Nick’s picks')}${wNickWish(P)}${wFoot()}</div></section>`;
+}
+function wineAll(){
+  if(!wOk())return wMissing();
+  const F=[['all','All'],['r','Red'],['w','White'],['sp','Sparkling'],['ro','Rosé'],['sw','Sweet and fortified'],['flag','Worth the splurge']];
+  return `<section class="band"><div class="wrap">${wHead('','All wines')}<h1>All wines</h1><p class="lede">${wList().length} wines from around the world, from everyday bottles to legends. Growing toward 1,000.</p>
+  <div class="wsrow2"><input id="wq" class="search" type="search" placeholder="Search a wine, grape or region" aria-label="Search wines" autocomplete="off"><select id="wgr" aria-label="Grape"><option value="">All grapes</option>${Object.entries(WN.grapes||{}).sort((a,b)=>ABC(a[1][0],b[1][0])).map(([k,g])=>`<option value="${k}">${esc(g[0])}</option>`).join('')}</select></div>
+  <div class="chips" style="margin:14px 0 18px">${F.map((f,i)=>`<button class="chip${i?'':' on'}" data-wf="${f[0]}">${esc(f[1])}</button>`).join('')}</div>
+  <div id="wall"></div>${wFoot()}</div></section>`;
+}
+function wAllRender(){
+  const box=document.getElementById('wall');if(!box)return;const q=((document.getElementById('wq')||{}).value||'').trim().toLowerCase();
+  const f=(document.querySelector('[data-wf].on')||{dataset:{wf:'all'}}).dataset.wf,P=wDone()?wProf():null;
+  const L=wList().filter(w=>f==='all'||(f==='flag'?w.flag:f==='sw'?(w.c==='sw'||w.c==='fo'):w.c===f)).filter(w=>{const gr=(document.getElementById('wgr')||{}).value;return !gr||(w.gv||[]).includes(gr)}).filter(w=>!q||(w.n+' '+w.g+' '+w.r+' '+w.co+' '+(w.gv||[]).map(k=>(WN.grapes[k]||[''])[0]).join(' ')).toLowerCase().includes(q)).sort((a,b)=>ABC(a.n,b.n));
+  box.innerHTML=`<p class="small muted" style="margin:0 0 12px">${L.length} wine${L.length===1?'':'s'}</p><div class="wgrid">${L.slice(0,wopen?L.length:3).map(w=>wCard(w,P)).join('')}</div>${!wopen&&L.length>3?wGate(`${L.length-3} more wines`):''}`;
+}
+function wineOne(id){
+  if(!wOk())return wMissing();const w=wById(id);if(!w)return wineAll();const P=wDone()?wProf():null;
+  return `<section class="band"><div class="wrap" style="max-width:760px">${wHead('','All wines')}${wopen?wCard(w,P,'',{open:1}):wCard(w,P)+wGate('Go deeper on every wine')}${wFoot()}</div></section>`;
+}
+const wEnc=o=>'NCW1-'+btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+function wDec(c){try{const m=String(c||'').match(/NCW1-[A-Za-z0-9_-]+/);if(!m)return null;let b=m[0].slice(5).replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';const o=JSON.parse(decodeURIComponent(escape(atob(b))));return o&&o.v===1&&WN.quiz[o.l]?o:null}catch(e){return null}}
+const wFavIds=v=>Object.keys(wfav).filter(k=>wfav[k]===v);
+function wMyCode(){return wEnc({v:1,n:(store.get('ng-wine-name','')||'A friend').slice(0,24),l:wst.lvl,a:wst.a,f:wFavIds(1).slice(0,15),d:wFavIds(-1).slice(0,15)})}
+const wFrProf=o=>{const fav={};(o.f||[]).forEach(i=>fav[i]=1);(o.d||[]).forEach(i=>fav[i]=-1);return wProf({lvl:o.l,a:o.a||{},fav})};
+function wSum(P){
+  if(!P||!P.lvl)return [];const c=Object.entries(P.col).sort((a,b)=>b[1]-a[1])[0][0],s=[WN.quiz[P.lvl].t,'Leans '+WCOL[c].toLowerCase()];
+  if(P.lvl!=='pro')s.push(P.body<2.6?'Light body':P.body>3.9?'Full body':'Medium body');
+  s.push(P.sweet>=2?'Likes it sweet':P.sweet>=1?'A touch of sweet':'Dry');
+  if(P.oak!=null)s.push(P.oak>=2.4?'Loves oak':P.oak<=.4?'No oak':'A little oak');
+  s.push(P.fruit<=2?'Savory and earthy':P.fruit>=4.4?'Fruit forward':'Fruit and earth');
+  [...P.regs].forEach(r=>s.push(WN.regs[r]));[...P.igs].forEach(r=>s.push(WIG[r]));[...P.grapes].forEach(g=>s.push(WGK[g]));
+  return s;
+}
+function wBoth(Pa,Pb){return wList().filter(w=>!w.flag&&w.p<=3&&Pa.fav[w.id]!==-1&&Pb.fav[w.id]!==-1).map(w=>[Math.min(wScore(w,Pa),wScore(w,Pb)),w]).sort((a,b)=>b[0]-a[0]).slice(0,3).map(x=>x[1])}
+function wineMe(code){
+  if(!wOk())return wMissing();const done=wDone(),P=done?wProf():null,loves=wFavIds(1).map(wById).filter(Boolean),nots=wFavIds(-1).map(wById).filter(Boolean);
+  const chips=a=>`<div class="wchips">${a.map(x=>`<span>${esc(x)}</span>`).join('')}</div>`;
+  const list=a=>a.length?`<div class="wnext">${a.map(w=>`<a href="#wine-w-${w.id}">${esc(w.n)}</a>`).join('')}</div>`:'<p class="muted" style="margin:0">None yet. Tap ♥ Love it or Not for me on any wine.</p>';
+  const fr=wfr.map((f,i)=>{const o=wDec(f.code);if(!o)return '';const Pf=wFrProf(o),both=P?wBoth(P,Pf):[];return `<div class="wcard"><span class="wstep">Friend</span><h3>${esc(o.n||'A friend')}</h3>${chips(wSum(Pf).slice(0,6))}${both.length?`<p class="small" style="margin:6px 0 0;font-weight:600">Wines you’d both love</p><div class="wnext">${both.map(w=>`<a href="#wine-w-${w.id}">${esc(w.n)}</a>`).join('')}</div>`:''}${(o.f||[]).length?`<p class="small" style="margin:6px 0 0;font-weight:600">Their loves</p><div class="wnext">${(o.f||[]).map(wById).filter(Boolean).slice(0,6).map(w=>`<a href="#wine-w-${w.id}">${esc(w.n)}</a>`).join('')}</div>`:''}<div class="btns"><button class="btn ghost sm" data-wfrdel="${i}">Remove</button></div></div>`}).join('');
+  return `<section class="band"><div class="wrap" style="max-width:860px">${wHead('','Your wine guide')}<h1>Your wine guide</h1><p class="lede">Your flavors, the wines you love and the ones that aren’t for you. Trade guides with up to 3 friends.</p>
+  <div class="panel"><h3 style="margin:0 0 8px">Your flavor profile</h3>${done?chips(wSum(P)):'<p class="muted" style="margin:0 0 12px">Take a wine quiz to build it.</p><a class="btn sm" href="#wine">Find my wine</a>'}</div>
+  <div class="panel" style="margin-top:16px"><h3 style="margin:0 0 8px">Loves</h3>${list(loves)}<h3 style="margin:18px 0 8px">Not for me</h3>${list(nots)}</div>
+  ${wopen?`<div class="panel wform" style="margin-top:16px"><h3 style="margin:0 0 4px">Share your guide</h3><p class="muted" style="margin:0">Your code carries your answers, loves and not for me. Nothing is stored on a server.</p>
+  <label for="wname">Your first name</label><input id="wname" value="${esc(store.get('ng-wine-name',''))}" maxlength="24" autocomplete="given-name">
+  ${done?`<label for="wcode">Your code</label><textarea id="wcode" readonly rows="3">${esc(wMyCode())}</textarea><div class="btns" style="margin-top:10px"><button class="btn sm" data-wshare>Share</button><button class="btn ghost sm" data-wcopy>Copy code</button></div>`:'<p class="muted" style="margin:10px 0 0">Take a quiz first, then your code appears here.</p>'}</div>
+  <div class="panel wform" style="margin-top:16px"><h3 style="margin:0 0 4px">Friends (${wfr.length} of 3)</h3>${wfr.length<3?`<label for="wfrin">Paste a friend’s code</label><textarea id="wfrin" rows="2" placeholder="NCW1-…">${esc(code||'')}</textarea><div class="btns" style="margin-top:10px"><button class="btn sm" data-wfradd>Add friend</button></div>`:'<p class="muted" style="margin:0">You’re at 3 friends. Remove one to add another.</p>'}</div>
+  ${fr?`<div class="wgrid" style="margin-top:16px">${fr}</div>`:''}`:wGate('Trade wine guides with friends')}${wFoot()}</div></section>`;
+}
+function wineSomm(){
+  if(!wOk())return wMissing();
+  return `<section class="band"><div class="wrap" style="max-width:760px">${wHead('','Work with Nick')}<h1>Work with Nick</h1><p class="lede">For certified wine professionals. If you’d like to talk about wine dinners, events, promotions or shaping this app, share a few details.</p>
+  <div class="panel wform"><label for="ws-name">Your name</label><input id="ws-name" autocomplete="name">
+  <label for="ws-cred">Credential</label><select id="ws-cred"><option value="">Choose one</option><option>Court of Master Sommeliers</option><option>WSET</option><option>Master of Wine</option><option>Other</option></select>
+  <label for="ws-lvl">Level</label><input id="ws-lvl" placeholder="Certified, Advanced, Master, Level 3, Diploma…">
+  <label for="ws-yr">Year earned</label><input id="ws-yr" inputmode="numeric" maxlength="4">
+  <label for="ws-work">Where you work</label><input id="ws-work" autocomplete="organization">
+  <label for="ws-city">City</label><input id="ws-city" autocomplete="address-level2">
+  <fieldset class="wchecks"><legend>Interested in</legend>${['Wine dinners','Events','Promotional work','Input on the app'].map((x,i)=>`<label><input type="checkbox" value="${x}" data-wsi> ${x}</label>`).join('')}</fieldset>
+  <label for="ws-reach">Best way to reach you</label><input id="ws-reach" placeholder="Email or phone">
+  <label class="wconsent"><input type="checkbox" id="ws-ok"> I’m sharing this with Nick Bruce and Peaks and Palms LLC to talk about working together.</label>
+  <div class="btns" style="margin-top:14px"><button class="btn" data-wsomm>Open my email</button></div>
+  <p class="small muted" style="margin:10px 0 0">Nothing is sent from the app. Your email app opens with this filled in, and you press send.</p></div>${wFoot()}</div></section>`;
+}
+document.addEventListener('click',async e=>{
+  const t=e.target;if(!t.closest)return;
+  const lv=t.closest('[data-wlvl]');if(lv){e.preventDefault();const k=lv.dataset.wlvl;if(k&&WN&&WN.quiz[k]){wst={lvl:k,step:0,a:{}};wSave();track('wine-quiz-'+k,1);if(location.hash==='#wine-quiz')route();else location.hash='#wine-quiz'}else{wst={lvl:'',step:0,a:{}};wSave();if(location.hash==='#wine')route();else location.hash='#wine'}window.scrollTo(0,0);return}
+  const op=t.closest('[data-wopt]');if(op){const Q=wQ();if(!Q)return;const q=Q.q[wst.step],v=op.dataset.wopt;
+    if(q.type==='multi'){let cur=(wst.a[q.k]||[]).slice();if(v==='unsure')cur=cur.includes(v)?[]:[v];else{cur=cur.filter(x=>x!=='unsure');cur=cur.includes(v)?cur.filter(x=>x!==v):cur.length<(q.max||3)?[...cur,v]:cur}wst.a[q.k]=cur;wSave();const y=window.scrollY;route();window.scrollTo(0,y)}
+    else{wst.a[q.k]=v;wst.step++;wSave();route();window.scrollTo(0,0);if(wDone())track('wine-done-'+wst.lvl,1)}return}
+  if(t.closest('[data-wnext]')){wst.step++;wSave();route();window.scrollTo(0,0);if(wDone())track('wine-done-'+wst.lvl,1);return}
+  if(t.closest('[data-wback]')){wst.step=Math.max(0,wst.step-1);wSave();route();return}
+  if(t.closest('[data-wagain]')){wst.step=0;wst.a={};wSave();if(location.hash==='#wine-quiz')route();else location.hash='#wine-quiz';window.scrollTo(0,0);return}
+  const dp=t.closest('[data-wdeep]');if(dp){const art=dp.closest('.wcard'),box=art&&art.querySelector('.wdeep'),w=wById(dp.dataset.wdeep);if(!box||!w)return;
+    if(!wopen){location.hash='#wine-w-'+w.id;return}
+    if(box.hidden){box.innerHTML=wDeep(w);box.hidden=false;dp.textContent='Show less';dp.setAttribute('aria-expanded','true');track('wine-deep',1)}else{box.hidden=true;dp.textContent='Go deeper';dp.setAttribute('aria-expanded','false')}return}
+  const fv=t.closest('[data-wfav]');if(fv){const id=fv.dataset.wfav,v=+fv.dataset.v;if(wfav[id]===v)delete wfav[id];else wfav[id]=v;wSave();
+    document.querySelectorAll(`[data-wfav="${id}"]`).forEach(b=>{const on=wfav[id]===+b.dataset.v;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});toast(wfav[id]===1?'Saved to your loves':wfav[id]===-1?'Got it. Wines like this move down your list.':'Removed');return}
+  const wb=t.closest('[data-wbuy],[data-wrestore]');if(wb){e.preventDefault();const S=window.WineStore;if(!S){toast('Purchases open in the app');return}
+    try{const ok=wb.matches('[data-wbuy]')?await S.buy():await S.restore();if(ok){wopen=true;store.set('ng-wine',true);toast('Wine unlocked. Enjoy!');route()}else toast(wb.matches('[data-wrestore]')?'No wine purchase found on this Apple ID':'Purchase not completed')}
+    catch(err){toast(/cancel/i.test(String(err&&(err.message||err.code)||err))?'Purchase canceled':'Something went wrong. Try again.')}return}
+  const pl=t.closest('[data-plan]');if(pl){e.preventDefault();const S=window.Store;if(!S){location.hash='#get-app';return}
+    try{const en=await S.buy(pl.dataset.plan)||{};if(en.guide){unlocked=true;store.set('ng-unlocked',true)}if(en.wine){wopen=true;store.set('ng-wine',true)}if(en.all)store.set('ng-all',true);
+      if(en.guide||en.wine||en.all){toast('Unlocked. Enjoy!');track('plan-'+pl.dataset.plan,1);route()}else toast('Purchase not completed')}
+    catch(err){toast(/cancel/i.test(String(err&&(err.message||err.code)||err))?'Purchase canceled':'Something went wrong. Try again.')}return}
+  const ch=t.closest('[data-wf]');if(ch){document.querySelectorAll('[data-wf]').forEach(b=>b.classList.toggle('on',b===ch));wAllRender();return}
+  if(t.closest('[data-wshare]')||t.closest('[data-wcopy]')){const nm=document.getElementById('wname');if(nm)store.set('ng-wine-name',nm.value.trim());const c=wMyCode(),txt=`My Curated wine guide. Paste this code in Wine › Your wine guide › Add friend:\n${c}`;
+    const tb=document.getElementById('wcode');if(tb)tb.value=c;
+    if(t.closest('[data-wshare]')&&navigator.share){try{await navigator.share({title:'My wine guide',text:txt});track('wine-share',1)}catch(err){}return}
+    try{await navigator.clipboard.writeText(c);toast('Code copied. Send it to a friend.')}catch(err){toast('Copy didn’t work here. Select the code and copy it.')}return}
+  if(t.closest('[data-wfradd]')){const v=(document.getElementById('wfrin')||{}).value||'',o=wDec(v);if(!o){toast('That code doesn’t look right. Check it and try again.');return}
+    if(wfr.some(f=>f.code===v.trim()))return toast('That friend is already here');if(wfr.length>=3)return toast('You can add up to 3 friends');
+    wfr.push({code:(v.match(/NCW1-[A-Za-z0-9_-]+/)||[''])[0],t:Date.now()});wSave();toast('Added '+(o.n||'your friend'));track('wine-friend',1);if(location.hash!=='#wine-me')location.hash='#wine-me';else route();return}
+  const fd=t.closest('[data-wfrdel]');if(fd){wfr.splice(+fd.dataset.wfrdel,1);wSave();route();return}
+  if(t.closest('[data-wsomm]')){const g=id=>((document.getElementById(id)||{}).value||'').trim(),name=g('ws-name'),cred=g('ws-cred');
+    if(!name||!cred){toast('Add your name and credential');return}if(!(document.getElementById('ws-ok')||{}).checked){toast('Check the box to share your details with Nick');return}
+    const ints=[...document.querySelectorAll('[data-wsi]:checked')].map(x=>x.value).join(', ')||'Not sure yet';
+    const body=`Name: ${name}\nCredential: ${cred}\nLevel: ${g('ws-lvl')}\nYear earned: ${g('ws-yr')}\nWhere I work: ${g('ws-work')}\nCity: ${g('ws-city')}\nInterested in: ${ints}\nBest way to reach me: ${g('ws-reach')}\n\nI’m sharing this with Nick Bruce and Peaks and Palms LLC to talk about working together.`;
+    track('wine-somm',1);location.href=`mailto:${WN.somm.email}?subject=${encodeURIComponent('Sommelier connect: '+name+', '+cred+(g('ws-lvl')?' '+g('ws-lvl'):''))}&body=${encodeURIComponent(body)}`;return}
+});
+document.addEventListener('input',e=>{if(e.target&&e.target.id==='wq')wAllRender();if(e.target&&e.target.id==='wname'){store.set('ng-wine-name',e.target.value.trim());const tb=document.getElementById('wcode');if(tb&&wDone())tb.value=wMyCode()}});
+
+/* ===== 2.0 core (Dec 12, 2026): even home grid, Live Maps, top 10 wines, restaurant mode ===== */
+const liveOk=()=>!!store.get('ng-all',false);
+const SPOTH=4*3600;
+let SKG=null;
+async function skiGeo(){if(!SKG){try{SKG=await fetch('data/skigeo.json').then(x=>x.json())}catch(e){SKG={}}}return SKG}
+const GLR=6378137*Math.PI/180;
+const gArr=g=>Array.isArray(g)?g:[g.lat0,g.lon0,g.ang,g.minx,g.miny,g.pad];
+function llPx(g,la,lo){g=gArr(g);const e=(lo-g[1])*GLR*Math.cos(g[0]*Math.PI/180),n=(la-g[0])*GLR,c=Math.cos(g[2]),s=Math.sin(g[2]);return [e*c-n*s-g[3]+g[5],-(e*s+n*c)-g[4]+g[5]]}
+const miles=(a,b,c,d)=>{const r=Math.PI/180;return 3958.8*Math.hypot((d-b)*r*Math.cos((a+c)/2*r),(c-a)*r)};
+const mtnName=id=>{const it=((MX&&MX.ski&&MX.ski.items)||[]).find(x=>x.id===id);return it?it.name:(SKG&&SKG[id]?SKG[id].n:'')};
+const ago=t=>{const s=Math.max(0,Date.now()/1000-t);return s<90?'just now':s<3600?Math.round(s/60)+' min ago':s<86400?Math.round(s/3600)+' hr ago':Math.round(s/86400)+' days ago'};
+const liveName=()=>(store.get('ng-name','')||store.get('ng-wine-name','')||'').trim();
+async function skiWhere(la,lo){const G=await skiGeo();let on=null,near=null;
+  Object.entries(G).forEach(([id,v])=>{v.maps.forEach((m,i)=>{const [x,y]=llPx(m.g,la,lo);if(x>=0&&y>=0&&x<=m.w&&y<=m.h){const d=Math.hypot(x/m.w-.5,y/m.h-.5);if(!on||d<on.d)on={id,i,x,y,d}}});
+    const mi=miles(la,lo,v.c[0],v.c[1]);if(!near||mi<near.mi)near={id,mi,n:v.n}});
+  return {on,near}}
+function skiNear(m,x,y){let b=null;
+  const seg=(a,kind,n,w)=>{for(let j=2;j<a.length;j+=2){const x1=a[j-2],y1=a[j-1],dx=a[j]-x1,dy=a[j+1]-y1,L=dx*dx+dy*dy,t=L?Math.max(0,Math.min(1,((x-x1)*dx+(y-y1)*dy)/L)):0,d=Math.hypot(x-x1-t*dx,y-y1-t*dy)*w;if(!b||d<b.d)b={d,n,kind}}};
+  m.runs.forEach(r=>{if(r[0]&&!r[2])r[4].forEach(a=>seg(a,'run',r[0],1))});
+  m.lifts.forEach(l=>{if(l[0])l[2].forEach(a=>seg(a,'lift',l[0],1.4))});
+  return b}
+const nearTxt=b=>!b?'':b.d<35?'On '+b.n:b.d<170?'Near '+b.n:'';
+/* spots: a friend's location, shared only when someone taps Share */
+const sEnc=o=>'NCS1-'+btoa(unescape(encodeURIComponent(JSON.stringify(o)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+function sDec(v){const m=String(v||'').match(/NCS1-([A-Za-z0-9_-]+)/);if(!m)return null;try{let b=m[1].replace(/-/g,'+').replace(/_/g,'/');while(b.length%4)b+='=';const o=JSON.parse(decodeURIComponent(escape(atob(b))));if(typeof o.la!=='number'||typeof o.lo!=='number'||!o.t)return null;o.code='NCS1-'+m[1];o.n=String(o.n||'').slice(0,24);o.r=String(o.r||'').slice(0,60);o.m=String(o.m||'').slice(0,20);return o}catch(e){return null}}
+const spotsLive=()=>(store.get('ng-spots',[])||[]).filter(s=>Date.now()/1000-s.t<SPOTH);
+function spotAdd(o){const L=spotsLive().filter(s=>s.n!==o.n||!o.n);L.unshift({n:o.n,m:o.m,i:o.i||0,la:o.la,lo:o.lo,t:o.t,r:o.r,code:o.code});store.set('ng-spots',L.slice(0,12));return true}
+let LIVEPOS=null;
+function livePos(){return new Promise((ok,no)=>{if(!navigator.geolocation)return no({code:9});navigator.geolocation.getCurrentPosition(p=>{LIVEPOS={la:p.coords.latitude,lo:p.coords.longitude,ac:p.coords.accuracy,t:Date.now()};ok(LIVEPOS)},no,{enableHighAccuracy:true,timeout:20000,maximumAge:15000})})}
+const geoErr=e=>e&&e.code===1?'Location is off for Nick Curates. Turn it on in Settings, then try again.':e&&e.code===9?'This device can’t share its location.':'No GPS fix yet. Step outside or wait a few seconds and try again.';
+async function liveShare(){
+  const nm=liveName();if(!nm){liveNameSheet();return}
+  let p=LIVEPOS&&Date.now()-LIVEPOS.t<120000?LIVEPOS:null;
+  if(!p){toast('Finding you…');try{p=await livePos()}catch(e){toast(geoErr(e));return}}
+  const w=await skiWhere(p.la,p.lo);let r='',m='',i=0;
+  if(w.on){m=w.on.id;i=w.on.i;try{const d=await skiMapData(m);r=nearTxt(skiNear(d.maps[i],w.on.x,w.on.y))}catch(e){}}
+  const o={v:1,n:nm.slice(0,24),m,i,la:+p.la.toFixed(5),lo:+p.lo.toFixed(5),t:Math.round(Date.now()/1000),r},code=sEnc(o);
+  const where=[r,m?mtnName(m):''].filter(Boolean).join(' at ')||'my spot';
+  const txt=`${o.n}’s spot: ${where}, ${new Date().toLocaleTimeString([],{hour:'numeric',minute:'2-digit'})}.\nOpen it in Nick Curates › Live Maps, or here: https://nickcurates.com/#spot-${code}`;
+  track('live-share',1);
+  if(navigator.share){try{await navigator.share({title:'My spot',text:txt});return}catch(e){if(e&&e.name==='AbortError')return}}
+  try{await navigator.clipboard.writeText(txt);toast('Spot copied. Paste it to a friend.')}catch(e){toast('Copy didn’t work here.')}
+}
+function liveNameSheet(){document.querySelectorAll('.livesheet').forEach(x=>x.remove());const s=document.createElement('div');s.className='runsheet livesheet';
+  s.innerHTML=`<b>Share my spot</b><label for="lname" class="small">Your first name, so friends know it’s you</label><input id="lname" maxlength="24" autocomplete="given-name"><div class="btns"><button class="btn sm" data-lnamego>Share</button><button class="qreset" data-lsclose>Cancel</button></div>`;
+  (document.querySelector('.liftov')||document.body).appendChild(s);setTimeout(()=>s.querySelector('input').focus(),50)}
+function liveGateSheet(o){o.querySelectorAll('.livesheet').forEach(x=>x.remove());const s=document.createElement('div');s.className='runsheet livesheet';
+  s.innerHTML=`<b>See yourself on the map</b><p class="small" style="margin:0">Live Maps puts a blue dot on every painted map and lets you send your spot to friends. It’s part of Everything.</p>${native()?planPicker('all'):'<p class="small" style="margin:0">Live Maps comes to the Nick Curates app for iPhone and iPad with its next update.</p><a class="btn sm" href="https://apps.apple.com/app/id6842746401" target="_blank" rel="noopener">Get the app</a>'}<button class="qreset" data-lsclose>Close</button>`;
+  o.appendChild(s)}
+function liveAttach(o,id,m,i,opt,setZ){
+  const wrap=o.querySelector('.skiwrap'),sc=o.querySelector('.liftsc'),W=m.w,H=m.h,g=m.geo;if(!g||!wrap)return;
+  const pct=(x,y)=>`left:${(x/W*100).toFixed(3)}%;top:${(y/H*100).toFixed(3)}%`;
+  const center=(x,y,zz)=>{if(setZ&&zz)setZ(zz);requestAnimationFrame(()=>{sc.scrollLeft=x/W*wrap.offsetWidth-sc.clientWidth/2;sc.scrollTop=y/H*wrap.offsetHeight-sc.clientHeight/2})};
+  spotsLive().filter(s=>s.m===id).forEach(s=>{const [x,y]=llPx(g,s.la,s.lo);if(x<0||y<0||x>W||y>H)return;const d=document.createElement('div');d.className='skipin';d.style.cssText=pct(x,y);d.innerHTML=`<i>${esc((s.n||'?')[0].toUpperCase())}</i><span>${esc(s.n||'Friend')} · ${ago(s.t)}</span>`;wrap.appendChild(d)});
+  if(opt.spot){const [x,y]=llPx(g,opt.spot.la,opt.spot.lo);setTimeout(()=>center(x,y,3),60)}
+  const acc=document.createElement('div');acc.className='skiacc';acc.hidden=true;const me=document.createElement('div');me.className='skime';me.hidden=true;wrap.append(acc,me);
+  const pill=document.createElement('div');pill.className='livepill';pill.hidden=true;o.appendChild(pill);
+  const btn=o.querySelector('[data-lme]');let wid=null,first=true,last=null;
+  const stop=()=>{if(wid!=null&&navigator.geolocation)navigator.geolocation.clearWatch(wid);wid=null;btn&&btn.classList.remove('on')};o._liveStop=stop;
+  const say=h=>{pill.innerHTML=h;pill.hidden=false};
+  const place=p=>{const la=p.coords.latitude,lo=p.coords.longitude,ac=Math.max(4,p.coords.accuracy||20);LIVEPOS={la,lo,ac,t:Date.now()};
+    const [x,y]=llPx(g,la,lo);last=[x,y];
+    if(x<0||y<0||x>W||y>H){me.hidden=acc.hidden=true;skiGeo().then(G=>{const v=G[id],mi=v?miles(la,lo,v.c[0],v.c[1]):0;say(`<span>You’re ${mi<10?mi.toFixed(1):Math.round(mi)} miles from ${esc(mtnName(id)||'this mountain')}. Your dot shows up once you’re on the map.</span><button class="btn sm" data-lshare>Share my spot</button>`)});return}
+    me.hidden=acc.hidden=false;me.style.cssText=pct(x,y);acc.style.cssText=pct(x,y)+`;width:${Math.min(60,2*ac/W*100).toFixed(3)}%`;
+    const nt=nearTxt(skiNear(m,x,y));
+    say(`<span><i class="ldot"></i>${esc(nt||'You’re here')}<em>within ${Math.round(ac)} m</em></span><button class="btn ghost sm" data-lctr>Center</button><button class="btn sm" data-lshare>Share my spot</button>`);
+    if(first){first=false;center(x,y,3)}};
+  const start=()=>{if(!liveOk()){liveGateSheet(o);return}if(wid!=null){stop();me.hidden=acc.hidden=pill.hidden=true;return}
+    if(!navigator.geolocation){say(`<span>${geoErr({code:9})}</span>`);return}
+    btn&&btn.classList.add('on');first=true;say('<span><i class="ldot"></i>Finding you…</span>');
+    wid=navigator.geolocation.watchPosition(place,e=>{if(e.code===1)stop();say(`<span>${esc(geoErr(e))}</span>`)},{enableHighAccuracy:true,maximumAge:5000,timeout:30000});track('live-dot-'+id,1)};
+  o.addEventListener('click',e=>{if(e.target.closest('[data-lme]')){start();return}if(e.target.closest('[data-lctr]')&&last){center(last[0],last[1]);return}});
+  if(opt.live&&liveOk())setTimeout(start,80);
+}
+function liveGate(){return `<div class="panel livegate"><h3 style="margin:0 0 6px">Part of Everything</h3><ul class="small" style="margin:0 0 14px;padding-left:18px"><li>Your blue dot on the painted map at 17 Colorado mountains</li><li>Which run or lift you’re on, even with no cell signal</li><li>Send your spot to friends and see theirs on the map</li></ul>${native()?planPicker('all'):'<p class="small muted" style="margin:0 0 10px">Live Maps is in the Nick Curates app for iPhone and iPad.</p><a class="btn sm" href="https://apps.apple.com/app/id6842746401" target="_blank" rel="noopener">Get the app</a>'}</div>`}
+function spotsPanel(){const sp=spotsLive();
+  return `<div class="panel" style="margin-top:16px"><h3 style="margin:0 0 6px">Friends on the mountain</h3>${sp.length?`<div class="spots">${sp.map((s,k)=>`<div class="spot"><i>${esc((s.n||'?')[0].toUpperCase())}</i><span><b>${esc(s.n||'A friend')}</b><em>${esc([s.r,mtnName(s.m)].filter(Boolean).join(' at ')||'Off the painted maps')} · ${ago(s.t)}</em></span><button class="btn sm" data-lspot="${k}">Show</button><button class="qreset" data-lspotdel="${k}">Remove</button></div>`).join('')}</div>`:'<p class="muted" style="margin:0 0 12px">When a friend sends you their spot, paste it here and they show up on the map.</p>'}
+  <label for="lspotin" class="small">Paste a friend’s spot</label><div class="srow"><input id="lspotin" placeholder="Link or code" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="btn sm" data-lspotadd>Add</button></div></div>`}
+function liveView(){
+  const items=(MX.ski&&MX.ski.items)||[],ok=liveOk();
+  const mts=[...SKP].map(id=>items.find(x=>x.id===id)).filter(Boolean).sort((a,b)=>ABC(a.name,b.name));
+  return `<section class="band"><div class="wrap" style="max-width:960px"><div class="crumb"><a href="#home">Guide</a> / Live Maps</div>
+  <img class="hero-ph" src="img/film/live-wide.jpg" alt="A groomed ski run through the trees above the clouds" decoding="async">
+  <h1>Live Maps</h1><p class="lede">See yourself on the painted trail map at 17 Colorado mountains, then send your spot to friends so you can meet up.</p>
+  ${ok?`<div class="panel"><h3 style="margin:0 0 6px">Where am I?</h3><p class="muted" style="margin:0 0 12px">Finds your mountain and opens its map with your blue dot. GPS works on the lift even with no cell signal.</p><div class="btns"><button class="btn" data-lfind>Show me on the map</button><button class="btn ghost" data-lshare>Share my spot</button></div><p id="livemsg" class="small muted" style="margin:10px 0 0" hidden></p></div>`:liveGate()}
+  ${spotsPanel()}
+  <h2 class="regh">Open a mountain</h2><div class="chips">${mts.map(x=>`<button class="chip" data-lopen="${x.id}">${esc(x.name)}</button>`).join('')}</div>
+  <p class="small muted" style="margin-top:22px">Your location stays on your phone. It only leaves when you tap Share, and only goes to the people you send it to. Friends’ spots fade after 4 hours.</p>
+  </div></section>`}
+function spotView(code){
+  const o=sDec(code),crumb=`<div class="crumb"><a href="#home">Guide</a> / <a href="#live">Live Maps</a> / A friend’s spot</div>`;
+  if(!o)return `<section class="band"><div class="wrap" style="max-width:860px">${crumb}<h1>That spot didn’t open</h1><p class="lede">Ask your friend to send it again.</p></div></section>`;
+  const fresh=Date.now()/1000-o.t<SPOTH;if(fresh)spotAdd(o);
+  return `<section class="band"><div class="wrap" style="max-width:860px">${crumb}<h1>${esc(o.n||'A friend')}’s spot</h1>
+  <p class="lede">${esc([o.r,o.m?mtnName(o.m):''].filter(Boolean).join(' at ')||'Somewhere in Colorado')}, sent ${ago(o.t)}.</p>
+  ${fresh?'':'<p class="wsample">This spot is more than 4 hours old, so they’ve likely moved on.</p>'}
+  ${o.m&&SKP.has(o.m)?`<div class="btns"><button class="btn" data-lspotcode="${esc(o.code)}">Open on the map</button><a class="btn ghost" href="#live">Live Maps</a></div>`:''}
+  ${liveOk()?'':`<div class="panel" style="margin-top:22px"><h3 style="margin:0 0 6px">Send yours back</h3><p class="muted" style="margin:0 0 12px">Live Maps puts you on the painted map at 17 Colorado mountains and lets you share your spot. It’s part of Everything in the Nick Curates app.</p>${native()?planPicker('all'):'<a class="btn sm" href="https://apps.apple.com/app/id6842746401" target="_blank" rel="noopener">Get the app</a>'}</div>`}
+  </div></section>`}
+async function liveOpen(id,opt){let d;try{d=await skiMapData(id)}catch(e){toast('That map didn’t load. Try again.');return}
+  let i=0;const p=opt.spot||LIVEPOS;if(p){d.maps.forEach((m,k)=>{const [x,y]=llPx(m.geo,p.la,p.lo);if(x>=0&&y>=0&&x<=m.w&&y<=m.h)i=k})}
+  skiViewer(id,d.maps[i],i,[],opt);track('live-open-'+id,1)}
+function liveTile(){return `<a class="qtile" href="#live" style="--c:#2f6fae"><img src="img/film/live.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">${spotsLive().length?spotsLive().length+' friends out':'New'}</span><b>Live Maps</b></a>`}
+function homeGrid(cs,tile,tools){
+  const T=cs.map(c=>[c.t,tile(c)]);
+  tools.split('</a>').filter(Boolean).forEach(h=>T.push([(h.match(/<b>([^<]*)<\/b>/)||['',''])[1].replace(/&amp;/g,'&'),h+'</a>']));
+  const wt=wineTile();if(wt)T.push(['Wine',wt]);T.push(['Live Maps',liveTile()]);
+  return T.sort((a,b)=>ABC(a[0],b[0])).map(x=>x[1]).join('')}
+document.addEventListener('click',async e=>{const t=e.target;if(!t.closest)return;
+  if(t.closest('[data-lsclose]')){t.closest('.livesheet').remove();return}
+  if(t.closest('[data-lnamego]')){const v=((document.getElementById('lname')||{}).value||'').trim();if(!v){toast('Add your first name');return}store.set('ng-name',v);t.closest('.livesheet').remove();liveShare();return}
+  if(t.closest('[data-lshare]')){if(!liveOk()){const o=document.querySelector('.liftov');o?liveGateSheet(o):(location.hash='#live');return}liveShare();return}
+  if(t.closest('[data-lfind]')){const msg=document.getElementById('livemsg'),say=s=>{if(msg){msg.textContent=s;msg.hidden=false}};say('Finding you…');
+    let p;try{p=await livePos()}catch(err){say(geoErr(err));return}
+    const w=await skiWhere(p.la,p.lo);if(w.on){say('');msg&&(msg.hidden=true);liveOpen(w.on.id,{live:true});return}
+    say(w.near?`You’re not on a painted mountain right now. Closest is ${mtnName(w.near.id)||w.near.n}, ${w.near.mi<10?w.near.mi.toFixed(1):Math.round(w.near.mi)} miles away.`:'You’re not on a painted mountain right now.');return}
+  const lo=t.closest('[data-lopen]');if(lo){if(!liveOk()&&!unlocked){location.hash='#lift-'+lo.dataset.lopen;return}liveOpen(lo.dataset.lopen,{live:liveOk()});return}
+  const ls=t.closest('[data-lspot]');if(ls){const s=spotsLive()[+ls.dataset.lspot];if(!s)return;if(!s.m||!SKP.has(s.m)){toast('That spot isn’t on a painted mountain');return}liveOpen(s.m,{spot:s});return}
+  const lc=t.closest('[data-lspotcode]');if(lc){const o=sDec(lc.dataset.lspotcode);if(o&&o.m)liveOpen(o.m,{spot:o});return}
+  const ld=t.closest('[data-lspotdel]');if(ld){const L=spotsLive();L.splice(+ld.dataset.lspotdel,1);store.set('ng-spots',L);route();return}
+  if(t.closest('[data-lspotadd]')){const v=(document.getElementById('lspotin')||{}).value||'',o=sDec(v);if(!o){toast('That spot doesn’t look right. Paste the whole message or link.');return}
+    if(Date.now()/1000-o.t>=SPOTH){toast('That spot is more than 4 hours old');return}spotAdd(o);track('live-friend',1);toast('Added '+(o.n||'your friend'));route();return}
+  const ws=t.closest('[data-watset]');if(ws){store.set('ng-wine-at',ws.dataset.watset);location.hash=wDone()?'#wine-quiz':'#wine';if(location.hash==='#wine-quiz')route();return}
+});
+/* ===== Wine: exactly 10, closest to your palate first; restaurant mode ===== */
+/* Red means red: a color answer limits results to that color (a red sparkling like Lambrusco counts as red) */
+const wColOk=(w,P)=>!P.allow||P.allow.has(w.c)||(P.rsp&&w.rsp);
+const WCOLTXT={red:'Reds only, as you asked.',white:'Whites only, as you asked.',both:'Reds and whites, as you asked.',bubrose:'Bubbles and rosé, as you asked.'};
+const wAtN=id=>wList().filter(w=>(w.at||[]).includes(id)).length;
+const wAtRests=()=>(WN.rest||[]).filter(r=>wAtN(r.id)>=6);
+function wAt(){const a=store.get('ng-wine-at','');return a&&wAtRests().some(r=>r.id===a)?a:''}
+function wOnTag(w){const a=wAt();if(!a||!(w.at||[]).includes(a))return '';const r=(WN.rest||[]).find(x=>x.id===a);return `<span class="won">On the list at ${esc(r?r.n:'this restaurant')}</span>`}
+function wAtPick(){const R=wAtRests();if(!R.length)return '';const a=wAt();
+  return `<label class="watp"><span>Out to dinner?</span><select data-wat aria-label="Restaurant you’re at"><option value="">Not out tonight</option>${R.map(r=>`<option value="${r.id}"${r.id===a?' selected':''}>I’m at ${esc(r.n)}</option>`).join('')}</select></label>`}
+function wTop(P,at){
+  const L=wList().filter(w=>wColOk(w,P)),on=at?L.filter(w=>(w.at||[]).includes(at)):[],src=on.length?on:L;/* at a restaurant: its list first, then the library */
+  const Ld=wLadder(src===L?P:{...P,only:src}),R=[],used=new Set();
+  WSTEP.forEach(([k])=>(Ld[k]||[]).forEach(w=>{if(!used.has(w.id)){used.add(w.id);R.push({w,k})}}));
+  const lo=P.lo||1,hi=P.budget,ce=P.ceil;
+  const fill=(pool,a,b)=>pool.filter(w=>!used.has(w.id)&&(P.fav||{})[w.id]!==-1&&w.p>=a&&w.p<=b).map(w=>[wScore(w,P),w]).sort((a,b)=>b[0]-a[0]).forEach(([s,w])=>{if(R.length<10){used.add(w.id);R.push({w,k:w.p>hi?'splurge':w.oc.includes('d')?'dinner':'tonight'})}});
+  if(R.length<10&&src!==L){fill(src,lo,ce);fill(src,Math.max(1,lo-1),Math.min(6,ce+1))}if(R.length<10)fill(L,lo,hi);if(R.length<10)fill(L,lo,ce);if(R.length<10)fill(L,Math.max(1,lo-1),ce);
+  if(R.length<10)L.filter(w=>!used.has(w.id)&&(P.fav||{})[w.id]!==-1).map(w=>[wScore(w,P)-Math.max(0,w.p-P.budget),w]).sort((a,b)=>b[0]-a[0]).forEach(([s,w])=>{if(R.length<10){used.add(w.id);R.push({w,k:w.flag?'splurge':'grow'})}});
+  const onl=new Set(on.map(w=>w.id));
+  return R.map(r=>({...r,s:wScore(r.w,P)+(onl.has(r.w.id)?50:0)})).sort((a,b)=>b.s-a.s).slice(0,10)}/* on the list first */
+function wineResults(){
+  const P=wProf(),at=wAt(),R=wTop(P,at),r=at&&(WN.rest||[]).find(x=>x.id===at);let n=0;
+  return `<section class="band"><div class="wrap">${wHead('','Your wines')}
+  <img class="hero-ph" src="img/film/wine-wide.jpg" alt="Friends toasting with glasses of red wine" decoding="async">
+  <h1>Your 10 wines</h1><p class="lede">${r?`Picked from the list at ${esc(r.n)}. `:''}Closest to your palate first, from your answers to the ${esc(wQ().t)} quiz. ${WCOLTXT[(wst.a||{}).col]||''}</p>
+  <div class="btns" style="margin:4px 0 8px"><button class="btn ghost sm" data-wagain>Retake</button><button class="btn ghost sm" data-wlvl="">Switch level</button><a class="btn ghost sm" href="#wine-me">Your wine guide</a></div>
+  ${wAtPick()}
+  <div class="wgrid wtop10">${R.map((x,k)=>wCard(x.w,P,x.k,{lock:!wopen&&n++>0,rank:k+1})).join('')}</div>
+  ${wopen?'':wGate('All 10 of your wines')}
+  <div class="panel" style="margin-top:28px"><h3 style="margin:0 0 6px">Ordering out?</h3><p class="muted" style="margin:0 0 12px">See what to order at ${WN.rest.length} of the best wine lists in Denver and Boulder, matched to these answers.</p><div class="btns"><a class="btn ghost sm" href="#wine-rest">Restaurant wine books</a><a class="btn ghost sm" href="#wine-tonight">Tonight</a></div></div>
+  ${wFoot()}</div></section>`;
+}
+function wRestList(r){const n=wAtN(r.id);if(!n)return '';const P=wDone()?wProf():null;
+  const L=wList().filter(w=>(w.at||[]).includes(r.id)).map(w=>[P?wScore(w,P):0,w]).sort((a,b)=>b[0]-a[0]||ABC(a[1].n,b[1].n)).slice(0,4).map(x=>x[1]);
+  return `<div class="panel" style="margin-top:22px"><h3 style="margin:0 0 6px">From their list</h3><p class="muted" style="margin:0 0 12px">${n} bottles from ${esc(r.n)}’s list are in the library${P?', ranked here for you':''}.</p><div class="wgrid">${L.map((w,k)=>wCard(w,P,'',{lock:!wopen&&k>0})).join('')}</div>${wAtRests().some(x=>x.id===r.id)?`<div class="btns" style="margin-top:12px"><button class="btn sm" data-watset="${r.id}">I’m here tonight</button></div>`:''}</div>`}
+document.addEventListener('change',e=>{const s=e.target;if(s&&s.matches&&s.matches('[data-wat]')){store.set('ng-wine-at',s.value);track('wine-at-'+(s.value||'none'),1);route()}});
+function wNickSay(w){const N=WN.nick||{},s=(N.stars||{})[w.id],say=(N.say||{})[w.id],v=(N.vint||{})[w.id];if(!s&&!say)return '';const full=Math.floor(s||0),half=s&&s-full>=.5;
+  return `<p class="wnsay"><b>${N.fav===w.id?'Nick’s favorite':'Nick’s rating'}.</b> ${s?`<span class="st" aria-hidden="true">${'★'.repeat(full)}${half?'½':''}</span> ${s} of 5${v?' for the '+v:''}.`:v?`The ${v}.`:''}${say?` “${esc(say)}”`:''}</p>`}
+function wAsk(w,o){const N=WN.nick||{},v=o&&o.nick&&(N.vint||{})[w.id],t=w.n+(v?' '+v:'');
+  return `<p class="wask"><b>Ask for it.</b> <span>${esc(t)}</span><button class="wcopy" data-wask="${esc(t)}" aria-label="Copy the wine name">Copy</button></p>`}
+document.addEventListener('click',async e=>{const b=e.target.closest&&e.target.closest('[data-wask]');if(!b)return;try{await navigator.clipboard.writeText(b.dataset.wask);toast('Copied. Read it to the shop or text it.')}catch(err){toast('Copy didn’t work here. Press and hold the name to copy it.')}track('wine-ask',1)});
+function wNickWish(P){const N=WN.nick||{},L=(N.wish||[]).map(wById).filter(Boolean);if(!L.length)return '';
+  return `<h2 style="margin:40px 0 6px">On Nick’s wish list</h2><p class="muted" style="margin:0 0 14px">${N.wishv?`Four of the five First Growths from ${N.wishv}, one of Bordeaux’s great vintages.`:'Bottles Nick is still hunting.'}</p><div class="wgrid">${L.map(w=>wCard(w,P,'')).join('')}</div>`}
+/* ===== Grape guide (Nick, Dec 12): every grape in the library explained, with its wines ===== */
+const WGCOL={r:'Reds',w:'Whites',sp:'Sparkling styles'};
+const wGv=k=>wList().filter(w=>(w.gv||[]).includes(k));
+function wineGrapes(){
+  if(!wOk())return wMissing();const G=WN.grapes||{},keys=Object.keys(G);
+  const sec=['r','w','sp'].map(c=>{const ks=keys.filter(k=>G[k][1]===c).sort((a,b)=>ABC(G[a][0],G[b][0]));if(!ks.length)return '';
+    return `<h2 class="regh">${WCOLG(c)}</h2><div class="wgrid wgrapes">${ks.map(k=>`<a class="wcard wgr" href="#wine-grape-${k}"><span class="wstep">${wGv(k).length} wine${wGv(k).length===1?'':'s'}</span><h3>${esc(G[k][0])}</h3><p class="small">${esc(G[k][2])}</p></a>`).join('')}</div>`}).join('');
+  return `<section class="band"><div class="wrap">${wHead('','Grape guide')}<h1>Grape guide</h1><p class="lede">${keys.length} grapes and styles in the library, from Cabernet to Xinomavro. Tap one to learn what it tastes like, where it grows and which wines to try.</p>${sec}${wFoot()}</div></section>`}
+const WCOLG=c=>WGCOL[c]||'Other';
+function wineGrape(k){
+  if(!wOk())return wMissing();const G=(WN.grapes||{})[k];if(!G)return wineGrapes();const P=wDone()?wProf():null;
+  const L=wGv(k).map(w=>[P?wScore(w,P):-w.p,w]).sort((a,b)=>b[0]-a[0]||ABC(a[1].n,b[1].n)).map(x=>x[1]);
+  return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / <a href="#wine">Wine</a> / <a href="#wine-grapes">Grape guide</a></div>
+  <h1>${esc(G[0])}</h1><p class="lede">${esc(G[2])}</p><p class="muted" style="margin:-4px 0 18px"><b>Where it grows.</b> ${esc(G[3])}</p>
+  <p class="small muted" style="margin:0 0 12px">${L.length} wine${L.length===1?'':'s'}${P?', closest to your palate first':', from everyday to splurge'}.</p>
+  <div class="wgrid">${L.map((w,i)=>wCard(w,P,'',{lock:!wopen&&i>2})).join('')}</div>${!wopen&&L.length>3?wGate(`${L.length-3} more ${G[0]} wines`):''}${wFoot()}</div></section>`}
+function wGrapeLinks(w){const G=WN.grapes||{};const ks=(w.gv||[]).filter(k=>G[k]);if(!ks.length)return '';return `<div><h4>The grape</h4><p>${ks.map(k=>`<a href="#wine-grape-${k}">${esc(G[k][0])}</a>`).join(', ')}. ${esc(G[ks[0]][2])}</p></div>`}
+function wPoured(w){const R=(w.at||[]).map(id=>(WN.rest||[]).find(r=>r.id===id)).filter(Boolean);if(!R.length)return '';return `<div><h4>On the list at</h4><p>${R.map(r=>`<a href="#wine-rest-${r.id}">${esc(r.n)}</a>`).join(', ')}. ${esc(WN.listsasof||'')}. Lists change often.</p></div>`}
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='wgr')wAllRender()});
+
 function route(){
-  if(!G||!M)return;
+  if(!G||!M)return;wopen=!!store.get('ng-wine',false);
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
-  const h=(location.hash||'#home').slice(1);
-  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift')||h==='mylog';
+  let h=(location.hash||'#home').slice(1);let sq='';if(h.startsWith('search')){sq=decodeURIComponent((h.split('?q=')[1]||'').replace(/\+/g,' '));h='search'}
+  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift')||h==='mylog'||h.startsWith('golf-card')||h.startsWith('wine');
   document.querySelectorAll('#nav>a,.hsave,.hfm').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
   document.querySelectorAll('.ddmenu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec));
   const db=document.getElementById('ddbtn');if(db)db.classList.toggle('on',exp);
@@ -1222,7 +2003,7 @@ function route(){
   document.getElementById('dd')?.classList.remove('open');document.getElementById('ddbtn')?.setAttribute('aria-expanded','false');updCnt();
   if(h.startsWith('p-')){app.innerHTML=profile(h.slice(2));advPanel(h.slice(2))}
   else if(SEC[h]){app.innerHTML=section(h);renderList(h);$('#q').oninput=()=>renderList(h);$('#sorts')?.addEventListener('click',e=>{const b=e.target.closest('[data-sort]');if(!b)return;$('#sorts .on').classList.remove('on');b.classList.add('on');renderList(h)})}
-  else if(h==='living'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><h1>Living in Colorado</h1><p class="lede">Pickleball, golf, running clubs and ski days, plus climate, schools, food, music, shopping and the year’s events for Denver and Boulder.</p>${paywall('Living in Colorado')}</div></section>`}
+  else if(h==='living'&&!unlocked){app.innerHTML=`<section class="band"><div class="wrap" style="max-width:860px"><img class="hero-ph slim" src="img/n/city-park.jpg" alt="Denver skyline from City Park at sunset" decoding="async"><h1>Living in Colorado</h1><p class="lede">Pickleball, golf, running clubs and ski days, plus climate, schools, food, music, shopping and the year’s events for Denver and Boulder.</p>${paywall('Living in Colorado')}</div></section>`}
   else if(h==='living'){app.innerHTML=living();renderLiving();
     $('#city').onclick=e=>{const b=e.target.closest('[data-city]');if(!b)return;$('#city .on').classList.remove('on');b.classList.add('on');renderLiving()};
     $('#ltabs').onclick=e=>{const b=e.target.closest('[data-tab]');if(!b)return;$('#ltabs .on').classList.remove('on');b.classList.add('on');renderLiving()}}
@@ -1233,8 +2014,26 @@ function route(){
     app.querySelectorAll('[data-visit]').forEach(t=>t.oninput=()=>{const v=store.get('ng-visit',{});v[t.dataset.visit]=t.value;store.set('ng-visit',v)});
     $('#copyList').onclick=async()=>{const v=store.get('ng-visit',{});const txt=`My Colorado shortlist\n${saved.map(i=>'• '+P(i).name).join('\n')||'(none yet)'}\n\nPlaces to revisit: ${v.revisit||''}\nQuestions to bring: ${v.questions||''}\nHomes to compare: ${v.homes||''}`;
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
+  else if(h==='get-app'&&window.Capacitor?.isNativePlatform?.()){location.replace('#home');return}
   else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Nick Curates app</h1><p class="lede">The full guide lives in the app: all 79 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Now on the App Store.</strong> Search Nick Curates on the App Store, or tap below.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="https://apps.apple.com/app/id6842746401">Open the App Store</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
+  else if(h==='golf-card'){gMeasureStop();app.innerHTML=golfPicker()}
+  else if(h.startsWith('golf-card-')){app.innerHTML=golfCardView(h.slice(10))}
+  else if(h==='search'){app.innerHTML=searchView(sq);const i=document.getElementById('sq');if(i&&!sq)setTimeout(()=>i.focus(),50)}
+  else if(h==='wine'){app.innerHTML=wineHub()}
+  else if(h==='wine-quiz'){app.innerHTML=wineQuizView()}
+  else if(h.startsWith('wine-tonight')){app.innerHTML=wineTonight(h.slice(13))}
+  else if(h==='wine-rest'){app.innerHTML=wineRestList()}
+  else if(h.startsWith('wine-rest-')){app.innerHTML=wineRest(h.slice(10))}
+  else if(h==='wine-nick'){app.innerHTML=wineNick()}
+  else if(h==='wine-all'){app.innerHTML=wineAll();wAllRender()}
+  else if(h==='wine-grapes'){app.innerHTML=wineGrapes()}
+  else if(h.startsWith('wine-grape-')){app.innerHTML=wineGrape(h.slice(11))}
+  else if(h==='wine-me'||h.startsWith('wine-friend=')){app.innerHTML=wineMe(h.startsWith('wine-friend=')?decodeURIComponent(h.slice(12)):'')}
+  else if(h==='wine-somm'){app.innerHTML=wineSomm()}
+  else if(h.startsWith('wine-w-')){app.innerHTML=wineOne(h.slice(7))}
+  else if(h==='live'){app.innerHTML=liveView()}
+  else if(h.startsWith('spot-')){app.innerHTML=spotView(h.slice(5))}
   else if(h==='explore'){app.innerHTML=exploreView();bindDeck()}
   else if(h==='match'){app.innerHTML=matchHub()}
   else if(h.startsWith('match-')){app.innerHTML=matchView(h.slice(6))}
@@ -1246,7 +2045,7 @@ function route(){
   else if(h==='advisor')app.innerHTML=advisor();
   else {app.innerHTML=home();bindDeck()}
   if(!h.startsWith('p-')||!window._keepScroll)window.scrollTo(0,0);
-  track('/'+h);
+  track('/'+(h.startsWith('spot-')?'spot':h));
 }
 
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&document.activeElement?.id==='dial'){e.preventDefault();doSpin();return}if(e.key==='Escape'){const mp=document.getElementById('mpanel');if(mp&&!mp.hidden){mp.hidden=true;document.getElementById('mbtn')?.focus();return}const dd=document.getElementById('dd');if(dd?.classList.contains('open')){dd.classList.remove('open');document.getElementById('ddbtn').setAttribute('aria-expanded','false');document.getElementById('ddbtn').focus()}}});
@@ -1317,12 +2116,14 @@ async function boot(){
     try{CN=await get('data/concerts.json')}catch(e){}
     try{DN=await get('data/dining.json')}catch(e){}
     try{LC=await get('data/local.json')}catch(e){}
+    try{WN=await get('data/wine.json')}catch(e){}
     try{ST=await get('data/stats.json')}catch(e){}
     try{CFG=await get('data/settings.json')}catch(e){}
     loadAnalytics();
   }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}
   $('#stamp').textContent='Market data updated '+nice(M.updated);
   try{if(window.GuideStore&&!unlocked){const own=await window.GuideStore.owned();if(own){unlocked=true;store.set('ng-unlocked',true)}}}catch(e){}
+  try{if(window.Store){const en=await window.Store.ents();if(en.guide){unlocked=true;store.set('ng-unlocked',true)}if(en.wine){wopen=true;store.set('ng-wine',true)}if(en.all)store.set('ng-all',true)}}catch(e){}
   if(native()){const st=$('#stamp');if(st){const l=document.createElement('a');l.href='#settings';l.textContent='App settings';l.style.marginLeft='12px';st.appendChild(document.createTextNode(' · '));st.appendChild(l)}}
   route();
   try{
