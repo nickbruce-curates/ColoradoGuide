@@ -1,0 +1,414 @@
+{
+"version": "2026-12-13b",
+"updated": "2026-12-13",
+"note": "Reserve, Call and Website details for match results. Verified from Michelin Guide pages and official venue sites.",
+"eat": {
+"tavernetta": {
+"res": "https://www.opentable.com/r/tavernetta-denver",
+"tel": "(720) 605-1889",
+"web": "https://www.tavernettadenver.com/"
+},
+"e-safta": {
+"res": "https://resy.com/cities/den/safta",
+"tel": "(720) 408-2444",
+"web": "https://www.eatwithsafta.com/"
+},
+"e-element47": {
+"res": "https://resy.com/cities/ase/element-47",
+"tel": "(970) 920-6330",
+"web": "https://www.thelittlenell.com/dine/element-47"
+},
+"prospect": {
+"res": "https://resy.com/cities/ase/prospect",
+"tel": "(970) 429-7610",
+"web": "https://auberge.com/hotel-jerome/dine/prospect/"
+},
+"e-thewolfstailor": {
+"res": "https://www.opentable.com/r/the-wolfs-tailor-denver",
+"tel": "(720) 456-6705",
+"web": "https://www.thewolfstailor.com/"
+},
+"e-brut": {
+"res": "https://www.opentable.com/r/bruto-denver",
+"tel": "(720) 325-2195",
+"web": "https://www.brutodenver.com/"
+},
+"e-kizaki": {
+"res": "https://www.opentable.com/r/kizaki-denver",
+"tel": "(720) 512-2753",
+"web": "https://kizakiden.com/"
+},
+"mezcaleria-alma": {
+"res": "https://www.opentable.com/r/mezcaleria-alma-denver",
+"tel": "(303) 484-1471",
+"web": "https://www.mezcaleriaalma.com/"
+},
+"alma-fonda-fina": {
+"res": "https://www.opentable.com/r/alma-fonda-fina-denver",
+"tel": "(303) 455-9463",
+"web": "https://www.almalohidenver.com/"
+},
+"bosq": {
+"res": "https://www.opentable.com/r/bosq-aspen",
+"tel": "(970) 710-7299",
+"web": "https://www.bosqaspen.com/"
+},
+"beckon": {
+"res": "https://www.opentable.com/r/beckon-denver",
+"tel": "(303) 749-0020",
+"web": "https://beckon-denver.com/"
+},
+"e-margot": {
+"res": "https://www.opentable.com/restaurant/profile/1471303",
+"tel": "(720) 390-8785",
+"web": "https://www.margotdenver.com/"
+},
+"e-pigandtiger": {
+"res": "https://resy.com/cities/denver-co/venues/pig-and-tiger",
+"tel": "(720) 696-7979",
+"web": "https://pigandtiger.com/"
+},
+"glo-noodle-house": {
+"res": "https://www.exploretock.com/glo",
+"tel": "(303) 993-4180",
+"web": "https://glonoodlehouse.com/"
+},
+"makfam": {
+"res": "https://resy.com/cities/denver-co/venues/makfam-baker",
+"tel": "(720) 982-5011",
+"web": "https://www.makfam.com/"
+},
+"mister-oso": {
+"res": "https://www.opentable.com/r/mister-oso-rino-denver",
+"tel": "(720) 677-6454",
+"web": "https://www.misterosodenver.com"
+},
+"cozobi-fonda-fina": {
+"res": "https://www.opentable.com/r/cozobi-fonda-fina-boulder",
+"tel": "(303) 953-2196",
+"web": "https://www.cozobifondafina.com/"
+},
+"e-rougarou": {
+"res": "https://www.opentable.com/r/rougarou-denver",
+"web": "https://www.lerougarou.com/"
+},
+"e-annette": {
+"res": "https://www.opentable.com/r/annette-aurora",
+"tel": "(720) 710-9975",
+"web": "https://www.annettescratchtotable.com/"
+},
+"ashkara": {
+"res": "https://www.opentable.com/r/ashkara-denver",
+"tel": "(303) 537-4407",
+"web": "https://www.ashkaradenver.com/"
+},
+"basta": {
+"res": "https://www.opentable.com/r/basta",
+"tel": "(303) 997-8775",
+"web": "https://www.bastaboulder.com/"
+},
+"wildflower": {
+"res": "https://www.opentable.com/r/wildflower-denver",
+"tel": "(720) 372-7999",
+"web": "https://www.wildflower-lohi.com/"
+},
+"restaurant-olivia": {
+"res": "https://www.exploretock.com/restaurantolivia",
+"tel": "(303) 999-0395",
+"web": "https://www.oliviadenver.com/"
+},
+"mawas-kitchen": {
+"res": "https://resy.com/cities/ase/mawas-kitchen",
+"tel": "(970) 710-7096",
+"web": "https://www.mawaskitchen.com/"
+},
+"e-sweetbasil": {
+"res": "https://www.opentable.com/r/sweet-basil-vail",
+"tel": "(970) 476-0125",
+"web": "https://www.sweetbasilvail.com/"
+},
+"mirabelle": {
+"res": "https://www.opentable.com/r/mirabelle-restaurant-beaver-creek",
+"tel": "(970) 949-7728",
+"web": "https://mirabelle1.com"
+},
+"e-barologrill": {
+"res": "https://www.opentable.com/barolo-grill",
+"tel": "(303) 393-1040",
+"web": "https://www.barologrilldenver.com/"
+},
+"splendido-at-the-chateau": {
+"res": "https://www.opentable.com/r/splendido-at-the-chateau-beaver-creek",
+"tel": "(970) 845-8808",
+"web": "https://splendidorestaurant.com/"
+},
+"heretik": {
+"res": "https://www.opentable.com/r/heretik-denver",
+"tel": "(720) 257-9168",
+"web": "https://www.maisonheretik.com/"
+},
+"e-alteno": {
+"res": "https://www.opentable.com/r/alteno-denver",
+"tel": "(303) 532-4999",
+"web": "https://www.altenorestaurant.com/"
+},
+"brasserie-brixton": {
+"res": "https://resy.com/cities/denver-co/venues/brasserie-brixton",
+"tel": "(303) 593-0951",
+"web": "https://www.brasseriebrixton.com/"
+},
+"bramble-hare": {
+"res": "https://www.opentable.com/bramble-and-hare",
+"tel": "(303) 444-9110",
+"web": "https://brambleandhare.com/"
+},
+"marcos-coal-fired": {
+"res": "https://www.opentable.com/r/marcos-coal-fired-denver",
+"tel": "(303) 296-7000",
+"web": "https://www.marcoscfp.com/"
+},
+"dear-emilia": {
+"res": "https://www.exploretock.com/dear-emilia-denver",
+"tel": "(720) 531-5910",
+"web": "https://www.emiliadenver.com/"
+},
+"kawa-ni": {
+"res": "https://www.opentable.com/r/kawa-ni-denver",
+"tel": "(720) 712-3371",
+"web": "https://kawanidenver.com/"
+},
+"e-oakatfourteenth": {
+"res": "https://www.opentable.com/oak-at-fourteenth",
+"tel": "(303) 444-3622",
+"web": "https://www.oakatfourteenth.com/"
+},
+"the-penrose-room": {
+"tel": "(855) 421-4301",
+"web": "https://www.broadmoor.com/dining/the-penrose-room"
+},
+"rootstalk": {
+"res": "https://www.opentable.com/r/rootstalk-breckenridge",
+"tel": "(970) 453-9124",
+"web": "https://www.rootstalkbreck.com/"
+},
+"four-by-brother-luck": {
+"res": "https://www.opentable.com/r/four-by-brother-luck-colorado-springs",
+"tel": "(719) 434-2741",
+"web": "https://www.fourbybrotherluck.com/"
+},
+"ukiyo": {
+"res": "https://www.opentable.com/r/ukiyo-denver",
+"tel": "(720) 949-1345",
+"web": "https://ukiyoomakase.com/"
+},
+"e-heykiddo": {
+"res": "https://www.opentable.com/restref/client/?restref=1278880",
+"tel": "(720) 650-4658",
+"web": "https://www.hk-oy.com/"
+},
+"e-blackbelly": {
+"res": "https://www.exploretock.com/blackbellymarket",
+"tel": "(303) 247-1000",
+"web": "https://www.blackbelly.com"
+},
+"casa-juani": {
+"res": "https://www.opentable.com/r/casa-juani-boulder",
+"tel": "(303) 484-1880",
+"web": "https://www.casajuaniboulder.com/"
+},
+"radicato": {
+"res": "https://www.opentable.com/r/radicato-breckenridge",
+"tel": "(970) 453-0989",
+"web": "https://www.radicatobreck.com/"
+},
+"santo": {
+"res": "https://www.exploretock.com/santoboulder",
+"tel": "(303) 442-6100",
+"web": "https://www.santoboulder.com/"
+},
+"madeline": {
+"res": "https://resy.com/cities/denver-co/venues/madeline",
+"tel": "(720) 866-9919",
+"web": "https://www.restaurantmadeline.com/"
+},
+"temaki-den": {
+"tel": "(303) 200-0530",
+"web": "https://www.temakiden.com/"
+},
+"smok": {
+"tel": "(720) 452-2487",
+"web": "https://www.denversmok.com/"
+},
+"e-mercantilediningprovisio": {
+"tel": "(720) 460-3733",
+"web": "https://www.mercantiledenver.com/"
+},
+"e-frascafoodandwine": {
+"tel": "(303) 442-6966",
+"web": "https://www.frascafoodandwine.com/"
+},
+"milpero": {
+"web": "https://milperodenver.com/"
+},
+"the-ginger-pig": {
+"tel": "(720) 324-8416",
+"web": "https://www.gingerpig.com/"
+},
+"hopalley": {
+"tel": "(720) 379-8340",
+"web": "https://hopalleydenver.com/"
+},
+"la-diabla-pozole-y-mezcal": {
+"tel": "(720) 827-4158",
+"web": "https://www.ladiabladenver.com/"
+},
+"florence-supper-club": {
+"tel": "(303) 483-7684",
+"web": "https://www.florencesupperclub.com/"
+},
+"the-national": {
+"tel": "(970) 239-6151",
+"web": "https://www.nationaltelluride.com/"
+},
+"a5-steakhouse": {
+"tel": "(303) 623-0534",
+"web": "https://www.a5denver.com/"
+},
+"zoe-ma-ma": {
+"tel": "(303) 545-6262",
+"web": "https://zoemama.com/"
+},
+"dio-mio": {
+"tel": "(303) 562-1965",
+"web": "https://www.diomiopasta.com/"
+},
+"dan-da": {
+"tel": "(720) 476-7183",
+"web": "https://www.dandavn.com/"
+},
+"osakis": {
+"tel": "(970) 476-0977",
+"web": "https://www.osakisvail.com/"
+},
+"e-boulderdushanbeteahouse": {
+"tel": "(303) 442-4993",
+"web": "https://www.boulderteahouse.com/"
+}
+},
+"lounge": {},
+"coffee": {},
+"golf": {
+"g-city-park-golf-course": {
+"res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
+"tel": "(720) 865-3410",
+"web": "https://www.cityofdenvergolf.com/city-park/"
+},
+"g-willis-case-golf-course": {
+"res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
+"tel": "(720) 865-0700",
+"web": "https://www.cityofdenvergolf.com/willis-case/"
+},
+"g-wellshire-golf-course": {
+"res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
+"tel": "(720) 865-0440",
+"web": "https://www.cityofdenvergolf.com/wellshire-golf-course/"
+},
+"g-overland-park-golf-course": {
+"res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
+"tel": "(720) 865-0430",
+"web": "https://www.cityofdenvergolf.com/overland-park/"
+},
+"g-harvard-gulch-golf-course": {
+"res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
+"tel": "(720) 865-0450",
+"web": "https://www.cityofdenvergolf.com/harvard-gulch/"
+},
+"g-kennedy-golf-course": {
+"res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
+"tel": "(720) 865-0720",
+"web": "https://www.cityofdenvergolf.com/kennedy-golf-course/"
+},
+"g-evergreen-golf-course": {
+"res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
+"tel": "(720) 865-3430",
+"web": "https://www.cityofdenvergolf.com/evergreen-golf-course/"
+},
+"g-fossil-trace-golf-club": {
+"res": "https://fossiltrace.cps.golf/",
+"tel": "(303) 277-8750",
+"web": "https://www.fossiltrace.com/"
+},
+"g-raccoon-creek-golf-course": {
+"res": "https://www.raccooncreek.com/tee-times/",
+"tel": "(303) 973-4653",
+"web": "https://www.raccooncreek.com/"
+},
+"g-coal-creek-golf-course": {
+"res": "https://app.membersports.com/tee-times/3663/4714/0",
+"tel": "(303) 666-7888",
+"web": "https://www.coalcreekgolf.com/"
+},
+"g-indian-peaks-golf-course": {
+"res": "https://indianpeaksgolf.com/golf-tee-times/",
+"tel": "(303) 666-4706",
+"web": "https://indianpeaksgolf.com/"
+},
+"g-haymaker-golf-course": {
+"res": "https://www.haymakergolf.com/golf/tee-times",
+"tel": "(970) 870-1846",
+"web": "https://www.haymakergolf.com/"
+},
+"g-commonground-golf-club": {
+"res": "https://app.membersports.com/tee-times/3748/4817/0/0/0",
+"tel": "(303) 340-1520",
+"web": "https://www.commongroundgc.com/"
+},
+"g-arrowhead-golf-club": {
+"res": "https://arrowheadpp.ezlinksgolf.com/",
+"tel": "(303) 973-9614",
+"web": "https://arcisgolf.com/clubs/arrowhead-golf-club/home"
+},
+"g-thorncreek-golf-course": {
+"res": "https://thorncreek.quick18.com/teetimes/searchmatrix",
+"tel": "(303) 450-7055",
+"web": "https://www.thorntonco.gov/community-culture/thorncreek-golf-course"
+},
+"g-murphy-creek-golf-course": {
+"tel": "(303) 739-1560",
+"web": "https://auroragov.org/things_to_do/golf/golf_courses/murphy_creek"
+},
+"g-sunset-golf-course": {
+"res": "https://www.golflongmont.com/",
+"tel": "(303) 651-8466",
+"web": "https://www.golflongmont.com/"
+},
+"g-twin-peaks-golf-course": {
+"res": "https://www.golflongmont.com/",
+"tel": "(303) 651-8401",
+"web": "https://www.golflongmont.com/"
+},
+"g-ute-creek-golf-course": {
+"res": "https://www.golflongmont.com/",
+"tel": "(303) 774-4342",
+"web": "https://www.golflongmont.com/"
+},
+"g-saddle-rock-golf-course": {
+"tel": "(303) 326-8460",
+"web": "https://auroragov.org/things_to_do/golf/golf_courses/saddle_rock"
+},
+"g-dalton-ranch-golf-club": {
+"res": "https://daltonranch.com/pages/book-a-tee-time",
+"tel": "(970) 247-8774",
+"web": "https://daltonranch.com/"
+},
+"g-pole-creek-golf-club": {
+"res": "https://www.polecreekgolf.com/tee-times/book-a-tee-time/",
+"tel": "(970) 887-9195",
+"web": "https://www.polecreekgolf.com/"
+},
+"g-the-club-at-crested-butte": {
+"tel": "(970) 349-8601",
+"web": "https://www.theclubatcrestedbutte.com/"
+}
+}
+}
