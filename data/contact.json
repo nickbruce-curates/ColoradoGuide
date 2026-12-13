@@ -1,5 +1,5 @@
 {
-"version": "2026-12-13v1105",
+"version": "2026-12-13v1120",
 "updated": "2026-12-13",
 "note": "Reserve, Call and Website details for match results. Verified from Michelin Guide pages and official venue sites.",
 "eat": {
@@ -344,10 +344,180 @@
 "res": "https://www.cattivelladenver.com/reservations",
 "tel": "(303) 645-3779",
 "web": "https://www.cattivelladenver.com/"
+},
+"e-olivefinch": {
+"order": "https://www.oliveandfinch.com/order-online/",
+"web": "https://www.oliveandfinch.com/",
+"addr": "1552 E 17th Ave, Denver"
 }
 },
 "lounge": {},
-"coffee": {},
+"coffee": {
+"corvus-coffee-roasters": {
+"order": "https://www.ordercorvus.com/s/order?location=1AVMZTGF4Q25T",
+"tel": "(303) 715-1740",
+"web": "https://corvuscoffee.com/",
+"addr": "1740 S Broadway, Denver"
+},
+"corvus-coffee-roasters-littleton": {
+"order": "https://www.ordercorvus.com/s/order?location=YWM0BJHVPPMH2",
+"tel": "(720) 749-5139",
+"web": "https://corvuscoffee.com/",
+"addr": "5846 S Wadsworth Blvd, Littleton"
+},
+"corvus-coffee-roasters-arvada": {
+"order": "https://www.ordercorvus.com/s/order?location=LBKSNNNJFXE45",
+"tel": "(303) 600-8682",
+"web": "https://corvuscoffee.com/",
+"addr": "9528 W 58th Ave, Arvada"
+},
+"corvus-coffee-roasters-dtc": {
+"order": "https://www.ordercorvus.com/s/order?location=0G0A5MKHXXHQS",
+"tel": "(720) 458-0943",
+"web": "https://corvuscoffee.com/",
+"addr": "4925 S Newport St, Denver"
+},
+"blue-sparrow-coffee": {
+"order": "https://bluesparrowcoffee.square.site/s/order",
+"web": "https://www.bluesparrowcoffee.com/",
+"menu": "https://www.bluesparrowcoffee.com/menu"
+},
+"blue-sparrow-coffee-five-points": {
+"order": "https://bluesparrowcoffee.square.site/s/order",
+"web": "https://www.bluesparrowcoffee.com/",
+"menu": "https://www.bluesparrowcoffee.com/menu"
+},
+"blue-sparrow-coffee-north-capitol-hill": {
+"order": "https://bluesparrowcoffee.square.site/s/order",
+"web": "https://www.bluesparrowcoffee.com/",
+"menu": "https://www.bluesparrowcoffee.com/menu"
+},
+"aviano-coffee": {
+"order": "https://order.online/en/business/~17097339",
+"web": "https://www.avianocoffee.com/denver/"
+},
+"copper-door-coffee-roasters": {
+"web": "https://copperdoorcoffee.com/"
+},
+"copper-door-coffee-roasters-lowry": {
+"web": "https://copperdoorcoffee.com/pages/lowry"
+},
+"copper-door-coffee-roasters-littleton": {
+"web": "https://copperdoorcoffee.com/"
+},
+"queen-city-collective-coffee": {
+"web": "https://www.queencitycollectivecoffee.com/"
+},
+"queen-city-collective-coffee-wheat-ridge": {
+"web": "https://www.queencitycollectivecoffee.com/"
+},
+"huckleberry-roasters-sunnyside": {
+"order": "https://huckleberryroasters.order.tryperdiem.com/order?fulfillmentType=PICKUP",
+"web": "https://www.huckleberryroasters.com/",
+"addr": "4301 Pecos St, Denver"
+},
+"huckleberry-roasters-tennyson": {
+"order": "https://huckleberryroasters.order.tryperdiem.com/order?fulfillmentType=PICKUP",
+"web": "https://www.huckleberryroasters.com/"
+},
+"huckleberry-roasters-dairy-block": {
+"order": "https://huckleberryroasters.order.tryperdiem.com/order?fulfillmentType=PICKUP",
+"web": "https://www.huckleberryroasters.com/"
+},
+"huckleberry-roasters-wheat-ridge": {
+"order": "https://huckleberryroasters.order.tryperdiem.com/order?fulfillmentType=PICKUP",
+"web": "https://www.huckleberryroasters.com/"
+},
+"wash-perk": {
+"tel": "(720) 542-9202",
+"web": "https://www.washperk.com/",
+"addr": "853 E Ohio Ave, Denver"
+},
+"steam-espresso-bar": {
+"web": "https://www.steamespressobar.com/",
+"addr": "1801 S Pearl St, Denver"
+},
+"little-owl-coffee": {
+"web": "https://www.littleowlcoffee.com/"
+},
+"procession-coffee": {
+"tel": "(720) 593-0294",
+"web": "https://www.processioncoffee.com/",
+"addr": "1075 Park Ave W, Suite 110, Denver"
+},
+"coffee-sarap": {
+"order": "https://coffeesarap.app.cornshake.com/order",
+"tel": "(720) 477-0289",
+"web": "https://www.coffeesarap.com/",
+"menu": "https://www.coffeesarap.com/drinks",
+"addr": "3460 Larimer St, Denver"
+},
+"pablo-s-coffee": {
+"web": "https://www.pabloscoffee.com/"
+},
+"thump-coffee": {
+"web": "https://www.thumpcoffee.com/"
+},
+"hudson-hill": {
+"web": "https://www.hudsonhilldenver.com/",
+"menu": "https://www.hudsonhilldenver.com/s/Hudson-Hill-Blue-Menu-9_6.pdf",
+"addr": "619 E 13th Ave, Denver"
+},
+"whittier-caf": {
+"order": "https://whittiercafe.square.site",
+"tel": "(720) 550-7440",
+"web": "https://www.whittiercafe.com/",
+"addr": "1710 E 25th Ave, Denver"
+},
+"caf-miriam": {
+"tel": "(720) 325-9027",
+"web": "https://www.cafemiriam.com/",
+"menu": "https://cafemiriam.com/menu",
+"addr": "2217 E 21st Ave, Denver"
+},
+"honey-hill-cafe": {
+"order": "https://honeyhillcafe.square.site",
+"tel": "(720) 242-6048",
+"web": "https://www.honeyhillcafe.com/",
+"menu": "https://www.honeyhillcafe.com/menu-2",
+"addr": "4628 E 23rd Ave, Denver"
+},
+"sweet-bloom-coffee-roasters": {
+"web": "https://www.sweetbloomcoffee.com/"
+},
+"ozo-coffee": {
+"order": "https://ozo-coffee-company.square.site/",
+"web": "https://www.ozocoffee.com/"
+},
+"trident-booksellers-cafe": {
+"tel": "(303) 443-3133",
+"web": "https://www.tridentcafe.com/",
+"addr": "940 Pearl St, Boulder"
+},
+"boxcar-coffee-roasters": {
+"tel": "(720) 456-7962",
+"web": "https://www.boxcarcoffee.com/",
+"menu": "https://www.boxcarcoffee.com/cafesamplemenus",
+"addr": "1825 B Pearl St, Boulder"
+},
+"quince-coffee-house": {
+"tel": "(720) 408-7247",
+"web": "https://www.quincecoffee.com/",
+"menu": "https://quincecoffee.com/menu",
+"addr": "1447 Quince St, Denver"
+},
+"giovannitti-coffee-roasters": {
+"tel": "(720) 387-8443",
+"web": "https://www.giovannitticoffee.com/",
+"addr": "801 Main St, Unit 110, Louisville"
+},
+"olive-finch": {
+"order": "https://www.oliveandfinch.com/order-online/",
+"web": "https://www.oliveandfinch.com/location/olive-finch-cherry-creek/",
+"menu": "https://www.oliveandfinch.com/location/olive-finch-cherry-creek/",
+"addr": "3390 E 1st Ave, Denver"
+}
+},
 "golf": {
 "g-city-park-golf-course": {
 "res": "https://www.cityofdenvergolf.com/info/book-a-tee-time/",
