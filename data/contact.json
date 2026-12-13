@@ -1,7 +1,7 @@
 {
-"version": "2026-12-13v1120",
+"version": "2026-12-13v1500",
 "updated": "2026-12-13",
-"note": "Reserve, Call and Website details for match results. Verified from Michelin Guide pages and official venue sites.",
+"note": "Reserve, Call, Website, Menu and address details for match results. Verified from Michelin Guide pages and official venue sites.",
 "eat": {
 "tavernetta": {
 "res": "https://www.opentable.com/r/tavernetta-denver",
@@ -351,7 +351,432 @@
 "addr": "1552 E 17th Ave, Denver"
 }
 },
-"lounge": {},
+"lounge": {
+"cruise": {
+"tel": "(303) 628-5400",
+"web": "https://theoxfordhotel.com/eat-drink/the-cruise-room",
+"addr": "1600 17th St, Denver"
+},
+"bezel": {
+"tel": "(303) 835-2159",
+"web": "https://www.bezeldenver.com/",
+"addr": "1550 Court Pl, Denver"
+},
+"cooper": {
+"res": "https://www.exploretock.com/cooperlounge/",
+"tel": "(720) 460-3738",
+"web": "https://cooperlounge.com/",
+"addr": "1701 Wynkoop St, Denver"
+},
+"54thirty": {
+"tel": "(720) 996-1558",
+"web": "https://www.54thirty.com/",
+"addr": "1475 California St, Denver"
+},
+"yachtclub": {
+"web": "https://www.yachtclubbar.com/",
+"addr": "3701 N Williams St, Denver"
+},
+"peach": {
+"res": "https://www.opentable.com/r/peach-crease-club-denver",
+"web": "https://www.peachcreaseclub.com/",
+"addr": "4180 Wynkoop St, Denver"
+},
+"wg": {
+"res": "https://www.opentable.com/single.aspx?rid=251317&restref=251317",
+"tel": "(303) 997-8886",
+"web": "https://www.williamsandgraham.com/",
+"addr": "3160 Tejon St, Denver"
+},
+"roses": {
+"tel": "(720) 573-9155",
+"web": "http://rftrbar.com/",
+"addr": "1801 Blake St, Denver"
+},
+"deathco": {
+"res": "https://www.sevenrooms.com/explore/deathcodenver/reservations/create/search/",
+"tel": "(720) 330-2660",
+"web": "https://www.deathandcompany.com/location/death-and-company-denver/",
+"addr": "1280 25th St, Denver"
+},
+"rougarou": {
+"res": "https://www.opentable.com/r/rougarou-reservations-denver?restref=1460200",
+"web": "https://www.lerougarou.com/",
+"addr": "2844 Welton St, Denver"
+},
+"semiprecious": {
+"web": "https://www.semipreciousdenver.com/",
+"addr": "2839 W 44th Ave, Denver"
+},
+"ladona": {
+"tel": "(303) 778-1294",
+"web": "https://xn--ladoamezcaleria-1qb.com/",
+"addr": "13 E Louisiana Ave, Denver"
+},
+"avantir": {
+"tel": "(720) 269-4778",
+"web": "https://www.avantifandb.com/location/avanti-denver/",
+"addr": "3200 Pecos St, Denver"
+},
+"bitter": {
+"web": "https://www.thebitterbar.com/",
+"addr": "835 Walnut St, Boulder"
+},
+"jungle": {
+"web": "https://junglerumbar.com/",
+"addr": "2018 10th St, Boulder"
+},
+"license": {
+"tel": "(303) 442-4880",
+"web": "https://www.license1boulderado.com/",
+"addr": "2115 13th St, Boulder"
+},
+"rosettar": {
+"res": "https://www.exploretock.com/rosetta-hall-boulder",
+"tel": "(720) 295-8142",
+"web": "https://rosettahall.com/",
+"addr": "1109 Walnut St, Boulder"
+},
+"avantib": {
+"tel": "(720) 343-7757",
+"web": "https://www.avantifandb.com/location/avanti-boulder/",
+"addr": "1401 Pearl St, Boulder"
+},
+"b-gc": {
+"res": "https://www.opentable.com/r/b-and-gc-reservations-denver?restref=1330921",
+"tel": "(720) 925-8598",
+"web": "https://bandgcdenver.com/",
+"addr": "249 Columbine St, Denver"
+},
+"retrograde": {
+"tel": "(720) 994-5210",
+"web": "https://retrogradednvr.com/",
+"addr": "530 E 19th Ave, Denver"
+},
+"agua-bendita": {
+"web": "https://www.consafosdenver.com/agua-bendita",
+"addr": "1949 Market St, Denver"
+},
+"trybal-african-speakeasy": {
+"web": "https://trybalafricanspeakeasy.com/",
+"addr": "1670 Champa St, Denver"
+},
+"emerald-eye": {
+"web": "https://emeraldeyedenver.com/",
+"addr": "1403 Larimer St, Denver"
+},
+"room-for-milly": {
+"res": "https://www.opentable.com/r/room-for-milly-reservations-denver?restref=1076488",
+"tel": "(720) 665-9955",
+"web": "https://www.roomformilly.com/",
+"addr": "1615 Platte St, Denver"
+},
+"lady-jane": {
+"res": "https://www.exploretock.com/lady-jane-denver",
+"web": "https://www.ladyjanedenver.com/",
+"addr": "2021 W 32nd Ave, Denver"
+},
+"forget-me-not": {
+"tel": "(720) 458-5859",
+"web": "https://www.forgetmenotdenver.com/",
+"addr": "227 Clayton St, Denver"
+},
+"the-wild": {
+"res": "https://resy.com/cities/denver-co/venues/the-wild-denver",
+"web": "https://www.thewilddenver.com/",
+"addr": "1660 Wynkoop St, Denver"
+},
+"ay-papi": {
+"addr": "248 Detroit St, Denver"
+},
+"fort-greene": {
+"web": "https://fortgreenebar.com/",
+"addr": "321 E 45th Ave, Denver"
+},
+"ok-yeah": {
+"tel": "(720) 778-2977",
+"web": "https://hk-oy.com/",
+"addr": "4337 Tennyson St, Denver"
+},
+"finns-manor": {
+"web": "http://www.finns-manor.com/",
+"addr": "2927 Larimer St, Denver"
+},
+"the-devils-drink": {
+"res": "https://tables.toasttab.com/restaurants/5b733f05-6063-4a7d-aa03-eedf656bcb3d/reserve",
+"tel": "(720) 233-3169",
+"web": "https://thedevilsdrinkbar.com/",
+"addr": "1553 Platte St, Denver"
+},
+"trellis-wine-bar": {
+"tel": "(303) 285-9463",
+"web": "https://www.trelliswinebar.com/",
+"addr": "2868 Fairfax St, Denver"
+},
+"candlelight-tavern": {
+"tel": "(303) 778-9530",
+"web": "https://www.candlelighttavern.com/",
+"addr": "383 S Pearl St, Denver"
+},
+"dazzle": {
+"tel": "(303) 839-5100",
+"web": "https://www.dazzledenver.com/",
+"addr": "1080 14th St, Denver"
+},
+"ophelias-electric-soapbox": {
+"tel": "(303) 993-8023",
+"web": "https://www.opheliasdenver.com/",
+"addr": "1215 20th St, Denver"
+},
+"flight-club": {
+"res": "https://www.sevenrooms.com/explore/flightclubdartsdenver/reservations/create/search",
+"tel": "(303) 228-6890",
+"web": "https://flightclubdartsusa.com/denver",
+"addr": "1959 16th St Mall, Denver"
+},
+"over-flyte": {
+"web": "http://www.overflytedenver.com/",
+"addr": "3120 Uinta St, Denver"
+},
+"linger-rooftop": {
+"res": "https://www.opentable.com/restref/client/?restref=58939",
+"tel": "(303) 993-3120",
+"web": "https://ediblebeats.com/restaurants/linger/",
+"addr": "2030 W 30th Ave, Denver"
+},
+"viewhouse-ballpark": {
+"res": "https://spotonreserve.com/web/restaurant.html?restaurantId=64653/ViewHouse-Denver",
+"tel": "(720) 878-2015",
+"web": "https://www.viewhouse.com/location-ballpark",
+"addr": "2015 Market St, Denver"
+},
+"stellar-jay-rooftop": {
+"tel": "(303) 256-6381",
+"web": "https://stellarjayrestaurant.com/",
+"addr": "240 14th St, Denver"
+},
+"el-five": {
+"res": "https://www.opentable.com/restref/client/?restref=443986",
+"tel": "(303) 524-9193",
+"web": "https://ediblebeats.com/restaurants/el-five/",
+"addr": "2930 Umatilla St, Denver"
+},
+"peaks-lounge": {
+"tel": "(303) 436-1234",
+"web": "https://www.hyatt.com/hyatt-regency/en-US/dencc-hyatt-regency-denver-at-colorado-convention-center/dining/peaks-lounge",
+"addr": "650 15th St, Denver"
+},
+"burndown": {
+"res": "https://resy.com/cities/denver-co/venues/burndown",
+"tel": "(720) 899-3827",
+"web": "https://www.burndowndenver.com/",
+"addr": "476 S Broadway, Denver"
+},
+"bernards-tiki-room": {
+"tel": "(303) 690-6269",
+"web": "https://arvadatavern.com/",
+"addr": "5707 Olde Wadsworth Blvd, Arvada"
+},
+"the-lazy-greyhound": {
+"web": "http://thelazygreyhound.com/",
+"addr": "2570 W Main St, Littleton"
+},
+"wolf-wildflower": {
+"tel": "(720) 507-7120",
+"web": "https://www.wolfnwildflower.com/",
+"addr": "7190 W 38th Ave, Wheat Ridge"
+},
+"colorado-tap-house": {
+"tel": "(720) 826-8326",
+"web": "https://www.coloradotaphouse.com/",
+"addr": "14982 W 69th Ave, Arvada"
+},
+"the-speakeasy": {
+"tel": "(720) 684-4728",
+"web": "https://www.thespeakeasy.buzz/",
+"addr": "301 Main St, Longmont"
+},
+"rabbit-hole": {
+"tel": "(719) 203-5072",
+"web": "https://www.rabbitholedinner.com/",
+"addr": "101 N Tejon St, Colorado Springs"
+},
+"halo": {
+"res": "https://www.opentable.com/r/halo-rooftop-bar-reservations-denver?restref=1353004",
+"tel": "(983) 999-0399",
+"web": "https://clarethotel.com/denver-restaurant/rooftop-bar",
+"addr": "6985 E Chenango Ave, Denver"
+},
+"l-cloudninealpinebistro": {
+"web": "https://aspensnowmass.com/visit/dining/aspen-highlands/cloud-nine-alpine-bistro",
+"res": "https://www.exploretock.com/cloud-nine-aspen"
+},
+"l-jbarathoteljerome": {
+"web": "https://auberge.com/hotel-jerome/dine/j-bar/",
+"tel": "(970) 920-1000",
+"addr": "330 E Main St, Aspen"
+},
+"l-badharriet": {
+"web": "https://auberge.com/hotel-jerome/dine/bad-harriet",
+"tel": "(970) 920-1000",
+"res": "https://resy.com/cities/aspen-co/venues/bad-harriet",
+"addr": "330 E Main St, Aspen"
+},
+"l-ajaxtavernpatio": {
+"web": "https://www.thelittlenell.com/dine/ajax-tavern",
+"tel": "(970) 920-6334",
+"res": "https://resy.com/cities/aspen-co/venues/ajax-tavern",
+"addr": "685 E Durant Ave, Aspen"
+},
+"l-waspenwetdeck": {
+"web": "https://www.marriott.com/en-us/hotels/asewh-w-aspen/dining/",
+"tel": "(970) 431-0800",
+"addr": "550 S Spring St, Aspen"
+},
+"l-tbar": {
+"web": "https://www.breckenridge.com/explore-the-resort/during-your-stay/dining/the-t-bar-apres-bar.aspx"
+},
+"l-goldpansaloon": {
+"web": "https://www.thegoldpansaloon.com/",
+"tel": "(970) 453-5499",
+"addr": "103 N Main St, Breckenridge"
+},
+"l-tenmilestation": {
+"web": "https://www.breckenridge.com/explore-the-resort/during-your-stay/dining/tenmile-station.aspx"
+},
+"l-jacksslopesidegrill": {
+"web": "https://www.visitcoppermountain.com/dining/jacks",
+"addr": "184 Copper Cir, Copper Mountain"
+},
+"l-downhilldukes": {
+"web": "https://www.visitcoppermountain.com/dining/downhilldukes",
+"tel": "(970) 968-3111",
+"addr": "182 Copper Cir, Copper Mountain"
+},
+"l-montanyadistillers": {
+"web": "https://www.montanyarum.com/tasting-room-distillery",
+"addr": "204 Elk Ave, Crested Butte"
+},
+"l-theeldobrewery": {
+"web": "https://eldobrewery.com",
+"addr": "215 Elk Ave, Crested Butte"
+},
+"l-kickapootavern": {
+"web": "https://www.kickapootavern.com/",
+"tel": "(970) 468-0922",
+"addr": "129 River Run Rd, Keystone"
+},
+"l-snakeriversaloon": {
+"web": "https://www.snakeriversaloon.com/",
+"tel": "(970) 468-2788",
+"res": "https://www.exploretock.com/snakeriversaloonkeystoneco/",
+"addr": "23074 US Hwy 6, Keystone"
+},
+"l-inxpot": {
+"web": "https://www.inxpot.com/",
+"addr": "195 River Run Rd #B9, Keystone"
+},
+"l-purgys": {
+"web": "https://www.purgatory.ski/resort-dining/",
+"res": "https://www.opentable.com/restaurant/profile/159616/reserve?rid=159616&restref=159616"
+},
+"l-dantes": {
+"web": "https://www.purgatory.ski/venue/dantes-backside-bistro"
+},
+"l-diamondbellesaloon": {
+"web": "https://strater.com/diamond-belle-saloon/",
+"tel": "(800) 247-4431",
+"addr": "699 Main Ave, Durango"
+},
+"l-apresburgerbistro": {
+"web": "https://www.apresburgerbistro.com/",
+"tel": "(970) 761-2354",
+"res": "https://www.opentable.com/r/apres-burger-bistro-steamboat-springs",
+"addr": "2500 Village Dr, Steamboat Springs"
+},
+"l-newsheridanbar": {
+"web": "https://www.newsheridan.com/historic-bar-telluride/",
+"tel": "(970) 728-9100",
+"addr": "231 W Colorado Ave, Telluride"
+},
+"l-there": {
+"web": "https://experiencethere.com/telluride/",
+"tel": "(970) 728-1213",
+"res": "https://www.exploretock.com/there-telluride",
+"addr": "627 W Pacific Ave, Telluride"
+},
+"l-lastdollarsaloon": {
+"web": "https://lastdollarsaloon.com/",
+"addr": "100 E Colorado Ave, Telluride"
+},
+"l-smugglersbrewpub": {
+"web": "https://www.smugglerunion.com/",
+"tel": "(970) 728-3434",
+"addr": "225 S Pine St, Telluride"
+},
+"l-telluridedistilling": {
+"web": "https://www.telluridedistilling.com/",
+"tel": "(970) 728-2910",
+"addr": "567 Mountain Village Blvd, Suite 106B, Mountain Village"
+},
+"l-garfinkels": {
+"web": "https://garfsvail.com/",
+"tel": "(970) 476-3789",
+"addr": "536 E Lionshead Cir, Vail"
+},
+"l-pepisbar": {
+"web": "https://pepis.com/pepis-restaurant-and-bar/",
+"tel": "(970) 476-5626",
+"addr": "231 E Gore Creek Dr, Vail"
+},
+"l-theredlion": {
+"web": "https://www.theredlion.com/",
+"addr": "304 Bridge St, Vail"
+},
+"l-rootflower": {
+"web": "https://www.rootandflowervail.com/",
+"tel": "(970) 470-4189",
+"res": "https://www.exploretock.com/root-flower-vail",
+"addr": "288 Bridge St, Unit C4, Vail"
+},
+"l-bullyranch": {
+"web": "https://sonnenalp.com/dining/bully-ranch/",
+"tel": "(970) 479-5460",
+"res": "https://www.opentable.com/r/bully-ranch-reservations-vail?restref=250993",
+"addr": "20 Vail Rd, Vail"
+},
+"l-sunspotmountaintopapres": {
+"web": "https://winterparkresort.com/things-to-do/dining/mountaintop-apres"
+},
+"l-randisgrillpub": {
+"web": "https://randiswinterpark.com/",
+"tel": "(970) 726-1172",
+"addr": "78521 US Hwy 40, Winter Park"
+},
+"l-stoneys": {
+"web": "https://stoneyswinterpark.com/",
+"tel": "(970) 363-7744",
+"addr": "120 Parry Peak Way, Winter Park"
+},
+"l-hideawayparkbrewery": {
+"web": "https://hideawayparkbrewery.com/",
+"tel": "(970) 363-7131",
+"addr": "78927 US Hwy 40, Winter Park"
+},
+"l-thefoundrycinemaandbowl": {
+"web": "https://foundry-wp.com/",
+"tel": "(970) 363-7161",
+"addr": "22 Second St, Fraser"
+},
+"l-tommyknockerbrewery": {
+"web": "https://www.tommyknocker.com/",
+"tel": "(303) 567-2688",
+"addr": "1401 Miner St, Idaho Springs"
+},
+"l-westbounddownbrewing": {
+"web": "https://www.westboundanddown.com/"
+}
+},
 "coffee": {
 "corvus-coffee-roasters": {
 "order": "https://www.ordercorvus.com/s/order?location=1AVMZTGF4Q25T",
