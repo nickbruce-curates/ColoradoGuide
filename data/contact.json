@@ -293,6 +293,57 @@
 "e-boulderdushanbeteahouse": {
 "tel": "(303) 442-4993",
 "web": "https://www.boulderteahouse.com/"
+},
+"elways": {
+"web": "https://www.elways.com/downtown-home/"
+},
+"e-elwaysvail": {
+"web": "https://www.elways.com/vail-home/"
+},
+"edge": {
+"res": "https://www.edgerestaurantdenver.com/ot-reservations/",
+"tel": "(303) 389-3050",
+"web": "https://www.edgerestaurantdenver.com/"
+},
+"e-bastiensrestaurant": {
+"res": "https://resy.com/cities/denver-co/venues/bastiens-restaurant",
+"tel": "(833) 962-8304",
+"web": "https://www.bastiensrestaurant.com/"
+},
+"e-sushiden": {
+"tel": "(303) 777-0826",
+"web": "https://www.sushiden.net/"
+},
+"e-izakayaden": {
+"res": "https://izakayaden.net/reservations/",
+"web": "https://izakayaden.net/"
+},
+"e-guardandgrace": {
+"res": "https://www.opentable.com/restref/client/?rid=115339&restref=115339",
+"web": "https://www.guardandgrace.com/"
+},
+"e-rioja": {
+"tel": "(303) 820-2282",
+"web": "https://www.riojadenver.com/"
+},
+"e-potager": {
+"tel": "(303) 246-7073",
+"web": "https://www.potagerrestaurant.com/"
+},
+"shanahans": {
+"res": "https://www.shanahanssteakhouse.com/reservations",
+"tel": "(303) 770-7300",
+"web": "https://www.shanahanssteakhouse.com/"
+},
+"flagstaff": {
+"res": "https://flagstaffhouse.com/reservations",
+"tel": "(303) 442-4640",
+"web": "https://www.flagstaffhouse.com/"
+},
+"e-cattivella": {
+"res": "https://www.cattivelladenver.com/reservations",
+"tel": "(303) 645-3779",
+"web": "https://www.cattivelladenver.com/"
 }
 },
 "lounge": {},
