@@ -1,7 +1,7 @@
 {
-  "name": "Nick Curates: Colorado Guide",
-  "short_name": "Nick Curates",
-  "description": "Nick Bruce's guide to Denver neighborhoods, Front Range towns and Colorado mountain communities, with a weekly market update.",
+  "name": "Curated: Colorado",
+  "short_name": "Curated",
+  "description": "A guide to Denver neighborhoods, Front Range towns and Colorado mountain communities, with a weekly market update.",
   "start_url": "./#home",
   "scope": "./",
   "display": "standalone",
