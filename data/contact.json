@@ -1,5 +1,5 @@
 {
-"version": "2026-12-13v1500",
+"version": "2026-12-14v1",
 "updated": "2026-12-13",
 "note": "Reserve, Call, Website, Menu and address details for match results. Verified from Michelin Guide pages and official venue sites.",
 "eat": {
@@ -320,7 +320,9 @@
 },
 "e-guardandgrace": {
 "res": "https://www.opentable.com/restref/client/?rid=115339&restref=115339",
-"web": "https://www.guardandgrace.com/"
+"web": "https://www.guardandgrace.com/",
+"tel": "(303) 293-8500",
+"addr": "1801 California St, Denver"
 },
 "e-rioja": {
 "tel": "(303) 820-2282",
