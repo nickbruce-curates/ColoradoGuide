@@ -13,3 +13,6 @@ Planned address: https://nickcurates.com
 
 ## Updating
 Only the files in data/ change week to week. The app always loads the newest data and keeps a copy for offline use.
+
+## Data note (Dec 15, 2026)
+The website reads guide, dining, local and quiz data from data/v131/ (104 places). The files directly in data/ stay at the older 79 place version for now, because the Curated: Colorado 1.3 app reads them and can't show the new Boulder places. Once most people have the 1.3.1 app, copy data/v131/*.json over data/ and point the website back to data/.

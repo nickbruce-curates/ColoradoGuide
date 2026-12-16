@@ -25,7 +25,7 @@
    LAYOUT: sticky top bar, full-width hero scene, then bands; profiles read like a brochure spread */
 :root{color-scheme:light dark;
 --bg:light-dark(#fbfbf9,#12161c);--panel:light-dark(#ffffff,#1a2029);--ink:light-dark(#16181b,#eef0f2);--soft:light-dark(#5a6068,#a3abb5);
---line:light-dark(#e3e4e1,#2a323d);--blue:light-dark(#2d4a6b,#8fb2d8);--blue2:light-dark(#e8eef5,#1f2b3a);--coral:light-dark(#d4573a,#f08463);--coral2:light-dark(#fbe9e3,#3a2520)}
+--line:light-dark(#e3e4e1,#2a323d);--blue:light-dark(#2d4a6b,#8fb2d8);--blue2:light-dark(#e8eef5,#1f2b3a);--coral:light-dark(#c9593b,#e89a7f);--coral2:light-dark(#fbe9e3,#3a2520)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -40,7 +40,9 @@ button{cursor:pointer}
 .muted{color:var(--soft)}.small{font-size:13px}
 header{position:sticky;top:0;padding-top:env(safe-area-inset-top);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:16px;max-width:1360px;margin:0 auto;padding:10px max(4vw,20px);padding-left:max(4vw,20px,env(safe-area-inset-left))}
-.brand{display:flex;align-items:center;gap:12px;font-family:"Instrument Serif",serif;font-size:25px;text-decoration:none;color:var(--ink);white-space:nowrap;flex:none}.brand .cl{color:var(--coral);font-weight:inherit}.brand .nb{height:24px;width:auto;fill:currentColor;display:block}
+.brand{display:flex;align-items:center;gap:12px;font-family:"Instrument Serif",serif;font-size:25px;text-decoration:none;color:var(--ink);white-space:nowrap;flex:none}.brand .cl{display:inline-block;position:relative;width:.15em;height:.43em;margin:0 .16em 0 .05em}.brand .cl i{position:absolute;left:0;width:.15em;height:.15em;border-radius:50%;background:var(--ink)}.brand .cl i:first-child{top:0;background:var(--coral)}.brand .cl i:last-child{bottom:0}.brand em{font-style:italic}
+.brand .bmark{width:30px;height:30px;border-radius:7px;display:block;flex:none;box-shadow:0 0 0 1px rgba(20,30,50,.1)}
+.rband{padding-top:4px!important}.brand .nb{height:24px;width:auto;fill:currentColor;display:block}
 .brand span{padding-left:12px;border-left:1px solid var(--line);line-height:1.1}
 nav{display:flex;gap:4px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;color:var(--soft);padding:10px 12px;border-radius:8px;font-size:15px;min-height:44px;display:flex;align-items:center}
@@ -264,7 +266,7 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 .slsave{margin-top:auto;align-self:flex-start;background:var(--c);border-color:var(--c);color:#fff}.slbody>div{margin-bottom:14px}.slsave.done{background:transparent;color:var(--ink);border-color:var(--line)}@media (min-width:700px) and (max-width:1199px){.shortlists{grid-template-columns:repeat(2,1fr)}}
 
 /* launch polish: luxury palette */
-:root{--gold:light-dark(#9a7339,#d8b27a);--pine:light-dark(#3f5f4c,#9cc2aa);--glacier:light-dark(#4b6479,#a9c0d4);--plum:light-dark(#6b4a5c,#c9a2b8);--coral:light-dark(#b4563b,#e89a7f);--sunset:linear-gradient(120deg,#9a4a33 0%,#b0643c 55%,#c08d52 100%)}
+:root{--gold:light-dark(#9a7339,#d8b27a);--pine:light-dark(#3f5f4c,#9cc2aa);--glacier:light-dark(#4b6479,#a9c0d4);--plum:light-dark(#6b4a5c,#c9a2b8);--coral:light-dark(#c9593b,#e89a7f);--sunset:linear-gradient(120deg,#9a4a33 0%,#b0643c 55%,#c08d52 100%)}
 .band{padding:clamp(40px,6vw,96px) max(4vw,20px)}
 .btn.hot{background:#f4efe6;color:#16233a;border:0;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .htalk{background:transparent!important;color:var(--ink)!important;border:1px solid var(--ink)!important;font-weight:600}
@@ -486,10 +488,10 @@ html.nav-b .mbtn:hover{background:var(--blue2)}
 </head>
 <body>
 <header><div class="bar">
-<a class="brand" href="#home" aria-label="Curated: Colorado, home"><span>Curated<b class="cl">:</b> Colorado</span></a>
+<a class="brand" href="#home" aria-label="Curated: Colorado, home"><span>C<b class="cl" aria-hidden="true"><i></i><i></i></b><em>Colorado</em></span></a>
 <nav id="nav" aria-label="Main">
 <div class="dd" id="dd"><button class="ddbtn" id="ddbtn" aria-expanded="false" aria-haspopup="true" aria-controls="ddmenu">Explore <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
-<div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>41 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>25 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>13 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
+<div class="ddmenu" id="ddmenu"><a href="#denver"><b>Denver neighborhoods</b><span>50 neighborhoods</span></a><a href="#boulder"><b>Boulder neighborhoods</b><span>16 neighborhoods</span></a><a href="#metro"><b>Metro &amp; Front Range</b><span>25 towns</span></a><a href="#mountains"><b>Mountain towns</b><span>13 towns</span></a><a href="#compare"><b>Compare places</b><span>Side by side</span></a></div></div>
 <a href="#match">Find my match</a><a href="#living">Living here</a><a href="#market">Market</a>
 </nav>
 <div class="hact"><a href="#match" class="hfm">Find my match</a><a href="#saved" class="hsave" aria-label="Shortlist"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.1a4.3 4.3 0 0 1 7.5 2.7C19.5 15.4 12 20 12 20z"/></svg><span class="lbl">Shortlist</span><span class="cnt" hidden></span></a><button class="mbtn" id="mbtn" aria-label="Menu" aria-expanded="false" aria-controls="mpanel"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span class="ml">Menu</span></button></div></div></header>
@@ -533,7 +535,7 @@ function paywall(what){
   <p class="small muted" style="margin:12px 0 0">Have a code from your agent? Tap I have a code.</p></div>`;
 }
 function gateMore(what){const nat=native();return `<div class="panel" style="margin-top:18px;text-align:center"><h3 style="margin:0 0 6px">${esc(what)} in the full guide</h3><p class="muted" style="margin:0 0 12px">Free shows your top three. The full guide shows six.</p><div class="btns" style="justify-content:center">${nat?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button><button class="btn ghost sm" data-restore>Restore purchase</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div></div>`}
-const SEC={denver:['Denver neighborhoods','Forty one profiles inside the city, from historic blocks to downtown condos.'],metro:['Metro & Front Range','Twenty five communities from Boulder County to Castle Rock, everything up to the foot of Lookout Mountain.'],mountains:['Mountain towns','Thirteen mountain towns past Lookout Mountain, for ski weekends, summers and second homes.']};
+const SEC={denver:['Denver neighborhoods','Fifty profiles inside the city, from historic blocks to downtown condos.'],boulder:['Boulder neighborhoods','Sixteen Boulder neighborhoods, from the Victorian blocks of Mapleton Hill to Gunbarrel.'],metro:['Metro & Front Range','Twenty five communities from Boulder County to Castle Rock, everything up to the foot of Lookout Mountain.'],mountains:['Mountain towns','Thirteen mountain towns past Lookout Mountain, for ski weekends, summers and second homes.']};
 const heartSvg='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>';
 const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
 const P=id=>G.profiles.find(p=>p.id===id);
@@ -621,18 +623,17 @@ function homeTiles(){if(!MX||!MX.order)return '';const cs=mxCards();
   const tools=`<a class="qtile tool" href="#lift" style="--c:var(--glacier)"><img src="img/hero/ski-maps-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">17 mountains</span><b>Ski &amp; ride maps</b></a><a class="qtile tool" href="#mylog" style="--c:var(--coral)"><img src="img/hero/my-log-card.jpg" alt="" loading="lazy" decoding="async"><span class="qmeta">${Object.keys(MYLOG).length?Object.keys(MYLOG).length+' logged':'Your season'}</span><b>My Colorado log</b></a>`;
   const done=cs.filter(mxDone),sv=(store.get('ng-saved',[])||[]).length;
   const resume=(done.length||sv)?`<div class="resume"><span class="small muted">Pick up where you left off</span><div class="rchips">${done.slice(0,4).map(c=>`<a href="#${c.k}">${MXRES[c.p]} →</a>`).join('')}${sv?`<a href="#saved">My shortlist (${sv}) →</a>`:''}</div></div>`:'';
-  return `<section class="band qband"><div class="wrap"><div class="sec-head qhead"><h2>Find my match</h2><a class="qall" href="#match">All matches →</a></div><p class="muted" style="margin:6px 0 0">Pick one. A few quick questions, then picks that fit you.</p>${resume}<div class="qtiles">${homeGrid(cs,tile,tools)}</div></div></section>`}
+  return `<section class="band qband"><div class="wrap"><div class="sec-head qhead"><h2>Find my match</h2><a class="qall" href="#match">All matches →</a></div><p class="muted" style="margin:6px 0 0">Pick one. A few quick questions, then picks that fit you.</p>${resume}<div class="qtiles">${homeGrid(cs,tile,'')}</div></div></section><section class="band qband rband"><div class="wrap"><div class="sec-head qhead"><h2>Resources</h2></div><p class="muted" style="margin:6px 0 0">Trail maps that work on the chairlift, and a log of everything you ride, play and love.</p><div class="qtiles">${tools}</div></div></section>`}
 function home(){
   const ms=M.metro,S=sky();window._phase=S.k;
   return `<section class="hero film">${filmTag()}<div class="film-shade"></div><div class="wrap">
   <p class="eyebrow">Curated: Colorado</p>
   <h1>Welcome to Colorado</h1>
-  <p style="max-width:52ch">79 places worth knowing, from the coffee to the trails. Find the ones that fit you.</p>
+  <p style="max-width:52ch">${G&&G.profiles?G.profiles.length:79} places worth knowing, from the coffee to the trails. Find the ones that fit you.</p>
   <div class="btns"><a class="btn hot" href="#quiz">Find my neighborhood</a><a class="btn glass" href="#explore">Explore Colorado</a></div>
   </div></section>
   ${homeSearch()}
   ${homeTiles()}
-  ${seasonCard()}
 `;
 }
 
@@ -731,7 +732,7 @@ function renderLiving(){
 function compare(){
   const opts=G.profiles.filter(p=>p.census);
   const pick=store.get('ng-cmp',['cherry-creek','washington-park','hilltop']);
-  const sel=i=>`<select data-cmp="${i}" aria-label="Place ${i+1}"><option value="">Choose a place</option>${['denver','metro'].map(k=>`<optgroup label="${SEC[k][0]}">${opts.filter(p=>p.section===k).map(p=>`<option value="${p.id}"${pick[i]===p.id?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>`;
+  const sel=i=>`<select data-cmp="${i}" aria-label="Place ${i+1}"><option value="">Choose a place</option>${['denver','boulder','metro'].map(k=>`<optgroup label="${SEC[k][0]}">${opts.filter(p=>p.section===k).map(p=>`<option value="${p.id}"${pick[i]===p.id?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>`;
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Compare</div>
   <img class="hero-ph slim" src="img/n/boulder.jpg" alt="Boulder from above, with the Flatirons behind" decoding="async"><h1>Compare places side by side</h1><p class="muted" style="margin:10px 0 22px">Choose up to three neighborhoods or towns. On a phone, swipe through the cards.</p>
   <div class="three" style="margin-bottom:24px">${[0,1,2].map(sel).join('')}</div><div class="scroll" id="cmp"></div></div></section>`;
@@ -764,7 +765,7 @@ function market(){
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Market</div>
   <h1>Market update</h1><p class="muted" style="margin:10px 0 28px">Refreshed ${esc(M.nextRefresh.charAt(0).toLowerCase()+M.nextRefresh.slice(1))}. Last updated ${esc(nice(M.updated))}.</p>
   <h2 style="margin:0 0 6px">How’s the market where you’re looking?</h2><p class="muted" style="margin:0 0 14px">Pick a neighborhood or town to see its numbers.</p>
-  <select id="mktPick" class="mktpick" aria-label="Pick a neighborhood"><option value="">Choose a place</option>${[['denver','Denver neighborhoods'],['metro','Metro and Front Range'],['mountains','Mountain towns']].map(([k,l])=>`<optgroup label="${l}">${G.profiles.filter(p=>p.section===k).sort((x,y)=>x.name.localeCompare(y.name)).map(p=>`<option value="${p.id}"${p.id===window._mktSel?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>
+  <select id="mktPick" class="mktpick" aria-label="Pick a neighborhood"><option value="">Choose a place</option>${[['denver','Denver neighborhoods'],['boulder','Boulder neighborhoods'],['metro','Metro and Front Range'],['mountains','Mountain towns']].map(([k,l])=>`<optgroup label="${l}">${G.profiles.filter(p=>p.section===k).sort((x,y)=>x.name.localeCompare(y.name)).map(p=>`<option value="${p.id}"${p.id===window._mktSel?' selected':''}>${esc(p.name)}</option>`).join('')}</optgroup>`).join('')}</select>
   <div id="mktCard">${mktCard(window._mktSel)}</div>
   <div style="margin-top:44px"></div>
   ${block(M.metro)}${M.metro.takeaway?`<p style="margin-top:14px">${esc(M.metro.takeaway)}</p>`:''}
@@ -868,10 +869,12 @@ const QS=[
  {k:'eat',t:'What do you want to eat close to home?',sub:'Pick up to three.',multi:3,o:[['sushi','Sushi and Japanese'],['italian','Italian'],['pizza','Pizza'],['latin','Mexican and Latin'],['steak','Steak and seafood'],['brew','Breweries and sports bars'],['brunch','Brunch, bakeries and coffee'],['asian','Noodles, dumplings and Asian'],['chef','Chef driven, French and seasonal']]},
  {k:'when',t:'When are you hoping to move?',o:[['0-3','In the next 3 months'],['3-6','3 to 6 months'],['6-12','6 to 12 months'],['research','Just researching']]}
 ];
+const NOPH='data:image/svg+xml;charset=utf-8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f4d7e"/><stop offset="1" stop-color="#1c2f55"/></linearGradient></defs><rect width="800" height="500" fill="url(#g)"/><path d="M0 380 L140 262 L230 330 L360 200 L470 310 L560 240 L680 330 L800 270 V500 H0Z" fill="#fff" fill-opacity=".07"/><path d="M0 432 L180 342 L300 402 L430 322 L560 402 L700 352 L800 392 V500 H0Z" fill="#fff" fill-opacity=".06"/><text x="392" y="268" text-anchor="end" font-family="Georgia,Times,serif" font-size="92" fill="#fbf8f2" fill-opacity=".92">C</text><circle cx="410" cy="222" r="8" fill="#c9593b"/><circle cx="410" cy="256" r="8" fill="#fbf8f2" fill-opacity=".92"/></svg>');
+document.addEventListener('error',e=>{const t=e.target;if(!t||t.tagName!=='IMG')return;const s=t.getAttribute('src')||'';if(!/img\/n\//.test(s)||t.dataset.fb==='2')return;const L='https://nickcurates.com/';if(!t.dataset.fb&&s.indexOf(L)===0){t.dataset.fb='1';t.src=s.slice(L.length);return}t.dataset.fb='2';t.src=NOPH},true);
 const QLAB=Object.fromEntries(QS.flatMap(q=>q.o.map(o=>[q.k+':'+o[0],o[1]])));
 const TAGTXT={walk:'Walkable dining',parks:'Parks and trails',quiet:'Quiet streets',new:'Newer homes',downtown:'Close to downtown',ski:'Ski access',golf:'Golf nearby',arts:'Arts and nightlife',space:'More space',condo:'Condos and lofts',town:'Townhomes',sfh:'Houses with yards',mtn:'Mountain living'};
 let quiz=store.get('ng-quiz2',{step:0,a:{}});
-const AREA={central:['capitol-hill','cheesman-park','cherry-creek','city-park','congress-park','country-club','downtown-denver','five-points','rino','riverfront-park','uptown-north-capitol-hill','washington-park','bonnie-brae','highland-lohi','washington-park-west','baker','whittier','city-park-west'],north:['highland-lohi','sunnyside','berkeley','jefferson-park','arvada','westminster','broomfield','thornton','boulder','louisville','lafayette','superior','erie','longmont','west-highland'],west:['jefferson-park','sloan-lake','edgewater','wheat-ridge','lakewood','golden','arvada','ken-caryl','littleton','west-highland'],south:['belcaro','bonnie-brae','cory-merrill','observatory-park','platt-park','university-hills','university-park','virginia-village','southmoor-park','washington-park','englewood','cherry-hills-village','littleton','ken-caryl','centennial','greenwood-village','lone-tree','highlands-ranch','castle-rock','parker','washington-park-west','wellshire','baker','university','washington-virginia-vale'],east:['central-park','hale','hilltop','lowry','montclair','north-park-hill','south-park-hill','aurora','city-park','whittier','city-park-west','washington-virginia-vale']};
+const AREA={central:['capitol-hill','cheesman-park','cherry-creek','city-park','congress-park','country-club','downtown-denver','five-points','rino','riverfront-park','uptown-north-capitol-hill','washington-park','bonnie-brae','highland-lohi','washington-park-west','baker','whittier','city-park-west','speer','lincoln-park','cole'],north:['highland-lohi','sunnyside','berkeley','jefferson-park','arvada','westminster','broomfield','thornton','boulder','louisville','lafayette','superior','erie','longmont','west-highland','regis','chaffee-park','downtown-boulder','mapleton-hill','boulder-whittier','newlands','chautauqua','university-hill','goss-grove','boulder-junction','martin-acres','table-mesa','shanahan-ridge','frasier-meadows','north-boulder','wonderland-hill','gunbarrel','pine-brook-hills'],west:['jefferson-park','sloan-lake','edgewater','wheat-ridge','lakewood','golden','arvada','ken-caryl','littleton','west-highland','regis','harvey-park','marston'],south:['belcaro','bonnie-brae','cory-merrill','observatory-park','platt-park','university-hills','university-park','virginia-village','southmoor-park','washington-park','englewood','cherry-hills-village','littleton','ken-caryl','centennial','greenwood-village','lone-tree','highlands-ranch','castle-rock','parker','washington-park-west','wellshire','baker','university','washington-virginia-vale','harvey-park','marston','hampden-south'],east:['central-park','hale','hilltop','lowry','montclair','north-park-hill','south-park-hill','aurora','city-park','whittier','city-park-west','washington-virginia-vale','cole','green-valley-ranch']};
 const inArea=(p,ar)=>{if(!ar||!ar.length||ar.includes('any'))return true;return ar.some(k=>k==='mtn'?p.section==='mountains':(AREA[k]||[]).includes(p.id))};
 const track=(path,ev)=>{try{if(window.goatcounter?.count)window.goatcounter.count({path:path,title:path,event:!!ev})}catch(e){}};
 function scorePlaces(a){
@@ -1293,7 +1296,7 @@ const EATCAT={sushi:/japan|omakase|sushi|izakaya/i,italian:/ital|trattoria|pasta
 function dnItems(list,title,sub,more,lg){
   if(!list||!list.length)return '';
   const N=unlocked?list.length:3,top=list.slice(0,N);
-  return `<div class="dn"><h3>${esc(title)}</h3>${sub?`<p class="small muted" style="margin:0">${esc(sub)}</p>`:''}<div class="dnl">${top.map(x=>`<div class="dni"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.at?` · in ${esc(x.at)}`:''}</small><p>${esc(x.d)}</p>${lg?logBtns(lg[0],lg[1],x.n):''}</div>`).join('')}</div>
+  return `<div class="dn"><h3>${esc(title)}</h3>${sub&&!unlocked?`<p class="small muted" style="margin:0">${esc(sub)}</p>`:''}<div class="dnl">${top.map(x=>`<div class="dni"><b>${esc(x.n)}</b><small>${esc(x.t)}${x.at?` · in ${esc(x.at)}`:''}</small><p>${esc(x.d)}</p>${lg?logBtns(lg[0],lg[1],x.n):''}</div>`).join('')}</div>
   ${!unlocked&&list.length>3?`<div class="dnmore"><span class="small">${esc(more)}</span>${native()?`<button class="btn sm" data-buy>Unlock for ${PRICE()}</button>`:`<button class="btn sm" data-lead="unlock">Unlock free with your email</button>`}</div>`:''}</div>`;
 }
 function areaBlock(id){
@@ -1356,7 +1359,7 @@ function doSpin(){
 }
 
 function exploreView(){
-  const nS=k=>G.profiles.filter(p=>p.section===k).length;const c=[['denver','Denver neighborhoods',nS('denver')+' neighborhoods, from Baker to Wellshire.','cherry-creek'],['metro','Metro & Front Range',nS('metro')+' towns, from Longmont to Castle Rock.','boulder'],['mountains','Mountain towns',nS('mountains')+' mountain towns, from Evergreen to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park'],['living','Living in Colorado','Denver and Boulder: climate, schools, food, music, shopping and the year’s events.','highland-lohi']];
+  const nS=k=>G.profiles.filter(p=>p.section===k).length;const c=[['denver','Denver neighborhoods',nS('denver')+' neighborhoods, from Baker to Wellshire.','cherry-creek'],['boulder','Boulder neighborhoods',nS('boulder')+' neighborhoods, from Mapleton Hill to Gunbarrel.','boulder'],['metro','Metro & Front Range',nS('metro')+' towns, from Longmont to Castle Rock.','golden'],['mountains','Mountain towns',nS('mountains')+' mountain towns, from Evergreen to Telluride.','vail'],['compare','Compare places','Put up to three places side by side.','washington-park'],['living','Living in Colorado','Denver and Boulder: climate, schools, food, music, shopping and the year’s events.','highland-lohi']];
   const ms=M.metro;if(ms&&ms.stats&&ms.stats.length)c.push(['market','The market right now','Metro detached median '+ms.stats[0][1]+' ('+String(ms.stats[0][2]).replace(/\.$/,'')+'). Pick a neighborhood to see its numbers.','img/film/homes.jpg']);
   return `<section class="band"><div class="wrap"><div class="crumb"><a href="#home">Guide</a> / Explore</div><h1>Explore Colorado</h1><p class="lede">${G.profiles.length} places, from Denver to the mountain towns. Where do you want to start?</p>
   <div style="margin:0 0 22px">${searchBar('sq-ex','')}</div>
@@ -1997,7 +2000,7 @@ function route(){
   if(!G||!M)return;wopen=!!store.get('ng-wine',false);
   document.querySelectorAll('.lmodal').forEach(x=>x.remove());
   let h=(location.hash||'#home').slice(1);let sq='';if(h.startsWith('search')){sq=decodeURIComponent((h.split('?q=')[1]||'').replace(/\+/g,' '));h='search'}
-  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift')||h==='mylog'||h.startsWith('golf-card')||h.startsWith('wine');
+  const sec=h.startsWith('p-')?P(h.slice(2))?.section:h;const exp=['explore','denver','boulder','metro','mountains','compare'].includes(sec);const mt=h==='quiz'||h.startsWith('match')||h.startsWith('lift')||h==='mylog'||h.startsWith('golf-card')||h.startsWith('wine');
   document.querySelectorAll('#nav>a,.hsave,.hfm').forEach(a=>{const t=a.getAttribute('href').slice(1);a.classList.toggle('on',t===h||(t==='match'&&mt))});
   document.querySelectorAll('.ddmenu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+sec));
   const db=document.getElementById('ddbtn');if(db)db.classList.toggle('on',exp);
@@ -2017,7 +2020,7 @@ function route(){
     $('#copyList').onclick=async()=>{const v=store.get('ng-visit',{});const txt=`My Colorado shortlist\n${saved.map(i=>'• '+P(i).name).join('\n')||'(none yet)'}\n\nPlaces to revisit: ${v.revisit||''}\nQuestions to bring: ${v.questions||''}\nHomes to compare: ${v.homes||''}`;
       try{await navigator.clipboard.writeText(txt);toast('Copied. Paste it into a text or email.')}catch(e){toast('Copy didn’t work here. Select the text and copy it.')}}}
   else if(h==='get-app'&&window.Capacitor?.isNativePlatform?.()){location.replace('#home');return}
-  else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Curated: Colorado app</h1><p class="lede">The full guide lives in the app: all 79 places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Now on the App Store.</strong> Search Curated: Colorado on the App Store, or tap below.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="https://apps.apple.com/app/id6842746401">Open the App Store</a></div></div></div></section>`;
+  else if(h==='get-app')app.innerHTML=`<section class="band"><div class="wrap" style="max-width:780px"><h1>Get the Curated: Colorado app</h1><p class="lede">The full guide lives in the app: all ${G&&G.profiles?G.profiles.length:104} places, Census snapshots, compare, Living in Colorado and Monday market alerts.</p><div class="panel"><p style="margin:0"><strong>Now on the App Store.</strong> Search Curated: Colorado on the App Store, or tap below.</p><div class="btns" style="margin-top:14px"><a class="btn sm" href="https://apps.apple.com/app/id6842746401">Open the App Store</a></div></div></div></section>`;
   else if(h==='quiz'){app.innerHTML=quizView()}
   else if(h==='golf-card'){gMeasureStop();app.innerHTML=golfPicker()}
   else if(h.startsWith('golf-card-')){app.innerHTML=golfCardView(h.slice(10))}
@@ -2103,25 +2106,32 @@ document.addEventListener('change',e=>{if(e.target.id==='runsel'){const b=docume
 window.addEventListener('hashchange',route);
 setInterval(()=>{try{if(((location.hash||'#home')==='#home')&&sky().k!==window._phase){const y=window.scrollY;route();window.scrollTo(0,y)}}catch(e){}},300000);
 
+function applyData(D){
+  G=D.guide;R=D.relocation;M=D.market;
+  if(D.gallery)GAL=D.gallery;if(D.quiz)QZ=D.quiz;if(D.matches)MX=D.matches;
+  try{const CT=D.contact;if(MX&&CT)['eat','lounge','coffee','golf'].forEach(k=>{const c=CT[k]||{};((MX[k]&&MX[k].items)||[]).forEach(it=>{const x=c[it.id];if(!x)return;if(x.res)it.res=x.res;if(x.tel)it.tel=x.tel;if(x.web&&!it.url)it.url=x.web;['menu','order','addr'].forEach(f=>{if(x[f])it[f]=x[f]})})})}catch(e){}
+  if(D.concerts)CN=D.concerts;if(D.dining)DN=D.dining;if(D.local)LC=D.local;if(D.wine)WN=D.wine;if(D.stats)ST=D.stats;if(D.settings)CFG=D.settings;
+}
 async function boot(){
   try{
     const native=!!window.Capacitor?.isNativePlatform?.();
     const LIVE='https://nickcurates.com/';
     const stamp=d=>String((d&&(d.version||d.updated))||'');
-    const get=u=>(native?Promise.allSettled([fetch(LIVE+u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}),fetch(u).then(x=>x.json())]).then(([a,b])=>{const L=a.status==='fulfilled'?a.value:null,B=b.status==='fulfilled'?b.value:null;if(L&&B)return stamp(B)>stamp(L)?B:L;if(L||B)return L||B;throw new Error(u)}):fetch(u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw new Error(u);return x.json()}));
-    const [g,r,m]=await Promise.all(['data/guide.json','data/relocation.json','data/market.json'].map(get));
-    G=g;R=r;M=m;
-    if(native)IMGBASE=LIVE;
-    try{GAL=await get('data/gallery.json')}catch(e){}
-    try{QZ=await get('data/quiz.json')}catch(e){}
-    try{MX=await get('data/matches.json')}catch(e){}
-    try{const CT=await get('data/contact.json');if(MX&&CT)['eat','lounge','coffee','golf'].forEach(k=>{const c=CT[k]||{};((MX[k]&&MX[k].items)||[]).forEach(it=>{const x=c[it.id];if(!x)return;if(x.res)it.res=x.res;if(x.tel)it.tel=x.tel;if(x.web&&!it.url)it.url=x.web;['menu','order','addr'].forEach(f=>{if(x[f])it[f]=x[f]})})})}catch(e){}
-    try{CN=await get('data/concerts.json')}catch(e){}
-    try{DN=await get('data/dining.json')}catch(e){}
-    try{LC=await get('data/local.json')}catch(e){}
-    try{WN=await get('data/wine.json')}catch(e){}
-    try{ST=await get('data/stats.json')}catch(e){}
-    try{CFG=await get('data/settings.json')}catch(e){}
+    const FILES=['guide','relocation','market','gallery','quiz','matches','contact','concerts','dining','local','wine','stats','settings'];
+    const WEB={guide:'data/v131/guide.json',dining:'data/v131/dining.json',local:'data/v131/local.json',quiz:'data/v131/quiz.json'};
+    const pick=(B,L)=>{if(L&&B)return stamp(B)>stamp(L)?B:L;return L||B||null};
+    const cGet=u=>{try{const t=localStorage.getItem('ng-cache:'+u);return t?JSON.parse(t):null}catch(e){return null}};
+    const cPut=(u,v)=>{try{localStorage.setItem('ng-cache:'+u,JSON.stringify(v))}catch(e){}};
+    const D={};
+    await Promise.all(FILES.map(async f=>{const u='data/'+f+'.json';
+      if(native){const B=await fetch(u).then(x=>x.json()).catch(()=>null);D[f]=pick(B,cGet(u))}
+      else D[f]=await fetch(WEB[f]||u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}).catch(()=>null)}));
+    if(!D.guide||!D.relocation||!D.market)throw new Error('data');
+    applyData(D);
+    if(native){IMGBASE=LIVE;
+      window._liveRefresh=()=>Promise.all(FILES.map(async f=>{const u='data/'+f+'.json';
+        const L=await Promise.race([fetch(LIVE+u,{cache:'no-cache'}).then(x=>{if(!x.ok)throw 0;return x.json()}),new Promise((_,j)=>setTimeout(()=>j(0),8000))]).catch(()=>null);
+        if(!L)return 0;cPut(u,L);if(pick(D[f],L)===L){D[f]=L;return 1}return 0})).then(r=>{if(r.some(Boolean))applyData(D)}).catch(()=>{})}
     loadAnalytics();
   }catch(err){app.innerHTML='<div class="loading">The guide couldn’t load. Refresh the page to try again.</div>';return}
   $('#stamp').textContent='Market data updated '+nice(M.updated);
@@ -2129,6 +2139,7 @@ async function boot(){
   try{if(window.Store){const en=await window.Store.ents();if(en.guide){unlocked=true;store.set('ng-unlocked',true)}if(en.wine){wopen=true;store.set('ng-wine',true)}if(en.all)store.set('ng-all',true)}}catch(e){}
   if(native()){const st=$('#stamp');if(st){const l=document.createElement('a');l.href='#settings';l.textContent='App settings';l.style.marginLeft='12px';st.appendChild(document.createTextNode(' · '));st.appendChild(l)}}
   route();
+  setTimeout(()=>{try{window._liveRefresh&&window._liveRefresh()}catch(e){}},1200);
   try{
     const user=await window.claude?.use?.('user');
     isOwner=(await user?.isOwner())??false;
